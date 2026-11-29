@@ -9,9 +9,9 @@ language: "en"
 source_url: "https://github.com/huggingface/skills/blob/main/skills/huggingface-best/SKILL.md"
 origin: "hunted"
 market_id: 575
-vault_id: 
+vault_id: 575
 status: live
-has_content: false
+has_content: true
 ---
 
 # huggingface-best
@@ -52,4 +52,5 @@ https://github.com/huggingface/skills/blob/main/skills/huggingface-best/SKILL.md
 
 ## Ghi chú
 
-- Tình trạng link: Link nguồn mở được ở lần kiểm khi kéo về.
+- Tình trạng link: Kiểm tra 28/11/2026: Link nguồn trả mã 503. Lỗi liên tiếp 1 lần — cần kiểm tra lại.
+- Nội dung gốc đầy đủ đã lưu trong Kho Lưu Trữ (5811 ký tự, kéo ngày 2026-11-28) — xem file source.md cùng thư mục.

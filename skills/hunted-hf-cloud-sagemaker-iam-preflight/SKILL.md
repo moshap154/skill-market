@@ -9,9 +9,9 @@ language: "en"
 source_url: "https://github.com/huggingface/skills/blob/main/skills/hf-cloud-sagemaker-iam-preflight/SKILL.md"
 origin: "hunted"
 market_id: 571
-vault_id: 
+vault_id: 571
 status: live
-has_content: false
+has_content: true
 ---
 
 # hf-cloud-sagemaker-iam-preflight
@@ -52,4 +52,5 @@ https://github.com/huggingface/skills/blob/main/skills/hf-cloud-sagemaker-iam-pr
 
 ## Ghi chú
 
-- Tình trạng link: Link nguồn mở được ở lần kiểm khi kéo về.
+- Tình trạng link: Kiểm tra 29/11/2026: link nguồn mở được.
+- Nội dung gốc đầy đủ đã lưu trong Kho Lưu Trữ (7022 ký tự, kéo ngày 2026-11-28) — xem file source.md cùng thư mục.

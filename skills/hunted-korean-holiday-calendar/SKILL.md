@@ -52,5 +52,5 @@ https://github.com/NomaDamas/k-skill/blob/main/docs/features/korean-holiday-cale
 
 ## Ghi chú
 
-- Tình trạng link: Kiểm tra 27/11/2026: link nguồn mở được.
+- Tình trạng link: Kiểm tra 29/11/2026: Link nguồn trả mã 503. Lỗi liên tiếp 1 lần — cần kiểm tra lại.
 - Nội dung gốc đầy đủ đã lưu trong Kho Lưu Trữ (1316 ký tự, kéo ngày 2026-11-21) — xem file source.md cùng thư mục.

@@ -52,5 +52,5 @@ https://github.com/DaleSeo/korean-skills/blob/main/skills/grammar-checker
 
 ## Ghi chú
 
-- Tình trạng link: Kiểm tra 27/11/2026: link nguồn mở được.
+- Tình trạng link: Kiểm tra 28/11/2026: Link nguồn trả mã 503. Lỗi liên tiếp 1 lần — cần kiểm tra lại.
 - Nội dung gốc đầy đủ đã lưu trong Kho Lưu Trữ (4401 ký tự, kéo ngày 2026-11-27) — xem file source.md cùng thư mục.
