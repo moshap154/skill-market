@@ -51,5 +51,5 @@ https://github.com/NeoLabHQ/context-engineering-kit/tree/master/plugins/kaizen/s
 
 ## Ghi chú
 
-- Tình trạng link: Kiểm tra 27/11/2026: link nguồn mở được.
+- Tình trạng link: Kiểm tra 29/11/2026: link nguồn mở được.
 - Nội dung gốc đầy đủ đã lưu trong Kho Lưu Trữ (17866 ký tự, kéo ngày 2026-11-19) — xem file source.md cùng thư mục.

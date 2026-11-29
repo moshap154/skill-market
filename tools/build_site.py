@@ -95,6 +95,7 @@ def main():
             "origin": item.get("origin") or "",
             "status": item["status"],
             "has_content": bool(item.get("has_content")),
+            "has_source": (SRC / Path(item["path"]).parent / "source.md").exists(),
             "uses": item.get("uses", 0),
             "xp": item.get("xp", 0),
             "rating": item.get("rating"),
