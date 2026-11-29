@@ -51,5 +51,5 @@ https://github.com/avelikiy/great_cto
 
 ## Ghi chú
 
-- Tình trạng link: Kiểm tra 27/11/2026: link nguồn vẫn lỗi (Link nguồn trả mã 404.) Lỗi liên tiếp 8 lần — giữ trong lưu trữ.
+- Tình trạng link: Kiểm tra 29/11/2026: link nguồn vẫn lỗi (Link nguồn trả mã 404.) Lỗi liên tiếp 10 lần — giữ trong lưu trữ.
 - Kho Lưu Trữ chưa có nội dung gốc đầy đủ cho skill này (chỉ có metadata).

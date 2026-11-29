@@ -9,7 +9,7 @@ language: "vi"
 source_url: ""
 origin: "archived"
 market_id: 588
-vault_id: 
+vault_id: 588
 status: archived
 has_content: false
 ---
@@ -56,3 +56,4 @@ VM chỉ gọi ra ngoài — dashboard local chỉ mở được trong VM, đi�
 ## Ghi chú
 
 - Bản cũ được lưu lại khi bạn sửa skill này.
+- Kho Lưu Trữ chưa có nội dung gốc đầy đủ cho skill này (chỉ có metadata).

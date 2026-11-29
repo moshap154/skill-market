@@ -108,6 +108,8 @@ phải bỏ qua proxy — dùng `curl --noproxy '*'`).
 - `POST /api/files/read|write|create|rename|restore_backup` + `GET
   /api/files/backups` — sửa nội dung file có 5 lớp chống lỗi
 - `POST /api/files/delete|restore` — xóa vào thùng rác / khôi phục
+- `POST /api/files/download` `{"url": ..., "dest": ...}` — tải file từ URL
+  khi dung lượng file nhỏ hơn dung lượng trống của ổ đích (v8, 28/11)
 - `GET /api/security/scan` — quét bảo mật (chỉ đọc)
 - `POST /api/security/patch` `{"items": [...], "confirm": true}` — vá lỗi
 - `GET /api/persistence` — snapshot + sự kiện + thống kê lịch sử đĩa
@@ -155,6 +157,22 @@ Quét đầu 26/11/2026 tìm được ~828 MB dọn được an toàn.
    còn nguyên.
 - Xóa file = chuyển vào thùng rác, khôi phục được. Giới hạn: file ≤ 512 KB,
   phải là text UTF-8.
+
+## Tải file từ URL (v8, 28/11)
+
+Luật user chốt: chỉ tải khi dung lượng file NHỎ HƠN dung lượng trống của ổ
+đích (tính theo filesystem của thư mục đích). `POST /api/files/download`
+nhận `{url, dest}`, trả `{ok, path, bytes, size_human, avail_human}` hoặc
+`{ok:false, error}`.
+- Kiểm tra 2 lớp: HEAD lấy `Content-Length` trước để từ chối ngay khi file
+  lớn hơn ổ trống; khi tải thì đếm từng MB, vượt ổ trống thì dừng và xóa
+  bản tải dở. Server không báo dung lượng thì chỉ còn lớp kiểm tra lúc tải.
+- Cùng khóa khu vực như quản lý file; cấm ghi đè file lõi monitor; đích đã
+  tồn tại thì từ chối; đích để trống thì tự lấy tên file từ URL, lưu vào
+  thư mục đang mở. Ghi nhật ký vào `history/file_edits.jsonl`.
+- Kiểm chứng thật 28/11: tải `robots.txt` 12,2 KB về /tmp OK; file
+  5.000.000.000 byte báo đúng "File 4.7 GB — ổ đích còn trống 511.8 MB,
+  không đủ chỗ, từ chối tải", không tạo file.
 
 ## Kiểm tra bảo mật & vá lỗi (v7)
 

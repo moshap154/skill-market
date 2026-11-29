@@ -195,11 +195,13 @@
       var src = s.source_url
         ? '<p class="detail-source">Nguồn: <a href="' + esc(s.source_url) + '" target="_blank" rel="noopener">' + esc(s.source_url) + "</a></p>"
         : "";
+      var dlPath = s.has_source ? s.path.replace(/SKILL\.md$/, "source.md") : s.path;
+      var dl = '<p><a class="btn" href="' + esc(dlPath) + '" download="' + esc(s.slug) + '.md">⬇ Tải về (.md)</a></p>';
       els.modalContent.innerHTML =
         "<h1 id=\"modal-title\">" + esc(s.name) + "</h1>" +
         '<p class="detail-meta">' + esc(s.group) + " • " + esc(s.field) + " • " + esc(s.region) +
         " • " + (s.status === "archived" ? "Đã lưu trữ" : "Đang có") + "</p>" +
-        note + renderMarkdown(md) + src;
+        dl + note + renderMarkdown(md) + src;
     }).catch(function () {
       els.modalContent.innerHTML = "<h1>" + esc(s.name) + "</h1><p>Không tải được file nội dung chi tiết.</p>" +
         "<p>" + esc(s.description) + "</p>";

@@ -9,7 +9,7 @@ language: "vi"
 source_url: ""
 origin: "custom"
 market_id: 587
-vault_id: 
+vault_id: 587
 status: live
 has_content: false
 ---
@@ -55,4 +55,4 @@ VM chỉ gọi ra ngoài — dashboard local chỉ mở được trong VM, đi�
 
 ## Ghi chú
 
-—
+- Kho Lưu Trữ chưa có nội dung gốc đầy đủ cho skill này (chỉ có metadata).
