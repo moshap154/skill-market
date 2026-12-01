@@ -52,5 +52,5 @@ https://github.com/methylo/claude-skill-book/blob/main/skills/07-bizplan/bizplan
 
 ## Ghi chú
 
-- Tình trạng link: Kiểm tra 30/11/2026: link nguồn mở được.
+- Tình trạng link: Kiểm tra 01/12/2026: link nguồn mở được.
 - Nội dung gốc đầy đủ đã lưu trong Kho Lưu Trữ (5808 ký tự, kéo ngày 2026-11-30) — xem file source.md cùng thư mục.

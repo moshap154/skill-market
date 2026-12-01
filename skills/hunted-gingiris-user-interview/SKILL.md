@@ -52,5 +52,5 @@ https://huggingface.co/datasets/Gingiris/gingiris-user-interview
 
 ## Ghi chú
 
-- Tình trạng link: Kiểm tra 29/11/2026: link nguồn mở được.
+- Tình trạng link: Kiểm tra 01/12/2026: link nguồn mở được.
 - Nội dung gốc đầy đủ đã lưu trong Kho Lưu Trữ (4472 ký tự, kéo ngày 2026-11-28) — xem file source.md cùng thư mục.

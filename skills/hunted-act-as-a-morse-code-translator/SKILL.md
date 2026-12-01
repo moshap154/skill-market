@@ -52,5 +52,5 @@ https://github.com/f/prompts.chat/blob/main/PROMPTS.md#morse-code-translator
 
 ## Ghi chú
 
-- Tình trạng link: Kiểm tra 29/11/2026: Link nguồn trả mã 503. Lỗi liên tiếp 1 lần — cần kiểm tra lại.
+- Tình trạng link: Kiểm tra 01/12/2026: link nguồn mở được.
 - Kho Lưu Trữ chưa có nội dung gốc đầy đủ cho skill này (chỉ có metadata).

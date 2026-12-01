@@ -9,7 +9,7 @@ language: "vi"
 source_url: ""
 origin: "custom"
 market_id: 651
-vault_id: 
+vault_id: 651
 status: live
 has_content: false
 ---
@@ -54,4 +54,4 @@ Không cài Hermes Agent; không chạy model local trên VM nhỏ (RAM khả d�
 
 ## Ghi chú
 
-—
+- Kho Lưu Trữ chưa có nội dung gốc đầy đủ cho skill này (chỉ có metadata).

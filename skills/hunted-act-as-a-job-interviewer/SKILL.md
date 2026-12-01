@@ -52,5 +52,5 @@ https://github.com/f/prompts.chat/blob/main/PROMPTS.md#job-interviewer
 
 ## Ghi chú
 
-- Tình trạng link: Kiểm tra 29/11/2026: link nguồn mở được.
+- Tình trạng link: Kiểm tra 01/12/2026: Link nguồn trả mã 503. Lỗi liên tiếp 1 lần — cần kiểm tra lại.
 - Nội dung gốc đầy đủ đã lưu trong Kho Lưu Trữ (581 ký tự, kéo ngày 2026-11-19) — xem file source.md cùng thư mục.
