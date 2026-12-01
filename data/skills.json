@@ -6278,6 +6278,44 @@
   "path": "skills/hunted-agent-instructions/SKILL.md"
  },
  {
+  "id": 704,
+  "slug": "hunted-agent-phone-use",
+  "name": "agent-phone-use",
+  "description": "Skill hướng dẫn agent tự lo toàn bộ phía Windows để điều khiển điện thoại Android qua Wi-Fi tin cậy: cài scrcpy chính chủ, ghép nối ADB không dây bằng mã 6 số tạm thời qua dịch vụ mDNS _adb-tls-pairin…",
+  "job": "Thiết lập và vận hành điều khiển điện thoại/tablet Android từ Windows qua Wi-Fi nội bộ bằng scrcpy và ADB không dây.",
+  "group": "Kỹ thuật & Code",
+  "field": "Công cụ lập trình",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://huggingface.co/datasets/LucioLiu/agent-phone-use/resolve/main/skill/agent-phone-use/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Người dùng chỉ làm 2 việc trên điện thoại, agent lo hết phía máy tính",
+   "Ghép nối an toàn: mã 6 số truyền qua stdin/biến môi trường, không lộ trong log hay lịch sử lệnh",
+   "Kèm script PowerShell sẵn (ghép nối, khởi động, cài shortcut) và runbook chẩn đoán lỗi thường gặp"
+  ],
+  "keywords": [
+   "agent-phone-use",
+   "scrcpy",
+   "ADB",
+   "Wireless debugging",
+   "Android",
+   "điều khiển điện thoại",
+   "mirror Android",
+   "gỡ lỗi không dây"
+  ],
+  "inputs": "Máy Windows 10/11, điện thoại/tablet Android 11+ cùng Wi-Fi tin cậy, mã ghép nối 6 số do người dùng cung cấp, quyền điều khiển điện thoại.",
+  "outputs": "Đường điều khiển Windows → Android hoạt động (scrcpy mirror + điều khiển), shortcut khởi động một chạm, báo cáo hoàn thành không lộ mã/endpoint.",
+  "limits": "Chỉ Windows 10/11 + Android 11+, không hỗ trợ iOS/macOS/Linux; cần Wi-Fi tin cậy, không dùng Wi-Fi công cộng; không vượt qua màn hình khóa, sinh trắc học, thanh toán hay DRM; giấy phép PolyForm Noncommercial 1.0.0 theo file LICENSE (chỉ dùng phi thương mại) — lưu ý thẻ metadata của dataset ghi MIT nhưng file LICENSE ghi PolyForm; thuộc hệ sinh thái Hugging Face, nhiều skill cần tài khoản Hub/token HF hoặc CLI hf.",
+  "path": "skills/hunted-agent-phone-use/SKILL.md"
+ },
+ {
   "id": 680,
   "slug": "hunted-agent-workflow-playbook",
   "name": "agent-workflow-playbook",
@@ -6885,6 +6923,43 @@
   "outputs": "Skill hoặc luồng làm việc phù hợp, kèm các bước tiếp theo",
   "limits": "Chỉ định tuyến trong repo mattpocock/skills; cần đọc SKILL.md gốc trước khi áp dụng",
   "path": "skills/hunted-ask-matt/SKILL.md"
+ },
+ {
+  "id": 688,
+  "slug": "hunted-aso-playbook",
+  "name": "aso-playbook",
+  "description": "Hướng dẫn App Store Optimization thân thiện với người mới: nghiên cứu từ khoá, thiết kế ảnh chụp màn hình, quản lý rating và A/B test cho cả iOS lẫn Android. Gồm phương pháp tìm từ khoá ít cạnh tranh …",
+  "job": "Tối ưu App Store (ASO) cho indie developer: từ khoá, ảnh chụp màn hình, đánh giá và A/B test.",
+  "group": "Kinh doanh & Marketing",
+  "field": "SEO & Tăng trưởng",
+  "region": "Toàn cầu",
+  "language": "zh-CN",
+  "source_url": "https://huggingface.co/datasets/Gingiris/aso-playbook/resolve/main/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Phương pháp nghiên cứu từ khoá cụ thể (ít cạnh tranh, intent cao) thay vì liệt kê chung",
+   "Biến tối ưu screenshot thành giả thuyết kiểm chứng được theo thứ bậc thông điệp",
+   "Có framework A/B test và ghi lại bằng chứng cho cả iOS và Android"
+  ],
+  "keywords": [
+   "aso",
+   "app-store-optimization",
+   "keyword-research",
+   "app-marketing",
+   "ios",
+   "android",
+   "tối ưu App Store"
+  ],
+  "inputs": "Thông tin app (nền tảng iOS/Android, danh mục, từ khoá hiện tại, ảnh chụp màn hình, rating/review hiện tại).",
+  "outputs": "Kế hoạch ASO (danh sách từ khoá mục tiêu, giả thuyết screenshot, chiến lược rating và kế hoạch A/B test).",
+  "limits": "Thuộc hệ sinh thái Hugging Face; cần tài khoản Hub/token HF hoặc CLI hf để tải; cài bằng `clawhub install aso-playbook`; giấy phép MIT (LICENSE trong dataset). Dành cho indie developer/nhóm nhỏ; kết quả ASO phụ thuộc thuật toán store và cạnh tranh từng danh mục.",
+  "path": "skills/hunted-aso-playbook/SKILL.md"
  },
  {
   "id": 271,
@@ -7957,6 +8032,43 @@
   "path": "skills/hunted-baoyu-youtube-transcript/SKILL.md"
  },
  {
+  "id": 711,
+  "slug": "hunted-bazzbasic-code",
+  "name": "bazzbasic-code",
+  "description": "Skill tài liệu tham khảo ngôn ngữ BazzBasic (phiên bản 1.8, tác giả Kristian Virtanen, chỉ Windows x64 qua SDL2): quy tắc then chốt (biến kết thúc $, hằng kết thúc #, lần dùng đầu bắt buộc LET, hàm DE…",
+  "job": "Tra cứu và viết code BazzBasic (.bas) đúng cú pháp: biến $, hằng #, DEF FN, đồ họa SDL2, file I/O, mạng và âm thanh.",
+  "group": "Kỹ thuật & Code",
+  "field": "Công cụ lập trình",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://huggingface.co/datasets/EkBass/BazzBasic-SKILL/resolve/main/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Bảng 'Common AI Mistakes' sửa trực tiếp các thói quen sai khi AI suy từ QBASIC/FreeBASIC/VB",
+   "Tài liệu tham khảo chia theo lĩnh vực, đọc đúng file trước khi viết code ở lĩnh vực đó",
+   "Quy tắc rõ ràng về hằng màu, handle ảnh/âm thanh và tối ưu vòng lặp đồ họa (SCREENLOCK, LINE thay CLS)"
+  ],
+  "keywords": [
+   "bazzbasic-code",
+   "BazzBasic",
+   "BASIC",
+   ".bas",
+   "SDL2",
+   "lập trình BASIC",
+   "game BASIC"
+  ],
+  "inputs": "Câu hỏi hoặc yêu cầu viết/gỡ lỗi/giải thích code BazzBasic (.bas); file tham khảo tương ứng trong references/.",
+  "outputs": "Code BazzBasic đúng cú pháp (biến $, hằng #, DEF FN, nhãn [name]) kèm giải thích; hoặc câu trả lời 'tính năng này không có trong tài liệu' thay vì bịa.",
+  "limits": "Chỉ Windows x64 (SDL2 qua P/Invoke), không có Linux/macOS/trình duyệt/Android; không có TRY/CATCH hay số dòng; không kế thừa lặng lẽ quy ước QBASIC/FreeBASIC/VB; giấy phép MIT theo dataset card; thuộc hệ sinh thái Hugging Face.",
+  "path": "skills/hunted-bazzbasic-code/SKILL.md"
+ },
+ {
   "id": 671,
   "slug": "hunted-bizplan-kstartup",
   "name": "bizplan-kstartup",
@@ -8952,6 +9064,43 @@
   "path": "skills/hunted-data-transformer/SKILL.md"
  },
  {
+  "id": 712,
+  "slug": "hunted-databricks-cost-leak-hunter",
+  "name": "databricks-cost-leak-hunter",
+  "description": "Skill kiểm toán workspace Databricks để tìm tiền rò rỉ theo 4 loại: cluster không tự tắt (auto_termination_minutes = 0), job định kỳ chạy trên All-Purpose thay vì Jobs Compute (~$0.55/DBU so với ~$0.1…",
+  "job": "Truy tìm rò rỉ chi phí Databricks (DBU lãng phí, cluster nhàn rỗi, warehouse quá cỡ) và xuất báo cáo FinOps xếp hạng theo đô la.",
+  "group": "Dữ liệu & Phân tích",
+  "field": "Phân tích dữ liệu",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://huggingface.co/datasets/JLongshore/databricks-cost-leak-hunter/resolve/main/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Số đô la là số thật từ bảng billing của khách, không ước đoán, và tách bạch confirmed/estimated/at-risk để CFO không nhầm",
+   "Pipeline detect → compute → rank → report với SQL mẫu sẵn cho cả 4 loại rò rỉ",
+   "Kiểm tra quyền (grant chain) ngay từ đầu và dừng lại báo đúng quyền thiếu thay vì lỗi giữa chừng"
+  ],
+  "keywords": [
+   "databricks-cost-leak-hunter",
+   "Databricks",
+   "FinOps",
+   "cost optimization",
+   "DBU",
+   "tối ưu chi phí cloud",
+   "chi phí Databricks"
+  ],
+  "inputs": "Workspace Databricks Premium/Enterprise có Unity Catalog, quyền đọc system.billing.usage + system.billing.list_prices + system.compute, Databricks CLI đã xác thực, DATABRICKS_WAREHOUSE_ID, MCP databricks-workspace-mcp (tùy chọn nhưng nên có).",
+  "outputs": "Báo cáo cost-leak-report.md xếp hạng rò rỉ theo đô la/tháng, tách chi tiêu đã xác nhận và ước tính/có nguy cơ, kèm nguyên nhân và cách khắc phục cho từng mục.",
+  "limits": "Cần workspace Premium/Enterprise + Unity Catalog (Standard không có system tables); cần metastore-admin cấp quyền đọc bảng billing; cần token Databricks (DATABRICKS_HOST + DATABRICKS_TOKEN hoặc databricks auth login); giấy phép MIT theo frontmatter; thuộc hệ sinh thái Hugging Face.",
+  "path": "skills/hunted-databricks-cost-leak-hunter/SKILL.md"
+ },
+ {
   "id": 629,
   "slug": "hunted-db",
   "name": "db",
@@ -8965,7 +9114,7 @@
   "origin": "hunted",
   "status": "live",
   "has_content": true,
-  "has_source": false,
+  "has_source": true,
   "uses": 0,
   "xp": 0,
   "rating": null,
@@ -10479,6 +10628,43 @@
   "path": "skills/hunted-gingiris-growth-finder/SKILL.md"
  },
  {
+  "id": 713,
+  "slug": "hunted-gingiris-twitter-agent-ops",
+  "name": "gingiris-twitter-agent-ops",
+  "description": "Skill vận hành mạng xã hội X/Twitter (và thích ứng đa nền tảng) theo hướng có bằng chứng: lấy tư liệu từ nguồn gốc, hiệu chuẩn giọng văn, chọn dạng bài đơn hoặc thread, soạn thảo để tác giả duyệt, chỉ…",
+  "job": "Vận hành tài khoản X/Twitter bằng AI có bằng chứng: soạn thảo theo giọng tác giả, kiểm tra trước khi đăng, đọc lại sau khi đăng và tổng kết theo số liệu.",
+  "group": "Kinh doanh & Marketing",
+  "field": "Vận hành mạng xã hội",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://huggingface.co/datasets/Gingiris/gingiris-twitter-agent-ops/resolve/main/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Quy trình đăng bài có kiểm tra trước (tài khoản, bản duyệt, phạm vi, trùng lặp) và đọc lại sau (ID, link công khai, media) thay vì tin log",
+   "Số liệu tổng kết có mẫu số và cửa sổ thời gian rõ ràng, báo cáo độ không chắc chắn khi mẫu nhỏ",
+   "Sổ ledger theo dõi trạng thái từng bài, phân biệt thiếu dữ liệu với số 0"
+  ],
+  "keywords": [
+   "gingiris-twitter-agent-ops",
+   "Twitter",
+   "X",
+   "social media",
+   "vận hành mạng xã hội",
+   "content planning",
+   "đăng bài"
+  ],
+  "inputs": "Tài liệu nguồn/bài mẫu của tác giả, tài khoản + múi giờ + nhịp đăng đã duyệt, mục tiêu và định dạng mong muốn (bài đơn/thread), quyền đăng bài đã được ủy quyền.",
+  "outputs": "Bản nháp bài đăng/thread kèm ghi chú nguồn và điểm chưa chắc chắn; hoặc bài đã đăng được xác minh (ID, link công khai); sổ ledger trạng thái và báo cáo tổng kết theo số liệu.",
+  "limits": "Chỉ đăng trong phạm vi đã được ủy quyền, secret chỉ lưu trong credential store, không đưa vào bản nháp; cần kiểm tra tài liệu nền tảng và connector hiện tại thay vì sao chép endpoint cũ; cộng đồng/gói tài liệu trả phí (599 CNY) là tùy chọn, không cần để dùng skill; bản 2.3.1; giấy phép MIT; thuộc hệ sinh thái Hugging Face.",
+  "path": "skills/hunted-gingiris-twitter-agent-ops/SKILL.md"
+ },
+ {
   "id": 617,
   "slug": "hunted-gingiris-user-interview",
   "name": "gingiris-user-interview",
@@ -10492,7 +10678,7 @@
   "origin": "hunted",
   "status": "live",
   "has_content": true,
-  "has_source": false,
+  "has_source": true,
   "uses": 0,
   "xp": 0,
   "rating": null,
@@ -10799,6 +10985,42 @@
   "outputs": "Trang HTML/CSS tự chứa theo một theme; báo cáo audit; bản redesign kèm so sánh trước/sau",
   "limits": "Kiểm tra bằng trình duyệt cần cài puppeteer-core và Chrome; nếu không có thì chỉ chạy kiểm tra tĩnh",
   "path": "skills/hunted-hallmark/SKILL.md"
+ },
+ {
+  "id": 705,
+  "slug": "hunted-handoff-protocol",
+  "name": "handoff-protocol",
+  "description": "Skill định nghĩa hợp đồng di động cho việc giao việc giữa các agent: chọn subagent có giới hạn (bounded_subagent) hoặc task độc lập có thể tiếp tục (independent_task), gửi gói dispatch 4 phần, yêu cầu…",
+  "job": "Áp dụng giao thức bàn giao và lưu trữ bền vững công việc giữa nhiều agent với gói tin, biên nhận và kiểm chứng bằng chứng.",
+  "group": "Kỹ thuật & Code",
+  "field": "Quy trình & kỷ luật agent",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://huggingface.co/datasets/LucioLiu/handoff-protocol/resolve/main/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Ngăn agent tự nhận hoàn thành khi chưa có bằng chứng: mọi xác nhận phải đối chiếu file thật tại root có thẩm quyền",
+   "Schema JSON chuẩn cho packet, persistence, dispatch, closure, return và parent-verification",
+   "Cơ chế hạ cấp rõ ràng: không có adapter thì trả gói 'undelivered' thay vì giả lập kết quả"
+  ],
+  "keywords": [
+   "handoff-protocol",
+   "multi-agent",
+   "điều phối đa agent",
+   "bàn giao công việc",
+   "subagent",
+   "agent handoff"
+  ],
+  "inputs": "Mô tả công việc cần giao, lựa chọn chế độ thực thi (bounded_subagent/independent_task), khả năng adapter của host, thư mục gốc có thẩm quyền để ghi bền vững.",
+  "outputs": "Gói dispatch 4 trường, biên nhận host, gói return 4 trường, dấu vết xác minh của parent; với công việc bền vững thêm 4 biên nhận đóng việc và 4 lần đọc lại kiểm chứng.",
+  "limits": "Chỉ là giao thức/kỷ luật tài liệu, không kèm runtime, registry hay inbox; cần cài cả thư mục skill (chỉ copy SKILL.md là thiếu references/schema); bản 1.3.0; giấy phép PolyForm Noncommercial 1.0.0 (chỉ dùng phi thương mại); thuộc hệ sinh thái Hugging Face.",
+  "path": "skills/hunted-handoff-protocol/SKILL.md"
  },
  {
   "id": 378,
@@ -12184,7 +12406,7 @@
   "origin": "hunted",
   "status": "live",
   "has_content": true,
-  "has_source": false,
+  "has_source": true,
   "uses": 0,
   "xp": 0,
   "rating": null,
@@ -13348,6 +13570,43 @@
   "path": "skills/hunted-nihongo/SKILL.md"
  },
  {
+  "id": 707,
+  "slug": "hunted-nomad",
+  "name": "nomad",
+  "description": "Skill dạy agent biến một thư mục thường thành workspace nhóm AI di động, tự cấu hình theo đúng công cụ đang mở nó: tạo nhóm mới từ đầu, di chuyển (migrate) cấu hình rải rác hiện có vào khung chuẩn, ho…",
+  "job": "Biến bất kỳ thư mục nào thành workspace nhóm AI di động, dùng được trên nhiều công cụ AI (Claude Code, Codex, OpenCode, Copilot, Cursor).",
+  "group": "Kỹ thuật & Code",
+  "field": "Quy trình & kỷ luật agent",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://huggingface.co/datasets/LucioLiu/nomad/resolve/main/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Nhóm AI mang theo được giữa các công cụ mà không mất cá tính/bộ nhớ",
+   "Quy trình migrate có dry-run preview và chốt phê duyệt trước khi ghi file",
+   "Quy tắc chống hardcode và cổng xác nhận mặc định thận trọng, tránh rò rỉ thông tin riêng tư vào template"
+  ],
+  "keywords": [
+   "nomad",
+   "portable workspace",
+   "multi-agent",
+   "AI team",
+   "Claude Code",
+   "harness",
+   "workspace di động"
+  ],
+  "inputs": "Thư mục đích (trống hoặc đã có cấu hình agent), lựa chọn 1 trong 3 đường (tạo mới/migrate/mount), ngôn ngữ làm việc, team-config.json (tên nhóm, hệ điều hành, kênh thông báo, cổng xác nhận).",
+  "outputs": "Thư mục nhóm AI theo khung Nomad (team-config.json, cấu trúc bộ nhớ, quy tắc cộng tác, tài liệu quản trị), sẵn sàng mở bằng bất kỳ harness nào được hỗ trợ.",
+  "limits": "Chỉ là skill tài liệu + script Node tùy chọn, không phải sản phẩm cài đặt; lớp node (hooks) là tăng tốc tùy chọn trên lớp markdown; bản 0.5 (cập nhật 2026-07-23); giấy phép PolyForm Noncommercial 1.0.0 (chỉ dùng phi thương mại); thuộc hệ sinh thái Hugging Face.",
+  "path": "skills/hunted-nomad/SKILL.md"
+ },
+ {
   "id": 646,
   "slug": "hunted-north-star-metric",
   "name": "north-star-metric",
@@ -13669,6 +13928,81 @@
   "outputs": "Báo cáo điểm nghẽn hiệu năng kèm bằng chứng profiler và kết quả kiểm chứng lại",
   "limits": "Cần môi trường chạy được profiler và tái hiện được baseline; kết quả đo phụ thuộc máy và dữ liệu test; cần công cụ hỗ trợ SKILL.md.",
   "path": "skills/hunted-perf-profiler/SKILL.md"
+ },
+ {
+  "id": 694,
+  "slug": "hunted-persian",
+  "name": "persian",
+  "description": "Skill của KiaroSama/Revayat-Novel-Skill (trong repo Revayat-Novel-Skill, thư mục skills/persian). Hai việc: Craft — dịch EN↔FA đúng như dịch giả giỏi (đúng ngữ điệu/register, đầy đủ, trung thực, xoá d…",
+  "job": "Dịch Anh↔Ba Tư như dịch giả chuyên nghiệp và sửa lỗi cơ học của văn bản Ba Tư (RTL, ZWNJ, chữ ی/ک, số, dấu câu).",
+  "group": "Nội dung & Viết lách",
+  "field": "Dịch thuật",
+  "region": "Iran",
+  "language": "en",
+  "source_url": "https://github.com/KiaroSama/Revayat-Novel-Skill/blob/main/skills/persian/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Quy trình dịch 5 bước + 6 ống kính rà soát (dịch ngược, thuật ngữ, giọng AI, trôi chảy...)",
+   "56 quy tắc pitfalls với ví dụ EN↔FA cụ thể, xoá dấu vết 'văn AI'",
+   "Linter dòng lệnh revayat-novel persian-lint kiểm tra/sửa cơ học (chữ, ZWNJ, dấu câu, số)"
+  ],
+  "keywords": [
+   "persian",
+   "dịch Anh-Ba Tư",
+   "EN-FA translation",
+   "RTL",
+   "ZWNJ",
+   "نیم‌فاصله",
+   "dịch giả"
+  ],
+  "inputs": "Văn bản tiếng Anh hoặc Ba Tư cần dịch/sửa (câu ngắn, bài viết, chương truyện tranh)",
+  "outputs": "Bản dịch Ba Tư/Anh tự nhiên như dịch giả chuyên nghiệp, đã qua linter, kèm 2–3 câu giải thích lựa chọn quan trọng",
+  "limits": "Nằm trong repo Revayat-Novel-Skill (GPL-3.0-or-later theo frontmatter của skill chị em revayat-novel); một số tuyến cần chạy binary revayat-novel (persian-lint, persian-lookup) — nếu không chạy được script thì áp dụng tay theo references/typography-and-rtl.md. Dịch trung thực cả nội dung nhạy cảm như văn bản gốc, không tự kiểm duyệt.",
+  "path": "skills/hunted-persian/SKILL.md"
+ },
+ {
+  "id": 692,
+  "slug": "hunted-persian-rtl",
+  "name": "persian-rtl",
+  "description": "Skill của mkarami313/Claude-skill (MIT). Sửa các lỗi RTL kinh điển của Claude: lật layout 2 lần (flex-row-reverse trên dir=rtl), dùng left/right thay cho logical properties, mirror nhầm icon không đượ…",
+  "job": "Xây, rà soát hoặc sửa giao diện web RTL tiếng Ba Tư: CSS logical, Tailwind, mirror icon, bidi, chuẩn hoá chữ/số, ngày Jalali, font — kèm script lint RTL.",
+  "group": "Kỹ thuật & Code",
+  "field": "Công cụ lập trình",
+  "region": "Iran",
+  "language": "en",
+  "source_url": "https://github.com/mkarami313/Claude-skill/blob/main/skills/persian-rtl/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Mô hình hướng đúng: dir trên html + logical properties/Tailwind ms-/me-/ps-/pe-, không row-reverse",
+   "Chuẩn hoá chữ ي/ك và số Ba Tư/Ả Rập trước khi lưu/tìm kiếm — lỗi làm hỏng dữ liệu chứ không chỉ giao diện",
+   "Kèm script lint RTL (rtl_lint.py) + tài liệu Jalali, typography, text-data"
+  ],
+  "keywords": [
+   "persian-rtl",
+   "RTL",
+   "giao diện Ba Tư",
+   "CSS logical",
+   "Tailwind RTL",
+   "Jalali",
+   "ZWNJ",
+   "bidi"
+  ],
+  "inputs": "Trang/mẫu/component web cần tạo, chuyển đổi hoặc sửa lỗi RTL cho người dùng Ba Tư",
+  "outputs": "Giao diện RTL đúng chuẩn (CSS logical, icon mirror đúng, chữ/số chuẩn hoá, ngày Jalali, font Ba Tư) + báo cáo lint trước/sau",
+  "limits": "Giấy phép MIT, repo mkarami313/Claude-skill. Cần tự kiểm tra trực quan trên trình duyệt ở cả mobile và desktop với từ Ba Tư dài và nội dung Anh–Ba Tư lẫn nhau; skill không tự sửa code mà hướng dẫn agent sửa.",
+  "path": "skills/hunted-persian-rtl/SKILL.md"
  },
  {
   "id": 440,
@@ -14533,6 +14867,43 @@
   "path": "skills/hunted-requesting-code-review/SKILL.md"
  },
  {
+  "id": 695,
+  "slug": "hunted-revayat-novel",
+  "name": "revayat-novel",
+  "description": "Skill của KiaroSama/Revayat-Novel-Skill (GPL-3.0-or-later). Quy trình 6 giai đoạn: (1) dịch ban đầu bằng skill persian đi kèm, giữ giọng người kể và hội thoại tự nhiên, khoá thuật ngữ qua glossary; (2…",
+  "job": "Dịch cả cuốn sách hoặc truyện web sang tiếng Ba Tư theo quy trình 6 giai đoạn và giao file Word chỉnh sửa được, giữ nguyên hình ảnh, chú thích và mục lục.",
+  "group": "Nội dung & Viết lách",
+  "field": "Dịch thuật",
+  "region": "Iran",
+  "language": "en",
+  "source_url": "https://github.com/KiaroSama/Revayat-Novel-Skill/blob/main/skills/revayat-novel/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Quy trình 6 giai đoạn khép kín: dịch – dàn trang – rà soát độc lập – sửa – kiểm tra lại – nghiệm thu",
+   "Giữ nguyên hình ảnh, chú thích thật, mục lục bấm được, font Vazirmatn nhúng trong DOCX RTL",
+   "Khoá thuật ngữ qua glossary + nhật ký workflow để có thể tiếp tục dịch dở"
+  ],
+  "keywords": [
+   "revayat-novel",
+   "dịch sách",
+   "book translation",
+   "dịch sang Ba Tư",
+   "DOCX RTL",
+   "Vazirmatn",
+   "OCR"
+  ],
+  "inputs": "Sách/truyện web cần dịch (PDF, EPUB, DOCX, văn bản, link web, chương đã lưu)",
+  "outputs": "File Word (.docx) tiếng Ba Tư đã dịch, RTL, giữ ảnh/chú thích/mục lục, kèm nhật ký workflow",
+  "limits": "Giấy phép GPL-3.0-or-later. Cần binary revayat-novel và công cụ phụ (Tesseract cho OCR, Word/LibreOffice để kiểm chứng trực quan); hỏi trước khi dùng subagent song song hoặc OCR sách dài; bản dịch chưa kiểm chứng không được gọi là bản cuối.",
+  "path": "skills/hunted-revayat-novel/SKILL.md"
+ },
+ {
   "id": 611,
   "slug": "hunted-reverse-prompt-engineer",
   "name": "Reverse Prompt Engineer",
@@ -14617,7 +14988,7 @@
   "origin": "hunted",
   "status": "live",
   "has_content": true,
-  "has_source": false,
+  "has_source": true,
   "uses": 0,
   "xp": 0,
   "rating": null,
@@ -14921,6 +15292,42 @@
   "path": "skills/hunted-session-analytics/SKILL.md"
  },
  {
+  "id": 708,
+  "slug": "hunted-sharpen-first",
+  "name": "sharpen-first",
+  "description": "Skill kỷ luật làm rõ yêu cầu cho mọi việc, không chỉ riêng code: khi mục tiêu có nhiều cách hiểu, việc lớn thiếu tiêu chí thành công, hoặc người dùng thừa nhận chưa nghĩ kỹ, agent dùng câu hỏi 'khó sa…",
+  "job": "Mài sắc yêu cầu mơ hồ thành tờ đồng thuận một trang trước khi bắt tay làm, bằng câu hỏi trắc nghiệm tối đa 5 câu kèm gợi ý.",
+  "group": "Kỹ thuật & Code",
+  "field": "Quy trình & kỷ luật agent",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://huggingface.co/datasets/LucioLiu/sharpen-first/resolve/main/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Ngăn làm sai hướng vì yêu cầu mơ hồ — nguyên nhân số một gây output kém theo skill",
+   "Mỗi câu hỏi đều có lối thoát (không biết → theo gợi ý, ghi [Assumption]) nên không bao giờ dồn người dùng vào chân tường",
+   "Có lối tắt guess-and-confirm cho việc nhỏ, không thẩm vấn 5 câu vì chuyện vặt"
+  ],
+  "keywords": [
+   "sharpen-first",
+   "requirement clarification",
+   "làm rõ yêu cầu",
+   "consensus sheet",
+   "prompt",
+   "grill me"
+  ],
+  "inputs": "Yêu cầu ban đầu mơ hồ của người dùng (mục tiêu, bối cảnh nếu có); chế độ thường hoặc deep-grill khi người dùng yêu cầu 'grill me'.",
+  "outputs": "Tờ đồng thuận một trang (mục tiêu, ngoài phạm vi, tiêu chí thành công có cách kiểm chứng, giả định, mục còn mở) đã được người dùng xác nhận; hoặc prompt 7 phần sẵn sàng copy-paste sang AI khác.",
+  "limits": "Chỉ kích hoạt khi yêu cầu thực sự mơ hồ hoặc việc lớn thiếu tiêu chí — việc rõ ràng thì làm thẳng, không mài sắc vì nghi thức; không tự sinh tiêu chí thay người dùng; giấy phép PolyForm Noncommercial 1.0.0 (chỉ dùng phi thương mại); thuộc hệ sinh thái Hugging Face.",
+  "path": "skills/hunted-sharpen-first/SKILL.md"
+ },
+ {
   "id": 531,
   "slug": "hunted-shortcutforge",
   "name": "shortcutforge",
@@ -15062,6 +15469,42 @@
   "outputs": "Danh sách kiểm tra lần lượt theo link, meta, mobile, hiệu năng, accessibility và thông tin cá nhân",
   "limits": "Chỉ kiểm tra và liệt kê, không tự sửa lỗi; mức sâu của từng mục tùy mô tả trong SKILL.md",
   "path": "skills/hunted-site-launch-checklist/SKILL.md"
+ },
+ {
+  "id": 690,
+  "slug": "hunted-skill",
+  "name": "اسکیل ویراستار متن فارسی",
+  "description": "Skill của بانک اسکیل فارسی همیار وب (hamyarweb.ir), miễn phí. Dạy Claude biên tập văn bản tiếng Ba Tư lộn xộn, nhiều lỗi gõ: sửa khoảng trắng sai (می روم → می‌روم, کتاب ها → کتاب‌ها), đổi chữ Ả Rập ي/…",
+  "job": "Biên tập và sửa lỗi văn bản tiếng Ba Tư (chính tả, نیم‌فاصله, chữ ی/ک, số) cho mạch lạc, đúng chuẩn.",
+  "group": "Nội dung & Viết lách",
+  "field": "Viết & Giao tiếp",
+  "region": "Iran",
+  "language": "fa",
+  "source_url": "https://hamyarweb.ir/skills/persian-editor/",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Sửa نیم‌فاصله (ZWNJ) và chữ ی/ک Ba Tư — lỗi đặc thù mà AI thường bỏ qua",
+   "Chuyển số sang số Ba Tư nhưng giữ nguyên link và địa chỉ web",
+   "Làm câu dài trôi chảy và báo cáo rõ những chỗ đã sửa"
+  ],
+  "keywords": [
+   "ویراستار فارسی",
+   "biên tập tiếng Ba Tư",
+   "Persian editor",
+   "نیم‌فاصله",
+   "ZWNJ",
+   "chính tả Ba Tư"
+  ],
+  "inputs": "Văn bản tiếng Ba Tư cần biên tập (bài đăng Instagram, thư hành chính, bài viết, nội dung web)",
+  "outputs": "Văn bản tiếng Ba Tư đã biên tập sạch lỗi, câu trôi chảy, kèm danh sách thay đổi",
+  "limits": "Miễn phí; tải file zip cần đăng nhập bằng số mobile trên hamyarweb.ir. Chuẩn Agent Skills mở, chạy trên Claude/Claude Code/Codex/Gemini CLI; một số skill trong ngân hàng kèm script Python cần bật Code execution trong Claude.",
+  "path": "skills/hunted-skill/SKILL.md"
  },
  {
   "id": 498,
@@ -15420,6 +15863,42 @@
   "path": "skills/hunted-stack-diagram/SKILL.md"
  },
  {
+  "id": 683,
+  "slug": "hunted-startup-consultant",
+  "name": "startup-consultant",
+  "description": "Agent tư vấn tăng trưởng cho startup, chuyên về launch Product Hunt, marketing mã nguồn mở (OSS) và audit go-to-market. Đưa ra đánh giá chiến lược cấp chuyên gia và khuyến nghị hành động, gồm framewor…",
+  "job": "Tư vấn tăng trưởng startup: audit launch Product Hunt, marketing mã nguồn mở và chiến lược go-to-market.",
+  "group": "Kinh doanh & Marketing",
+  "field": "Chiến lược kinh doanh",
+  "region": "Toàn cầu",
+  "language": "zh-CN",
+  "source_url": "https://huggingface.co/datasets/Gingiris/startup-consultant/resolve/main/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Audit launch Product Hunt có khung thời điểm cụ thể, không chỉ lời khuyên chung",
+   "Review OSS toàn diện cả repo, README và phân phối",
+   "Kết quả là sprint 2 tuần xếp theo ưu tiên, làm được ngay"
+  ],
+  "keywords": [
+   "startup-consulting",
+   "product-hunt",
+   "open-source-marketing",
+   "go-to-market",
+   "product-market-fit",
+   "tư vấn startup"
+  ],
+  "inputs": "Thông tin startup (sản phẩm, repo mã nguồn mở, kế hoạch launch, dữ liệu tăng trưởng hiện tại); câu hỏi chiến lược cần review.",
+  "outputs": "Báo cáo audit chiến lược (launch Product Hunt, OSS, GTM) kèm khuyến nghị hành động và sprint tăng trưởng 2 tuần.",
+  "limits": "Thuộc hệ sinh thái Hugging Face; cần tài khoản Hub/token HF hoặc CLI hf để tải; cài bằng `clawhub install startup-consultant`; giấy phép MIT (LICENSE trong dataset). Mặc định cho dev/mã nguồn mở/B2B SaaS; hiệu quả tùy chất lượng dữ liệu startup cung cấp.",
+  "path": "skills/hunted-startup-consultant/SKILL.md"
+ },
+ {
   "id": 301,
   "slug": "hunted-startup-idea-generator",
   "name": "Startup Idea Generator",
@@ -15454,6 +15933,42 @@
   "outputs": "Kế hoạch kinh doanh cho startup số trong bảng markdown: tên, one-liner, persona, pain points, value propositions, kênh bán hàng, doanh thu, chi phí, validation, thách thức.",
   "limits": "Đây là prompt dùng trong phiên chat với chatbot AI, hiệu quả tùy mô hình; ý tưởng và số liệu (chi phí năm đầu, doanh thu) do AI ước tính, chưa qua nghiên cứu thị trường thật — cần kiểm chứng trước khi đầu tư; nội dung prompt thuộc giấy phép CC0 của kho nguồn.",
   "path": "skills/hunted-startup-idea-generator/SKILL.md"
+ },
+ {
+  "id": 682,
+  "slug": "hunted-startup-launch-playbook",
+  "name": "startup-launch-playbook",
+  "description": "Playbook từng bước cho startup giai đoạn đầu: kiểm chứng MVP, các kênh traction ban đầu và chiến thuật tăng trưởng do founder tự làm. Phân biệt rõ chỉ số B2B (MRR/CAC/LTV) với 2C (D1/D7/D30 retention,…",
+  "job": "Đưa startup giai đoạn đầu từ pre-seed tới 1.000 người dùng đầu tiên.",
+  "group": "Kinh doanh & Marketing",
+  "field": "Chiến lược kinh doanh",
+  "region": "Toàn cầu",
+  "language": "zh-CN",
+  "source_url": "https://huggingface.co/datasets/Gingiris/startup-launch-playbook/resolve/main/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Lộ trình cụ thể theo mốc 10 → 100 → 1.000 người dùng",
+   "Framework kiểm chứng MVP trước khi mở rộng quy mô",
+   "Có bản 2C riêng với chỉ số lưu giữ và kênh cộng đồng/video ngắn/KOL"
+  ],
+  "keywords": [
+   "startup-launch",
+   "MVP",
+   "first-1000-users",
+   "traction",
+   "go-to-market",
+   "khởi nghiệp"
+  ],
+  "inputs": "Mô tả sản phẩm và giai đoạn startup (pre-seed, đã có MVP hay chưa); đối tượng B2B hay 2C; kênh hiện có.",
+  "outputs": "Kế hoạch launch từng bước (kiểm chứng MVP, kênh traction, chiến thuật founder-led growth tới 1.000 user đầu tiên).",
+  "limits": "Thuộc hệ sinh thái Hugging Face; cần tài khoản Hub/token HF hoặc CLI hf để tải; cài bằng `clawhub install startup-launch-playbook`; giấy phép MIT (LICENSE trong dataset). Mặc định cho dev/mã nguồn mở/B2B SaaS; sản phẩm 2C dùng phần hướng dẫn riêng.",
+  "path": "skills/hunted-startup-launch-playbook/SKILL.md"
  },
  {
   "id": 638,
@@ -16245,6 +16760,42 @@
   "path": "skills/hunted-tra-loi-danh-gia-shop/SKILL.md"
  },
  {
+  "id": 709,
+  "slug": "hunted-track-record",
+  "name": "track-record",
+  "description": "Skill vòng lặp hiệu chuẩn phán đoán: chỉ ghi những phán đoán quan trọng, thực sự không chắc chắn và có thể quan sát kết quả sau này — ghi dưới dạng 'đặt cược rằng…' kèm xác suất số (cấm tính từ mơ hồ …",
+  "job": "Ghi lại các phán đoán quan trọng của AI kèm xác suất số, đối chiếu với thực tế sau đó và rút thành quy tắc từ sai lệch lặp lại.",
+  "group": "Kỹ thuật & Code",
+  "field": "Quy trình & kỷ luật agent",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://huggingface.co/datasets/LucioLiu/track-record/resolve/main/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Buộc AI đối mặt với phán đoán cũ bằng bằng chứng thực tế thay vì chạy mãi theo cảm tính chưa từng kiểm chứng",
+   "Cơ chế đối chiếu cưỡng chế: hết hạn phải chọn 1 trong 3 hướng, không có lựa chọn 'đợi thêm'",
+   "Ngưỡng nâng cấp định lượng rõ ràng (thiên lệch lặp ≥2 lần → quy tắc; quy tắc vi phạm ≥1 lần → cơ chế)"
+  ],
+  "keywords": [
+   "track-record",
+   "calibration",
+   "prediction ledger",
+   "hiệu chuẩn phán đoán",
+   "sổ phán đoán",
+   "bias"
+  ],
+  "inputs": "Phán đoán quan trọng, không chắc chắn của AI (dự đoán, lựa chọn công nghệ, đánh giá rủi ro) kèm căn cứ, xác suất số và mốc kích hoạt đối chiếu quan sát được.",
+  "outputs": "Sổ phán đoán (ledger) dạng bảng Markdown, các mục đã đối chiếu kèm kết quả thực tế, và quy tắc/cơ chế được rút ra từ thiên lệch lặp lại.",
+  "limits": "Chỉ là kỷ luật, không kèm engine tự đối chiếu hay backend thống kê; file references viết bằng tiếng Trung; không ghi phán đoán hiển nhiên hoặc không có sự kiện đối chiếu; giấy phép PolyForm Noncommercial 1.0.0 (chỉ dùng phi thương mại); thuộc hệ sinh thái Hugging Face.",
+  "path": "skills/hunted-track-record/SKILL.md"
+ },
+ {
   "id": 584,
   "slug": "hunted-train-sentence-transformers",
   "name": "train-sentence-transformers",
@@ -16530,6 +17081,42 @@
   "outputs": "Màn hình đã sửa theo từng lượt, hết dấu hiệu slop",
   "limits": "Cần clone repo về máy để cài; chất lượng sửa phụ thuộc vào hướng thiết kế bạn cung cấp",
   "path": "skills/hunted-unslop/SKILL.md"
+ },
+ {
+  "id": 710,
+  "slug": "hunted-user-md",
+  "name": "user-md",
+  "description": "Skill kỷ luật hồ sơ người dùng bằng file Markdown: USER.md 5 mục (Who I am, How I work, Our relationship, What I'm up to, Learned by your agent) + USER.local.md (gitignored) cho thông tin chỉ đúng trê…",
+  "job": "Giữ hiểu biết của AI về người dùng trong file USER.md do chính người dùng sở hữu, có 2 làn viết tay và agent-ghi-chép kèm dấu vết.",
+  "group": "Kỹ thuật & Code",
+  "field": "Quy trình & kỷ luật agent",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://huggingface.co/datasets/LucioLiu/user-md/resolve/main/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Hồ sơ người dùng thuộc về người dùng: file Markdown thường, mang theo khi chuyển thư mục/máy/công cụ",
+   "Hai làn tách bạch chống agent tự ý viết lại ý người dùng, mọi thay đổi đều để lại dấu vết",
+   "Quy tắc định tuyến 3 dòng rõ ràng: thông tin nào hết đúng khi đổi máy/dự án/vai trò thì không vào USER.md chính"
+  ],
+  "keywords": [
+   "user-md",
+   "USER.md",
+   "user profile",
+   "hồ sơ người dùng",
+   "personalization",
+   "cá nhân hóa"
+  ],
+  "inputs": "Sở thích, phong cách làm việc, quyết định và phản hồi của người dùng qua các phiên; template USER.md/USER.local.md kèm theo skill.",
+  "outputs": "Bộ file USER.md (5 mục) + USER.local.md (gitignored) + file tràn user/*.md, với làn agent-ghi-chép có ngày, nguồn và nhãn độ tin cậy; đề xuất nâng cấp mục lên làn viết tay khi đủ ngưỡng.",
+  "limits": "Chỉ là kỷ luật hồ sơ, không kèm hệ thống bộ nhớ/runtime tự động; file references viết bằng tiếng Trung; USER.local.md bắt buộc gitignore, không commit; USER.md chứa PII nên phải rà soát trước khi công khai; bản 1.1.0; giấy phép PolyForm Noncommercial 1.0.0 (chỉ dùng phi thương mại); thuộc hệ sinh thái Hugging Face.",
+  "path": "skills/hunted-user-md/SKILL.md"
  },
  {
   "id": 222,
@@ -21346,6 +21933,44 @@
   "outputs": "Thao tác hoàn tất ngay trên HubSpot: liên hệ, giao dịch, công ty, ticket và tương tác email",
   "limits": "Cần kết nối HubSpot qua Composio (Rube MCP); quyền thao tác theo tài khoản HubSpot của bạn",
   "path": "archived/hubspot-automation/SKILL.md"
+ },
+ {
+  "id": 693,
+  "slug": "hunted-iran-payments",
+  "name": "iran-payments",
+  "description": "Skill của mkarami313/Claude-skill (MIT). Áp dụng luồng chuẩn cho mọi cổng Iran: tạo bản ghi Payment (Pending, số tiền Rial) trước khi gọi cổng → nhận token (ZarinPal: authority, Zibal: trackId) → call…",
+  "job": "Tích hợp, rà soát hoặc sửa cổng thanh toán trực tuyến Iran (ZarinPal, Zibal và mọi PSP Iran): luồng callback → verify an toàn, Rial/Toman, idempotency, đối soát.",
+  "group": "Kỹ thuật & Code",
+  "field": "Thanh toán & Cổng thanh toán",
+  "region": "Iran",
+  "language": "en",
+  "source_url": "https://github.com/mkarami313/Claude-skill/blob/main/skills/iran-payments/SKILL.md",
+  "origin": "archived",
+  "status": "archived",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Luồng callback → verify an toàn: callback chỉ là gợi ý, chỉ verify server-side mới quyết định",
+   "Chống tính tiền 2 lần: verify idempotent + trạng thái Unknown khi lỗi mạng + đối soát nền",
+   "Tài liệu riêng ZarinPal, Zibal, C#/.NET và checklist audit 8 điểm theo mức nghiêm trọng"
+  ],
+  "keywords": [
+   "iran-payments",
+   "ZarinPal",
+   "Zibal",
+   "cổng thanh toán Iran",
+   "IPG",
+   "Rial",
+   "Toman",
+   "payment gateway"
+  ],
+  "inputs": "Mã nguồn web app/bot/backend cửa hàng cần thêm hoặc rà soát cổng thanh toán Iran",
+  "outputs": "Luồng thanh toán an toàn (request/callback/verify, idempotent, đối soát) hoặc báo cáo audit theo file:line – quy tắc – cách sửa",
+  "limits": "Giấy phép MIT, repo mkarami313/Claude-skill. Với PSP khác (IDPay, Pay.ir, PayPing, Vandar, IPG ngân hàng) phải lấy tài liệu chính thức hiện hành trước khi viết code, không viết endpoint từ trí nhớ; không dùng cho mua hàng trong ứng dụng Cafe Bazaar/Myket, chuyển khoản thẻ–thẻ hay crypto.",
+  "path": "archived/hunted-iran-payments/SKILL.md"
  },
  {
   "id": 174,
