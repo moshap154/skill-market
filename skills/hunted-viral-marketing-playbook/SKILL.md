@@ -52,5 +52,5 @@ https://huggingface.co/datasets/Gingiris/viral-marketing-playbook/resolve/main/S
 
 ## Ghi chú
 
-- Tình trạng link: Kiểm tra 30/11/2026: link nguồn mở được.
+- Tình trạng link: Kiểm tra 01/12/2026: link nguồn mở được.
 - Nội dung gốc đầy đủ đã lưu trong Kho Lưu Trữ (3197 ký tự, kéo ngày 2026-11-30) — xem file source.md cùng thư mục.

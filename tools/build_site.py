@@ -8,6 +8,7 @@ Chỉ dùng thư viện chuẩn. Chạy: python3 tools/build_site.py
 import json
 import re
 import shutil
+from datetime import date
 from pathlib import Path
 
 HOME = Path.home()
@@ -69,6 +70,25 @@ def main():
     index = json.loads((SRC / "index.json").read_text(encoding="utf-8"))
     sync = json.loads((SRC / "sync-state.json").read_text(encoding="utf-8"))
 
+    # Quy tắc "skill mới phải kéo đủ nội dung rồi mới lên GitHub/site":
+    # skill live chưa có source.md mà mới xuất hiện trong 3 ngày qua thì giữ
+    # lại khỏi site lần này (nội dung được kéo trong chu trình đồng bộ, tối đa
+    # 20 file/ngày); quá 3 ngày vẫn chưa kéo được thì cho lên kèm báo cáo để
+    # user biết skill nào lên site mà chưa đủ nội dung.
+    HOLD_DAYS = 3
+    first_seen = {}
+    fs_path = SRC / "hidden_files" / "first-seen.json"
+    if fs_path.exists():
+        try:
+            first_seen = json.loads(fs_path.read_text(encoding="utf-8"))
+        except Exception:
+            first_seen = {}
+    try:
+        exp_d = date.fromisoformat((sync.get("exported_at") or "")[:10])
+    except Exception:
+        exp_d = None
+    held_slugs = []
+
     records = []
     missing = []
     for item in index:
@@ -76,6 +96,16 @@ def main():
         if not path.exists():
             missing.append(item["path"])
             continue
+        has_source = (SRC / Path(item["path"]).parent / "source.md").exists()
+        if item["status"] == "live" and not has_source and exp_d is not None:
+            fs = first_seen.get(str(item.get("id")))
+            if fs:
+                try:
+                    if (exp_d - date.fromisoformat(fs)).days < HOLD_DAYS:
+                        held_slugs.append(item["slug"])
+                        continue
+                except Exception:
+                    pass
         raw = path.read_text(encoding="utf-8")
         fm, body = parse_frontmatter(raw)
         sec = parse_sections(body)
@@ -95,7 +125,7 @@ def main():
             "origin": item.get("origin") or "",
             "status": item["status"],
             "has_content": bool(item.get("has_content")),
-            "has_source": (SRC / Path(item["path"]).parent / "source.md").exists(),
+            "has_source": has_source,
             "uses": item.get("uses", 0),
             "xp": item.get("xp", 0),
             "rating": item.get("rating"),
@@ -119,6 +149,8 @@ def main():
         "total": sync.get("total"),
         "groups": sync.get("groups"),
         "skills_in_json": len(records),
+        "held_for_content": len(held_slugs),
+        "held_slugs": held_slugs,
     }
     (OUT / "data" / "meta.json").write_text(
         json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -151,10 +183,11 @@ def main():
     print(f"index: {len(index)} skill | records: {len(records)} "
           f"(live {live_n}, archived {arch_n})")
     print(f"file .md đã copy: {copied}")
+    print(f"giữ lại chờ đủ nội dung: {held_slugs if held_slugs else 'không có'}")
     print(f"meta: {meta}")
     print(f"thiếu file nguồn: {missing if missing else 'không có'}")
     print(f"bản ghi thiếu name/slug/group: {bad if bad else 'không có'}")
-    if missing or bad or len(records) != len(index):
+    if missing or bad or len(records) + len(held_slugs) != len(index):
         raise SystemExit("BUILD CÓ LỖI — xem các dòng trên")
 
 
