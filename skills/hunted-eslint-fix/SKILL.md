@@ -51,5 +51,5 @@ https://github.com/laolaoshiren/claude-code-skills-zh/blob/main/skills/eslint-fi
 
 ## Ghi chú
 
-- Tình trạng link: Kiểm tra 01/12/2026: link nguồn mở được.
+- Tình trạng link: Kiểm tra 02/12/2026: link nguồn mở được.
 - Nội dung gốc đầy đủ đã lưu trong Kho Lưu Trữ (1741 ký tự, kéo ngày 2026-11-25) — xem file source.md cùng thư mục.
