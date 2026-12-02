@@ -52,5 +52,5 @@ https://hamyarweb.ir/skills/persian-office-docs/
 
 ## Ghi chú
 
-- Tình trạng link: Kiểm tra 01/12/2026: link nguồn mở được.
+- Tình trạng link: Kiểm tra 02/12/2026: link nguồn mở được.
 - Kho Lưu Trữ chưa có nội dung gốc đầy đủ cho skill này (chỉ có metadata).

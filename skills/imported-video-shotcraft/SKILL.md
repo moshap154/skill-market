@@ -52,5 +52,5 @@ https://github.com/Vincentwei1021/video-shotcraft/blob/main/SKILL.md
 
 ## Ghi chú
 
-- Tình trạng link: Kiểm tra 01/12/2026: link nguồn mở được.
+- Tình trạng link: Kiểm tra 02/12/2026: link nguồn mở được.
 - Nội dung gốc đầy đủ đã lưu trong Kho Lưu Trữ (11259 ký tự, kéo ngày 2026-11-20) — xem file source.md cùng thư mục.
