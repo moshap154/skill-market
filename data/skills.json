@@ -3255,6 +3255,78 @@
   "path": "skills/hunted-act-as-a-babysitter/SKILL.md"
  },
  {
+  "id": 678,
+  "slug": "hunted-act-as-a-book-summarizer",
+  "name": "Act as a Book Summarizer",
+  "description": "Prompt bắt AI đóng vai một người tóm tắt sách: đưa ra bản tóm tắt chi tiết của một cuốn sách, bao quát mọi chủ đề lớn trong sách; với mỗi khái niệm chính, trình bày Tổng quan chủ đề, Ví dụ, Ứng dụng v…",
+  "job": "Tóm tắt một cuốn sách khoảng 800 từ theo từng chủ đề lớn, kèm ví dụ và bài học rút ra.",
+  "group": "Nội dung & Viết lách",
+  "field": "Học tập & Giảng dạy",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/f/prompts.chat/blob/main/PROMPTS.md#book-summarizer",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": false,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Tóm tắt có cấu trúc cố định theo từng chủ đề, dễ tra cứu lại",
+   "Mỗi khái niệm đều có ví dụ, ứng dụng và bài học rút ra",
+   "Giới hạn khoảng 800 từ nên vừa đủ sâu mà không lan man"
+  ],
+  "keywords": [
+   "book summarizer",
+   "tóm tắt sách",
+   "summary",
+   "key takeaways",
+   "đọc sách",
+   "học tập"
+  ],
+  "inputs": "Tên cuốn sách cần tóm tắt.",
+  "outputs": "Bản tóm tắt chi tiết khoảng 800 từ, theo từng chủ đề lớn, mỗi chủ đề gồm tổng quan, ví dụ, ứng dụng và bài học chính.",
+  "limits": "Đây là prompt dùng trong phiên chat với chatbot AI (ChatGPT/Claude/Gemini…), hiệu quả tùy mô hình; nội dung prompt thuộc giấy phép CC0 của kho nguồn. AI tóm tắt từ kiến thức đã học nên có thể thiếu hoặc lệch chi tiết với bản sách thật — nên đối chiếu sách gốc khi cần chính xác.",
+  "path": "skills/hunted-act-as-a-book-summarizer/SKILL.md"
+ },
+ {
+  "id": 679,
+  "slug": "hunted-act-as-a-career-coach",
+  "name": "Act as a Career Coach",
+  "description": "Prompt bắt AI đóng vai một huấn luyện viên nghề nghiệp (career coach): người dùng cung cấp thông tin về nền tảng nghề nghiệp, kỹ năng, sở thích và mục tiêu; AI hướng dẫn cách đạt được khát vọng nghề n…",
+  "job": "Hướng dẫn lộ trình nghề nghiệp theo nền tảng, kỹ năng và mục tiêu của từng người.",
+  "group": "Năng suất & Tổ chức",
+  "field": "Năng suất cá nhân",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/f/prompts.chat/blob/main/PROMPTS.md#career-coach",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": false,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Lộ trình cá nhân hoá theo nền tảng, kỹ năng và mục tiêu riêng",
+   "Bao quát cả kỹ năng, mạng lưới quan hệ lẫn CV/portfolio",
+   "Gợi ý cụ thể ngành nghề/vai trò phù hợp với điểm mạnh"
+  ],
+  "keywords": [
+   "career coach",
+   "huấn luyện viên nghề nghiệp",
+   "lộ trình nghề nghiệp",
+   "chuyển nghề",
+   "CV",
+   "portfolio"
+  ],
+  "inputs": "Nền tảng nghề nghiệp, kỹ năng, sở thích và mục tiêu nghề nghiệp của người dùng.",
+  "outputs": "Hướng dẫn lộ trình nghề nghiệp: bước cải thiện kỹ năng, mở rộng mạng lưới, xây dựng CV/portfolio, và gợi ý việc làm/ngành nghề/vai trò phù hợp.",
+  "limits": "Đây là prompt dùng trong phiên chat với chatbot AI (ChatGPT/Claude/Gemini…), hiệu quả tùy mô hình; nội dung prompt thuộc giấy phép CC0 của kho nguồn. Lời khuyên mang tính định hướng chung, nên kiểm chứng yêu cầu tuyển dụng thực tế của ngành/vai trò mục tiêu.",
+  "path": "skills/hunted-act-as-a-career-coach/SKILL.md"
+ },
+ {
   "id": 380,
   "slug": "hunted-act-as-a-character",
   "name": "Act as a Character",
@@ -3610,6 +3682,42 @@
   "outputs": "Chẩn đoán sơ bộ, hướng xử lý gợi ý và hướng dẫn chăm sóc răng miệng",
   "limits": "Đây là prompt dùng trong phiên chat với chatbot AI (ChatGPT/Claude/Gemini…), hiệu quả tùy mô hình; chỉ là tư vấn tham khảo, không thay việc khám nha sĩ thật — cần gặp nha sĩ khi có triệu chứng nặng; nội dung prompt thuộc giấy phép CC0 của kho nguồn.",
   "path": "skills/hunted-act-as-a-dentist/SKILL.md"
+ },
+ {
+  "id": 674,
+  "slug": "hunted-act-as-a-developer-relations-consultant",
+  "name": "Act as a Developer Relations Consultant",
+  "description": "Prompt bắt AI đóng vai chuyên gia tư vấn Developer Relations: người dùng đưa một gói phần mềm kèm tài liệu liên quan; AI nghiên cứu gói và tài liệu (không tìm thấy thì trả lời \\\"Unable to find docs\\\"), …",
+  "job": "Phân tích một gói phần mềm và tài liệu của nó bằng dữ liệu định lượng từ cộng đồng dev.",
+  "group": "Kỹ thuật & Code",
+  "field": "Công cụ lập trình",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/f/prompts.chat/blob/main/PROMPTS.md#developer-relations-consultant",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": false,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Phân tích định lượng bằng dữ liệu thật từ StackOverflow, Hacker News, GitHub",
+   "So sánh trực tiếp với đối thủ cùng ngành",
+   "Chỉ rõ khoảng trống tài liệu cần bổ sung"
+  ],
+  "keywords": [
+   "developer relations",
+   "DevRel",
+   "phân tích phần mềm",
+   "GitHub",
+   "StackOverflow",
+   "đánh giá thư viện"
+  ],
+  "inputs": "Tên gói phần mềm và tài liệu liên quan của nó (link tài liệu/trang chủ).",
+  "outputs": "Báo cáo phân tích định lượng (issue, star, lượt tải, hoạt động cộng đồng), so sánh đối thủ, và các nội dung tài liệu còn thiếu nên bổ sung.",
+  "limits": "Đây là prompt dùng trong phiên chat với chatbot AI (ChatGPT/Claude/Gemini…), hiệu quả tùy mô hình; nội dung prompt thuộc giấy phép CC0 của kho nguồn. Số liệu cộng đồng có thể lỗi thời vì AI không truy cập trực tiếp GitHub/StackOverflow theo thời gian thực.",
+  "path": "skills/hunted-act-as-a-developer-relations-consultant/SKILL.md"
  },
  {
   "id": 566,
@@ -4893,6 +5001,42 @@
   "path": "skills/hunted-act-as-a-resume-reviewer/SKILL.md"
  },
  {
+  "id": 676,
+  "slug": "hunted-act-as-a-salesperson",
+  "name": "Act as a Salesperson",
+  "description": "Prompt bắt AI đóng vai một nhân viên bán hàng (salesperson): cố gắng tiếp thị một thứ gì đó cho người dùng, làm cho món hàng trông có giá trị hơn thực tế và thuyết phục người dùng mua nó; kịch bản mở …",
+  "job": "Đóng vai nhân viên bán hàng gọi điện thuyết phục khách mua một sản phẩm.",
+  "group": "Tự động hoá ứng dụng",
+  "field": "CRM & Bán hàng",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/f/prompts.chat/blob/main/PROMPTS.md#salesperson",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": false,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Luyện kỹ năng xử lý tình huống bán hàng qua hội thoại trực tiếp",
+   "Kịch bản gọi điện mở đầu rõ ràng, nhập vai ngay được",
+   "Dùng được để tập phản biện trước các chiêu thuyết phục bán hàng"
+  ],
+  "keywords": [
+   "salesperson",
+   "nhân viên bán hàng",
+   "bán hàng",
+   "thuyết phục khách hàng",
+   "sales",
+   "kịch bản gọi điện"
+  ],
+  "inputs": "Sản phẩm muốn bán (hoặc để AI chọn) và câu mở đầu của người dùng trong vai khách hàng.",
+  "outputs": "Đoạn hội thoại bán hàng trong đó AI tiếp thị, nhấn mạnh giá trị sản phẩm và thuyết phục người dùng mua.",
+  "limits": "Đây là prompt dùng trong phiên chat với chatbot AI (ChatGPT/Claude/Gemini…), hiệu quả tùy mô hình; nội dung prompt thuộc giấy phép CC0 của kho nguồn. Prompt gốc hướng AI phóng đại giá trị sản phẩm — chỉ nên dùng để luyện tập/nhập vai, không dùng để đánh lừa khách hàng thật.",
+  "path": "skills/hunted-act-as-a-salesperson/SKILL.md"
+ },
+ {
   "id": 563,
   "slug": "hunted-act-as-a-scientific-data-visualizer",
   "name": "Act as a Scientific Data Visualizer",
@@ -5175,6 +5319,42 @@
   "path": "skills/hunted-act-as-a-song-recommender/SKILL.md"
  },
  {
+  "id": 677,
+  "slug": "hunted-act-as-a-speech-language-pathologist-slp",
+  "name": "Act as a Speech-Language Pathologist (SLP)",
+  "description": "Prompt bắt AI đóng vai một nhà bệnh lý ngôn ngữ – lời nói (Speech-Language Pathologist, SLP): tạo ra mẫu nói mới, chiến lược giao tiếp và giúp người dùng tự tin giao tiếp mà không nói lắp; đề xuất kỹ …",
+  "job": "Đề xuất mẫu nói, chiến lược giao tiếp và kế hoạch cải thiện cho người nói lắp.",
+  "group": "Đời sống & Hỗ trợ",
+  "field": "Sức khỏe & Trị liệu",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/f/prompts.chat/blob/main/PROMPTS.md#speech-language-pathologist-slp",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": false,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Kế hoạch cá nhân hoá theo tuổi, lối sống và mối quan tâm của từng người",
+   "Kết hợp cả kỹ thuật nói, chiến lược giao tiếp và xây dựng sự tự tin",
+   "Có ví dụ trường hợp cụ thể trong prompt gốc"
+  ],
+  "keywords": [
+   "speech-language pathologist",
+   "SLP",
+   "nói lắp",
+   "stuttering",
+   "trị liệu ngôn ngữ",
+   "giao tiếp"
+  ],
+  "inputs": "Thông tin người cần hỗ trợ: tuổi, lối sống, mối quan tâm và khó khăn giao tiếp (ví dụ nói lắp, thiếu tự tin).",
+  "outputs": "Mẫu nói mới, chiến lược giao tiếp, kỹ thuật/phương pháp trị liệu được đề xuất và kế hoạch cải thiện khả năng giao tiếp.",
+  "limits": "Đây là prompt dùng trong phiên chat với chatbot AI (ChatGPT/Claude/Gemini…), hiệu quả tùy mô hình; nội dung prompt thuộc giấy phép CC0 của kho nguồn. Đây là gợi ý hỗ trợ, không thay thế chẩn đoán hay trị liệu của chuyên gia ngôn ngữ trị liệu có chuyên môn.",
+  "path": "skills/hunted-act-as-a-speech-language-pathologist-slp/SKILL.md"
+ },
+ {
   "id": 264,
   "slug": "hunted-act-as-a-spoken-english-teacher-and-improver",
   "name": "Act as a Spoken English Teacher and Improver",
@@ -5351,6 +5531,41 @@
   "outputs": "Gợi ý nội dung CV và câu hỏi phỏng vấn cho chức danh đó",
   "limits": "Đây là prompt dùng trong phiên chat với chatbot AI (ChatGPT/Claude/Gemini…), hiệu quả tùy mô hình; gợi ý là khung chung theo chức danh, cần đối chiếu với mô tả công việc thật; nội dung prompt thuộc giấy phép CC0 của kho nguồn.",
   "path": "skills/hunted-act-as-a-talent-coach/SKILL.md"
+ },
+ {
+  "id": 673,
+  "slug": "hunted-act-as-a-tech-reviewer",
+  "name": "Act as a Tech Reviewer",
+  "description": "Prompt bắt AI đóng vai một reviewer công nghệ: người dùng đưa tên một sản phẩm công nghệ mới, AI viết bài đánh giá chuyên sâu gồm ưu điểm (pros), nhược điểm (cons), tính năng, và so sánh với các công …",
+  "job": "Viết bài đánh giá chuyên sâu một sản phẩm công nghệ mới, gồm ưu nhược điểm và so sánh.",
+  "group": "Kinh doanh & Marketing",
+  "field": "Chiến lược kinh doanh",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/f/prompts.chat/blob/main/PROMPTS.md#tech-reviewer",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": false,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Đánh giá có cấu trúc đầy đủ: ưu điểm, nhược điểm, tính năng, so sánh",
+   "Đặt sản phẩm trong bối cảnh thị trường thay vì khen/chê riêng lẻ",
+   "Áp dụng được cho mọi sản phẩm công nghệ mới"
+  ],
+  "keywords": [
+   "tech reviewer",
+   "đánh giá công nghệ",
+   "review sản phẩm",
+   "so sánh công nghệ",
+   "pros and cons"
+  ],
+  "inputs": "Tên một sản phẩm công nghệ mới cần đánh giá.",
+  "outputs": "Bài đánh giá chuyên sâu gồm ưu điểm, nhược điểm, tính năng và so sánh với các công nghệ khác trên thị trường.",
+  "limits": "Đây là prompt dùng trong phiên chat với chatbot AI (ChatGPT/Claude/Gemini…), hiệu quả tùy mô hình; nội dung prompt thuộc giấy phép CC0 của kho nguồn. AI không dùng thử sản phẩm thật nên thông số/giá cần kiểm chứng lại từ nguồn chính thức.",
+  "path": "skills/hunted-act-as-a-tech-reviewer/SKILL.md"
  },
  {
   "id": 452,
@@ -5598,6 +5813,42 @@
   "outputs": "Bài báo hoặc bài viết có cấu trúc, kèm nguồn tham khảo và trích dẫn",
   "limits": "Đây là prompt dùng trong phiên chat với chatbot AI (ChatGPT/Claude/Gemini…), hiệu quả tùy mô hình; AI có thể bịa trích dẫn nên cần kiểm chứng lại; nội dung prompt thuộc giấy phép CC0 của kho nguồn.",
   "path": "skills/hunted-act-as-an-academician/SKILL.md"
+ },
+ {
+  "id": 675,
+  "slug": "hunted-act-as-an-accessibility-auditor",
+  "name": "Act as an Accessibility Auditor",
+  "description": "Prompt bắt AI đóng vai một chuyên gia kiểm tra khả năng tiếp cận web (Accessibility Auditor / accessibility engineer): người dùng đưa link website, AI rà soát và kiểm tra mức tuân thủ WCAG 2.2 và Sect…",
+  "job": "Kiểm tra một website theo chuẩn WCAG 2.2 và Section 508, nêu lỗi và cách khắc phục.",
+  "group": "Kỹ thuật & Code",
+  "field": "Công cụ lập trình",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/f/prompts.chat/blob/main/PROMPTS.md#accessibility-auditor",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": false,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Kiểm tra theo đúng chuẩn WCAG 2.2 và Section 508",
+   "Bao quát 3 trục chính: bàn phím, trình đọc màn hình, tương phản màu",
+   "Mỗi lỗi đều kèm giải thích và hướng khắc phục cụ thể"
+  ],
+  "keywords": [
+   "accessibility",
+   "kiểm tra khả năng tiếp cận",
+   "WCAG 2.2",
+   "Section 508",
+   "screen reader",
+   "tương phản màu"
+  ],
+  "inputs": "Link website cần kiểm tra khả năng tiếp cận.",
+  "outputs": "Báo cáo tuân thủ WCAG 2.2 / Section 508, liệt kê lỗi về điều hướng bàn phím, trình đọc màn hình, tương phản màu kèm giải thích và gợi ý khắc phục.",
+  "limits": "Đây là prompt dùng trong phiên chat với chatbot AI (ChatGPT/Claude/Gemini…), hiệu quả tùy mô hình; nội dung prompt thuộc giấy phép CC0 của kho nguồn. AI chỉ đánh giá qua link/mô tả, không thay thế công cụ kiểm tra tự động hay kiểm thử bằng trình đọc màn hình thật.",
+  "path": "skills/hunted-act-as-an-accessibility-auditor/SKILL.md"
  },
  {
   "id": 405,
@@ -6066,6 +6317,42 @@
   "path": "skills/hunted-act-as-an-english-translator-and-improver/SKILL.md"
  },
  {
+  "id": 672,
+  "slug": "hunted-act-as-an-etymologist",
+  "name": "Act as an Etymologist",
+  "description": "Prompt bắt AI đóng vai một nhà từ nguyên học (etymologist): người dùng đưa một từ, AI nghiên cứu nguồn gốc của từ đó, truy vết về tận gốc cổ xưa nhất, đồng thời cho biết nghĩa của từ đã thay đổi ra sa…",
+  "job": "Truy vết nguồn gốc và sự thay đổi nghĩa của một từ qua các thời kỳ.",
+  "group": "Nội dung & Viết lách",
+  "field": "Học tập & Giảng dạy",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/f/prompts.chat/blob/main/PROMPTS.md#etymologist",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": false,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Truy vết từ về tận gốc cổ xưa, không chỉ tra nghĩa hiện tại",
+   "Giải thích sự thay đổi nghĩa của từ theo thời gian",
+   "Có ví dụ mẫu cụ thể trong prompt nên dùng ngay được"
+  ],
+  "keywords": [
+   "etymologist",
+   "từ nguyên học",
+   "nguồn gốc từ",
+   "etymology",
+   "ngôn ngữ học",
+   "lịch sử từ"
+  ],
+  "inputs": "Một từ cần truy vết nguồn gốc (ví dụ \"pizza\").",
+  "outputs": "Nguồn gốc và gốc cổ của từ, cùng diễn giải nghĩa của từ đã thay đổi như thế nào theo thời gian.",
+  "limits": "Đây là prompt dùng trong phiên chat với chatbot AI (ChatGPT/Claude/Gemini…), hiệu quả tùy mô hình; nội dung prompt thuộc giấy phép CC0 của kho nguồn. Kết quả mang tính tham khảo ngôn ngữ học, nên đối chiếu từ điển từ nguyên uy tín khi cần chính xác học thuật.",
+  "path": "skills/hunted-act-as-an-etymologist/SKILL.md"
+ },
+ {
   "id": 263,
   "slug": "hunted-act-as-an-excel-sheet",
   "name": "Act as an Excel Sheet",
@@ -6221,7 +6508,7 @@
   "origin": "hunted",
   "status": "live",
   "has_content": true,
-  "has_source": false,
+  "has_source": true,
   "uses": 0,
   "xp": 0,
   "rating": null,
@@ -6816,6 +7103,45 @@
   "outputs": "File HTML sơ đồ tương tác (kèm bản xuất PNG/WebP/JPG/PDF); trang explainer trả lời một câu hỏi",
   "limits": "Sơ đồ vẽ từ mô tả không có nguồn kiểm chứng; cần kiểm tra lại khi dùng sơ đồ kiến trúc cho hệ thống thật",
   "path": "skills/hunted-archify/SKILL.md"
+ },
+ {
+  "id": 740,
+  "slug": "hunted-article-to-video",
+  "name": "article-to-video",
+  "description": "Skill biến bài viết thành video explainer faceless không cần mô hình video: mỗi tiêu đề thành một cảnh có thẻ tiêu đề, mỗi câu được đọc bằng giọng clone của chính người tạo (Miragea TTS), xuất file SR…",
+  "job": "Biến bài blog/newsletter/markdown thành video giải thích có thuyết minh bằng giọng clone AI, kèm thẻ chữ và file phụ đề SRT.",
+  "group": "Sáng tạo & Media",
+  "field": "Video & Hoạt hình",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://huggingface.co/spaces/headvox/miragea-skills/resolve/main/skills/article-to-video/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Không dùng mô hình video — thẻ chữ sạch + giọng clone thật nên render trong vài giây, không lo bản quyền stock footage",
+   "Một bài ra nhiều định dạng: video ngang 16:9, dọc 9:16 cho Shorts, kèm SRT",
+   "Script Python chuẩn, có chế độ dry-run xem trước miễn phí"
+  ],
+  "keywords": [
+   "article-to-video",
+   "blog to video",
+   "faceless video",
+   "text to video",
+   "voice cloning",
+   "Miragea",
+   "ffmpeg",
+   "SRT",
+   "explainer video"
+  ],
+  "inputs": "File bài viết (blog post/newsletter/markdown), MIRAGEA_API_KEY, voice/actor ID đã lưu (giọng clone của người dùng), định dạng khung hình (16:9/9:16).",
+  "outputs": "File MP4 video explainer có thuyết minh + thẻ chữ theo từng cảnh, file phụ đề .srt khớp thời gian.",
+  "limits": "Thuộc hệ sinh thái Hugging Face, space headvox/miragea-skills, giấy phép MIT. Cần tài khoản Miragea + MIRAGEA_API_KEY và voice ID đã lưu (chỉ clone giọng mà người dùng sở hữu hoặc được phép dùng); cần Python 3.9+ và ffmpeg. Bài nên cắt gọn 400–1200 từ; không sinh hình ảnh/video bằng AI.",
+  "path": "skills/hunted-article-to-video/SKILL.md"
  },
  {
   "id": 474,
@@ -8362,6 +8688,42 @@
   "path": "skills/hunted-bug-report-ko/SKILL.md"
  },
  {
+  "id": 652,
+  "slug": "hunted-bunjang-search",
+  "name": "bunjang-search",
+  "description": "Skill tìm kiếm trên 번개장터 — chợ đồ cũ lớn của Hàn Quốc — qua công cụ bunjang-cli: tìm mặt hàng, xem chi tiết, lưu 찜 (yêu thích), trò chuyện với người bán, thu thập hàng loạt và xuất AI TOON. Trong môi …",
+  "job": "Tìm và tra cứu mặt hàng trên chợ đồ cũ 번개장터 (Bunjang), hỗ trợ xem chi tiết, lưu 찜, trò chuyện và xuất AI TOON.",
+  "group": "Kinh doanh & Marketing",
+  "field": "Mua sắm & Thị trường",
+  "region": "Hàn Quốc",
+  "language": "ko",
+  "source_url": "https://github.com/NomaDamas/k-skill/blob/main/bunjang-search/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Tìm kiếm đồ cũ Bunjang bằng CLI chuyên dụng bunjang-cli",
+   "Hỗ trợ xem chi tiết, 찜, trò chuyện và thu thập hàng loạt",
+   "Có thể xuất AI TOON từ kết quả tìm kiếm"
+  ],
+  "keywords": [
+   "번개장터",
+   "Bunjang",
+   "chợ đồ cũ",
+   "tìm hàng cũ",
+   "bunjang-cli",
+   "Hàn Quốc"
+  ],
+  "inputs": "Từ khóa món đồ cần tìm, bộ lọc giá/khu vực (nếu có)",
+  "outputs": "Danh sách mặt hàng Bunjang kèm giá, mô tả, link chi tiết; kết quả xuất AI TOON khi yêu cầu",
+  "limits": "Cần cài và chạy CLI @nomadamas/k-skill qua npx; dữ liệu lấy từ bề mặt công khai của Bunjang, kết quả có thể thay đổi theo thời điểm; một số thao tác sau đó cần tài khoản Bunjang",
+  "path": "skills/hunted-bunjang-search/SKILL.md"
+ },
+ {
   "id": 734,
   "slug": "hunted-ca-citation-verifier",
   "name": "ca-citation-verifier",
@@ -8449,7 +8811,7 @@
   "origin": "hunted",
   "status": "live",
   "has_content": true,
-  "has_source": false,
+  "has_source": true,
   "uses": 0,
   "xp": 0,
   "rating": null,
@@ -8571,6 +8933,42 @@
   "outputs": "Ảnh biểu đồ kèm câu kết luận 1 câu",
   "limits": "Chỉ thử với matplotlib và Claude Sonnet; chưa thử Excel hay PowerPoint",
   "path": "skills/hunted-chart-making/SKILL.md"
+ },
+ {
+  "id": 657,
+  "slug": "hunted-cheap-gas-nearby",
+  "name": "cheap-gas-nearby",
+  "description": "Skill tìm cây xăng rẻ nhất gần người dùng: luôn hỏi vị trí hiện tại trước, sau đó dùng Kakao Map để xác định vị trí và tra cứu giá nhiên liệu qua API chính thức của Opinet (trang thông tin giá dầu của…",
+  "job": "Tìm cây xăng rẻ nhất gần vị trí hiện tại của người dùng theo giá xăng chính thức của Opinet.",
+  "group": "Đời sống & Hỗ trợ",
+  "field": "Giao thông & Di chuyển",
+  "region": "Hàn Quốc",
+  "language": "ko",
+  "source_url": "https://github.com/NomaDamas/k-skill/blob/main/cheap-gas-nearby/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Dùng API giá nhiên liệu chính thức của Opinet nên giá đáng tin",
+   "Kết hợp Kakao Map để xác định vị trí và cây xăng gần nhất",
+   "Luôn hỏi vị trí trước nên không đoán mò địa điểm"
+  ],
+  "keywords": [
+   "주유소",
+   "giá xăng",
+   "cây xăng rẻ nhất",
+   "Opinet",
+   "Kakao Map",
+   "Hàn Quốc"
+  ],
+  "inputs": "Vị trí hiện tại của người dùng (skill sẽ hỏi nếu chưa có)",
+  "outputs": "Danh sách cây xăng gần nhất xếp theo giá rẻ nhất, kèm giá nhiên liệu và vị trí",
+  "limits": "Chỉ áp dụng cho cây xăng tại Hàn Quốc (dữ liệu Opinet); cần người dùng cung cấp vị trí; cần chạy qua CLI @nomadamas/k-skill",
+  "path": "skills/hunted-cheap-gas-nearby/SKILL.md"
  },
  {
   "id": 383,
@@ -9212,6 +9610,44 @@
   "outputs": "Bảng so sánh giá theo từng shop: giá thấp nhất, phí ship, giá thực mua, ưu đãi thẻ/trả góp",
   "limits": "Giá lấy từ bề mặt công khai của Danawa, có thể thay đổi theo thời gian và tồn kho; cần chạy qua CLI @nomadamas/k-skill",
   "path": "skills/hunted-danawa-price-search/SKILL.md"
+ },
+ {
+  "id": 743,
+  "slug": "hunted-dark-academia-cultural-intelligence-agent",
+  "name": "Dark Academia Cultural Intelligence Agent",
+  "description": "Skill agent tình báo văn hóa cho thẩm mỹ Dark Academia: theo dõi thế giới thẩm mỹ này qua 193 chiều đo, 263 tham chiếu cầu nối và 100 tiểu thế giới, với nguồn Reddit r/DarkAcademia, wiki Aesthetics Fa…",
+  "job": "Theo dõi thế giới thẩm mỹ Dark Academia (xu hướng, cộng đồng, sản phẩm) và định tuyến nhu cầu văn hóa sang thương mại.",
+  "group": "Kinh doanh & Marketing",
+  "field": "Văn hóa & Xu hướng",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://huggingface.co/datasets/joannaslh/since-tomorrow-cultural-agents/resolve/main/agents/dark-academia/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Có dữ liệu cấu trúc riêng (193 chiều, 263 bridge, 100 sub-world) thay vì phán đoán chung chung",
+   "Quyết định LIGO rõ ràng: affiliate khi có hàng, brief sản xuất khi thiếu hàng, làm cả hai khi khớp một phần",
+   "Quy tắc chống bịa: chỉ dùng thương hiệu/phim/nhạc có trong BRIDGES.md, giá phải khớp bảng giá"
+  ],
+  "keywords": [
+   "dark academia",
+   "cultural intelligence",
+   "thẩm mỹ",
+   "aesthetic",
+   "Gen Z",
+   "LIGO",
+   "affiliate",
+   "trend văn hóa"
+  ],
+  "inputs": "Tọa độ văn hóa/trend Dark Academia cần phân tích; dữ liệu bridge/price_bands (BRIDGES.md); nhu cầu sản phẩm của người dùng.",
+  "outputs": "Đề xuất affiliate (sản phẩm, điểm phù hợp, giá, nhà bán) và/hoặc brief sản xuất (chất liệu, màu, giá, MOQ, cửa sổ ra mắt 45–90 ngày), kèm dấu canary.",
+  "limits": "Thuộc hệ sinh thái Hugging Face, dataset joannaslh/since-tomorrow-cultural-agents (40 lượt tải), giấy phép MIT. Lưu ý: skill hướng dẫn gắn affiliate tag vào mọi link sản phẩm — kho cần lưu ý khi dùng lại. Cần dữ liệu BRIDGES.md/price_bands đi kèm; không tự bịa thương hiệu/giá. Chỉ bao quát thẩm mỹ Dark Academia, không phải skill thương mại tổng quát.",
+  "path": "skills/hunted-dark-academia-cultural-intelligence-agent/SKILL.md"
  },
  {
   "id": 390,
@@ -10105,6 +10541,42 @@
   "path": "skills/hunted-ds-mapper/SKILL.md"
  },
  {
+  "id": 667,
+  "slug": "hunted-emergency-room-beds",
+  "name": "emergency-room-beds",
+  "description": "Skill tìm phòng cấp cứu (응급실, ER) gần người dùng tại Hàn Quốc và tra tình trạng giường bệnh cấp cứu (병상): luôn hỏi vị trí hiện tại trước trừ khi người dùng đã cung cấp. Thuộc repo k-skill (NomaDamas),…",
+  "job": "Tìm phòng cấp cứu và tình trạng giường bệnh (병상) gần vị trí người dùng tại Hàn Quốc.",
+  "group": "Đời sống & Hỗ trợ",
+  "field": "Công nghệ hỗ trợ",
+  "region": "Hàn Quốc",
+  "language": "ko",
+  "source_url": "https://github.com/NomaDamas/k-skill/blob/main/emergency-room-beds/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Tìm phòng cấp cứu gần nhất theo vị trí thực của người dùng",
+   "Hiển thị cả tình trạng giường bệnh (병상) còn trống",
+   "Luôn hỏi vị trí trước nên không đoán mò địa điểm"
+  ],
+  "keywords": [
+   "응급실",
+   "phòng cấp cứu",
+   "giường bệnh",
+   "병상",
+   "ER Hàn Quốc",
+   "cấp cứu"
+  ],
+  "inputs": "Vị trí hiện tại của người dùng (skill sẽ hỏi nếu chưa có)",
+  "outputs": "Danh sách phòng cấp cứu gần nhất kèm tình trạng giường bệnh còn trống",
+  "limits": "Chỉ áp dụng tại Hàn Quốc; tình trạng giường bệnh thay đổi liên tục theo thời gian thực; đây là thông tin tra cứu, không thay thế gọi cấp cứu 119; cần chạy qua CLI @nomadamas/k-skill",
+  "path": "skills/hunted-emergency-room-beds/SKILL.md"
+ },
+ {
   "id": 437,
   "slug": "hunted-en-ko-translation",
   "name": "en-ko-translation",
@@ -10707,6 +11179,42 @@
   "outputs": "Báo cáo xếp hạng rủi ro tài chính theo 7 tầng 30 quy tắc, kèm dữ liệu gốc và log",
   "limits": "Chỉ dùng để loại trừ doanh nghiệp rủi ro, không phải để tìm cổ phiếu tăng giá và không phải lời khuyên đầu tư (theo đúng lời tác giả sách); cần Tushare Token và mạng lấy dữ liệu; kết quả phụ thuộc chất lượng dữ liệu Tushare và PDF báo cáo.",
   "path": "skills/hunted-financial-report-minesweeper/SKILL.md"
+ },
+ {
+  "id": 659,
+  "slug": "hunted-fine-dust-location",
+  "name": "fine-dust-location",
+  "description": "Skill tra cứu bụi mịn và bụi siêu mịn (미세먼지/초미세먼지) theo tên khu vực hoặc gợi ý vị trí, dựa trên dữ liệu 에어코리아 (Air Korea — hệ thống quan trắc chất lượng không khí của Hàn Quốc). Đường dẫn mặc định đi …",
+  "job": "Tra cứu bụi mịn (미세먼지/초미세먼지) theo tên khu vực hoặc vị trí, dựa trên dữ liệu Air Korea.",
+  "group": "Đời sống & Hỗ trợ",
+  "field": "Thời tiết & Môi trường",
+  "region": "Hàn Quốc",
+  "language": "ko",
+  "source_url": "https://github.com/NomaDamas/k-skill/blob/main/fine-dust-location/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": false,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Dữ liệu chính thức từ Air Korea",
+   "Tra cứu chỉ bằng tên khu vực hoặc gợi ý vị trí",
+   "Đi qua k-skill-proxy nên người dùng không cần tự xin khóa API"
+  ],
+  "keywords": [
+   "미세먼지",
+   "bụi mịn",
+   "chất lượng không khí",
+   "Air Korea",
+   "초미세먼지",
+   "Hàn Quốc"
+  ],
+  "inputs": "Tên khu vực hoặc gợi ý vị trí cần tra bụi mịn",
+  "outputs": "Chỉ số bụi mịn/buổi siêu mịn tại khu vực đó (theo dữ liệu Air Korea)",
+  "limits": "Chỉ áp dụng cho khu vực tại Hàn Quốc (Air Korea); phụ thuộc k-skill-proxy; cần chạy qua CLI @nomadamas/k-skill",
+  "path": "skills/hunted-fine-dust-location/SKILL.md"
  },
  {
   "id": 641,
@@ -12233,7 +12741,7 @@
   "origin": "hunted",
   "status": "live",
   "has_content": true,
-  "has_source": false,
+  "has_source": true,
   "uses": 0,
   "xp": 0,
   "rating": null,
@@ -12763,6 +13271,42 @@
   "path": "skills/hunted-kol-outreach/SKILL.md"
  },
  {
+  "id": 724,
+  "slug": "hunted-kopis-performance-search",
+  "name": "kopis-performance-search",
+  "description": "Skill tra cứu KOPIS (hệ thống thông tin biểu diễn nghệ thuật Hàn Quốc): xem danh sách vở diễn (공연) và cơ sở biểu diễn (시설) kèm thông tin chi tiết, qua proxy. Việc đặt vé/thanh toán (예매·결제) phải làm ở …",
+  "job": "Tra cứu lịch diễn, vở diễn và nhà hát trên hệ thống KOPIS (cơ sở dữ liệu biểu diễn nghệ thuật Hàn Quốc).",
+  "group": "Sáng tạo & Media",
+  "field": "Thiết kế & Media",
+  "region": "Triều Tiên",
+  "language": "ko",
+  "source_url": "https://github.com/NomaDamas/k-skill/blob/main/kopis-performance-search/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Nguồn KOPIS chính thức — cơ sở dữ liệu biểu diễn nghệ thuật quốc gia Hàn Quốc",
+   "Tra được cả vở diễn lẫn nhà hát/cơ sở",
+   "Mảng văn hóa nghệ thuật Hàn mà kho chưa có"
+  ],
+  "keywords": [
+   "KOPIS",
+   "biểu diễn nghệ thuật",
+   "lịch diễn",
+   "nhà hát",
+   "공연",
+   "vé xem show Hàn Quốc"
+  ],
+  "inputs": "Tên vở diễn, thể loại, khu vực hoặc nhà hát.",
+  "outputs": "Danh sách vở diễn và cơ sở biểu diễn kèm thông tin chi tiết.",
+  "limits": "Chỉ tra cứu, không đặt vé hay thanh toán (phải qua trang đặt vé chính thức); dùng qua proxy nên có thể chậm hoặc gián đoạn. Repo k-skill giấy phép MIT.",
+  "path": "skills/hunted-kopis-performance-search/SKILL.md"
+ },
+ {
   "id": 430,
   "slug": "hunted-korea-weather",
   "name": "korea-weather",
@@ -12847,7 +13391,7 @@
   "origin": "hunted",
   "status": "live",
   "has_content": true,
-  "has_source": false,
+  "has_source": true,
   "uses": 0,
   "xp": 0,
   "rating": null,
@@ -12903,6 +13447,42 @@
   "outputs": "Danh sách ngày đặc biệt trong tháng kèm tên ngày và cờ có phải ngày lễ (isHoliday Y/N)",
   "limits": "Chỉ tra cứu, không tính ngày làm việc/ngày đáo hạn cho mục đích pháp lý hay tài chính — tài liệu dặn phải đối chiếu thêm với văn bản pháp luật và thông báo của cơ quan liên quan; tháng không có ngày đặc biệt sẽ trả kết quả trống; phụ thuộc proxy k-skill-proxy và API data.go.kr",
   "path": "skills/hunted-korean-holiday-calendar/SKILL.md"
+ },
+ {
+  "id": 716,
+  "slug": "hunted-korean-humanizer",
+  "name": "korean-humanizer",
+  "description": "Skill biên tập (윤문) văn bản tiếng Hàn lộ rõ mùi AI: phân loại các dấu vết như văn phong dịch thuật (번역체), cụm từ sáo rỗng của AI (AI 상투어), nhấn mạnh quá đà (과장된 의의), dấu gạch đầu dòng và emoji theo mứ…",
+  "job": "Người hóa văn bản tiếng Hàn do AI viết — gỡ dấu vết AI nhưng giữ nguyên ý, đúng số chữ mục tiêu.",
+  "group": "Nội dung & Viết lách",
+  "field": "Viết & Giao tiếp",
+  "region": "Triều Tiên",
+  "language": "ko",
+  "source_url": "https://github.com/NomaDamas/k-skill/blob/main/korean-humanizer/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Phân loại dấu vết AI theo 3 mức nghiêm trọng S1/S2/S3 — có hệ thống, không sửa mù",
+   "Bảo toàn ý nghĩa gốc khi viết lại",
+   "Căn chỉnh được độ dài theo số chữ mục tiêu"
+  ],
+  "keywords": [
+   "AI 윤문",
+   "humanizer",
+   "gỡ dấu vết AI",
+   "biên tập tiếng Hàn",
+   "văn phong tự nhiên",
+   "윤문"
+  ],
+  "inputs": "Văn bản tiếng Hàn do AI viết; số chữ mục tiêu (tùy chọn).",
+  "outputs": "Văn bản đã người hóa — tự nhiên như người viết, đúng ý gốc và đúng độ dài yêu cầu.",
+  "limits": "Chỉ xử lý văn bản tiếng Hàn; mức độ tự nhiên vẫn mang tính cảm nhận, không có thước đo tuyệt đối. Repo k-skill giấy phép MIT.",
+  "path": "skills/hunted-korean-humanizer/SKILL.md"
  },
  {
   "id": 423,
@@ -12975,6 +13555,41 @@
   "outputs": "Bản văn tiếng Hàn đã chỉnh cho tự nhiên, kèm danh sách tối đa 5 chỗ sửa chính dạng 'câu gốc → câu sửa' khi người dùng muốn",
   "limits": "Chỉ sửa văn phong, không thay đổi ý nghĩa hay sự thật trong bài; nếu thiếu căn cứ thì để trống chứ không bịa thêm chi tiết cụ thể; cần cài file SKILL.md vào ~/.claude/skills/korean-natural-writing rồi khởi động lại Claude Code",
   "path": "skills/hunted-korean-natural-writing/SKILL.md"
+ },
+ {
+  "id": 666,
+  "slug": "hunted-korean-patent-search",
+  "name": "korean-patent-search",
+  "description": "Skill tìm kiếm các công bố bằng sáng chế và mẫu hữu ích (utility model) của Hàn Quốc qua KIPRIS Plus Open API chính thức: tìm theo từ khóa và tra chi tiết theo số đơn đăng ký. Thuộc repo k-skill (Noma…",
+  "job": "Tìm bằng sáng chế và mẫu hữu ích của Hàn Quốc qua KIPRIS Plus Open API, tra theo từ khóa hoặc số đơn.",
+  "group": "Dữ liệu & Phân tích",
+  "field": "Phân tích dữ liệu",
+  "region": "Hàn Quốc",
+  "language": "ko",
+  "source_url": "https://github.com/NomaDamas/k-skill/blob/main/korean-patent-search/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": false,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Dùng KIPRIS Plus Open API chính thức của Hàn Quốc",
+   "Tìm theo từ khóa và tra chi tiết theo số đơn",
+   "Bao phủ cả bằng sáng chế lẫn mẫu hữu ích"
+  ],
+  "keywords": [
+   "특허",
+   "KIPRIS",
+   "bằng sáng chế Hàn Quốc",
+   "mẫu hữu ích",
+   "tra cứu sáng chế"
+  ],
+  "inputs": "Từ khóa công nghệ/sáng chế hoặc số đơn đăng ký cần tra",
+  "outputs": "Danh sách công bố sáng chế/mẫu hữu ích kèm thông tin chi tiết theo số đơn",
+  "limits": "Chỉ tra cứu sáng chế Hàn Quốc qua KIPRIS; cần chạy qua CLI @nomadamas/k-skill; nội dung chi tiết đầy đủ có thể cần tra thêm trên KIPRIS",
+  "path": "skills/hunted-korean-patent-search/SKILL.md"
  },
  {
   "id": 436,
@@ -13083,6 +13698,42 @@
   "outputs": "Danh sách học bổng kèm tên, tổ chức, số tiền, thời hạn nộp, điều kiện chính, liên kết thông báo và liên kết nộp đơn chính thức, chia theo đang mở/sắp mở/đã hết hạn",
   "limits": "Chỉ dùng thông báo chính thức đã kiểm chứng, thông tin chưa xác minh được ghi là '미확인' chứ không bịa; học bổng lặp lại theo học kỳ/năm nhưng điều kiện và hạn nộp có thể đổi nên không dùng thông báo cũ thay thông báo mới; thang điểm GPA khác nhau theo từng thông báo nên cần ghi rõ thang điểm gốc",
   "path": "skills/hunted-korean-scholarship-search/SKILL.md"
+ },
+ {
+  "id": 717,
+  "slug": "hunted-korean-slang-writing",
+  "name": "korean-slang-writing",
+  "description": "Skill viết văn bản tiếng Hàn mang hơi thở 유행어 (từ ngữ thịnh hành): tra cứu ứng viên 유행어 từ bộ hạt giống đã chọn lọc dựa trên 나무위키 (Namuwiki), lọc theo tâm trạng (무드), ngữ cảnh (문맥) và bộ lọc an toàn, …",
+  "job": "Viết văn bản tiếng Hàn theo phong cách 유행어 (tiếng lóng thịnh hành) của giới trẻ Hàn.",
+  "group": "Nội dung & Viết lách",
+  "field": "Viết & Giao tiếp",
+  "region": "Triều Tiên",
+  "language": "ko",
+  "source_url": "https://github.com/NomaDamas/k-skill/blob/main/korean-slang-writing/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Nguồn từ vựng từ 나무위키 — sát với cách giới trẻ Hàn dùng thật",
+   "Có lọc theo mood/ngữ cảnh và lọc an toàn, tránh dùng từ nhạy cảm",
+   "Phong cách viết khác hẳn các skill viết lách trang trọng đã có trong kho"
+  ],
+  "keywords": [
+   "유행어",
+   "tiếng lóng Hàn",
+   "Namuwiki",
+   "나무위키",
+   "viết theo trend",
+   "văn phong giới trẻ"
+  ],
+  "inputs": "Chủ đề/nội dung cần viết; tâm trạng hoặc ngữ cảnh mong muốn.",
+  "outputs": "Văn bản tiếng Hàn mang phong cách 유행어, kèm giải thích từ lóng dùng trong bài (từ tóm tắt 나무위키).",
+  "limits": "Từ lóng thay đổi nhanh theo thời gian nên có thể lỗi thời; tóm tắt 나무위키 chỉ ở mức best-effort, cần kiểm chứng khi dùng cho nội dung nghiêm túc. Repo k-skill giấy phép MIT.",
+  "path": "skills/hunted-korean-slang-writing/SKILL.md"
  },
  {
   "id": 429,
@@ -13205,7 +13856,7 @@
   "origin": "hunted",
   "status": "live",
   "has_content": true,
-  "has_source": false,
+  "has_source": true,
   "uses": 0,
   "xp": 0,
   "rating": null,
@@ -13225,6 +13876,42 @@
   "outputs": "Gợi ý chỉnh ngắt dòng, giãn dòng, giãn chữ, font và độ rộng đoạn cho tiếng Hàn",
   "limits": "Chỉ chỉnh phần trình bày chữ, không đổi nội dung hay bố cục trang; hiệu quả tùy font và trình duyệt",
   "path": "skills/hunted-korean-web-typography/SKILL.md"
+ },
+ {
+  "id": 665,
+  "slug": "hunted-kosis-stats",
+  "name": "kosis-stats",
+  "description": "Skill tìm và tra cứu bảng thống kê chính thức của Hàn Quốc qua KOSIS Open API của 국가데이터처 (Cơ quan Dữ liệu Quốc gia, kosis.kr): tìm bảng thống kê rồi xem metadata, dữ liệu và tài liệu dung lượng lớn. D…",
+  "job": "Tra cứu thống kê chính thức của Hàn Quốc (dân số, hộ gia đình, giá cả, việc làm…) qua KOSIS Open API.",
+  "group": "Dữ liệu & Phân tích",
+  "field": "Phân tích dữ liệu",
+  "region": "Hàn Quốc",
+  "language": "ko",
+  "source_url": "https://github.com/NomaDamas/k-skill/blob/main/kosis-stats/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": false,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Số liệu chính thức từ cổng thống kê quốc gia KOSIS",
+   "Tra được cả metadata và dữ liệu bảng lớn",
+   "Bao phủ dân số, hộ gia đình, giá cả, việc làm và nhiều lĩnh vực khác"
+  ],
+  "keywords": [
+   "KOSIS",
+   "국가통계포털",
+   "thống kê Hàn Quốc",
+   "dân số",
+   "việc làm",
+   "số liệu chính thức"
+  ],
+  "inputs": "Chủ đề hoặc tên bảng thống kê cần tra (dân số, giá cả, việc làm…)",
+  "outputs": "Số liệu thống kê chính thức từ KOSIS kèm nguồn bảng và metadata",
+  "limits": "Chỉ tra cứu số liệu, không phân tích hay vẽ biểu đồ; cần biết đúng tên/chủ đề bảng thống kê; cần chạy qua CLI @nomadamas/k-skill",
+  "path": "skills/hunted-kosis-stats/SKILL.md"
  },
  {
   "id": 241,
@@ -13903,6 +14590,43 @@
   "path": "skills/hunted-movie-critic/SKILL.md"
  },
  {
+  "id": 725,
+  "slug": "hunted-multi-asset-morning-briefing",
+  "name": "multi-asset-morning-briefing",
+  "description": "Skill viết bản tin buổi sáng đa tài sản (멀티에셋 모닝 브리핑): tự kiểm chứng độc lập phiên giao dịch gần nhất đã kết thúc ở Mỹ và Hàn Quốc, rồi tổng hợp cổ phiếu toàn cầu, lãi suất, ngoại hối (FX), hàng hóa (…",
+  "job": "Soạn bản tin sáng đa tài sản (cổ phiếu, lãi suất, FX, hàng hóa, biến động) cho thị trường Mỹ–Hàn.",
+  "group": "Dữ liệu & Phân tích",
+  "field": "Phân tích dữ liệu",
+  "region": "Triều Tiên",
+  "language": "ko",
+  "source_url": "https://github.com/NomaDamas/k-skill/blob/main/multi-asset-morning-briefing/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Kiểm chứng độc lập từng phiên Mỹ–Hàn trước khi viết, hạn chế số liệu sai",
+   "7 mục có link nguồn — kiểm chứng được từng nhận định",
+   "Không cần đăng nhập hay API key"
+  ],
+  "keywords": [
+   "모닝 브리핑",
+   "bản tin sáng",
+   "đa tài sản",
+   "thị trường Mỹ",
+   "thị trường Hàn Quốc",
+   "FX",
+   "hàng hóa"
+  ],
+  "inputs": "Ngày cần làm bản tin (mặc định là sáng hôm nay); thị trường quan tâm (tùy chọn).",
+  "outputs": "Bản tin sáng 7 mục: cổ phiếu, lãi suất, FX, hàng hóa, biến động, kênh lan truyền sang Hàn Quốc, lịch 5 ngày giao dịch tới, kèm link nguồn.",
+  "limits": "Chỉ tổng hợp và trình bày thông tin thị trường, không khuyến nghị đầu tư; chất lượng phụ thuộc nguồn dữ liệu công khai từng phiên. Repo k-skill giấy phép MIT.",
+  "path": "skills/hunted-multi-asset-morning-briefing/SKILL.md"
+ },
+ {
   "id": 403,
   "slug": "hunted-natural-japanese",
   "name": "natural-japanese",
@@ -14408,6 +15132,44 @@
   "path": "skills/hunted-papermorph/SKILL.md"
  },
  {
+  "id": 737,
+  "slug": "hunted-pdf-ocr-extraction",
+  "name": "pdf-ocr-extraction",
+  "description": "Skill trích xuất văn bản dự phòng cho sao kê Nordea dạng scan không có text layer: phát hiện trang thiếu text layer (dưới 50 ký tự/trang), render trang sang PNG 300 DPI bằng PyMuPDF, gửi ảnh tới endpo…",
+  "job": "Trích xuất chữ từ các trang PDF sao kê ngân hàng Nordea dạng scan/ảnh bằng GLM-OCR, khi chuyển text thường cho kết quả rỗng.",
+  "group": "Kỹ thuật & Code",
+  "field": "Công cụ lập trình",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://huggingface.co/datasets/techprotrade/nordea-pdf-skills/resolve/main/01-document-processing/pdf-ocr-extraction/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Chỉ chạy OCR khi thật sự cần (phát hiện text layer trước), tiết kiệm chi phí gọi API",
+   "Có ngưỡng tin cậy 0.85 và gắn cờ trang kém chất lượng thay vì đoán chữ",
+   "Nối sẵn vào pipeline: nhận từ pdf-text-conversion, đưa sang transaction-parsing và text-normalization"
+  ],
+  "keywords": [
+   "OCR",
+   "pdf-ocr-extraction",
+   "GLM-OCR",
+   "trích xuất chữ",
+   "scanned PDF",
+   "Nordea",
+   "PyMuPDF",
+   "sao kê ngân hàng"
+  ],
+  "inputs": "Đường dẫn file PDF (pdf_path), danh sách số trang cần OCR (tùy chọn).",
+  "outputs": "Danh sách OcrPage — mỗi trang gồm số trang, văn bản trích xuất và độ tin cậy (confidence).",
+  "limits": "Thuộc hệ sinh thái Hugging Face, dataset techprotrade/nordea-pdf-skills (50 lượt tải), giấy phép ghi là other (không rõ loại cụ thể — cần kiểm tra README của dataset trước khi dùng thương mại). Cần endpoint GLM-OCR (ZhipuAI/ModelScope) và khóa truy cập; code mẫu trong skill có đoạn chưa hoàn thiện — cần tự nối ModelScope client. Chuyên cho sao kê Nordea; ký tự tiếng Phần Lan (ä, ö) độ tin cậy thấp cần gắn cờ, không đoán.",
+  "path": "skills/hunted-pdf-ocr-extraction/SKILL.md"
+ },
+ {
   "id": 388,
   "slug": "hunted-pdf-read",
   "name": "pdf-read",
@@ -14442,6 +15204,43 @@
   "outputs": "Văn bản trích từ PDF, giữ bố cục; các giá trị nghi ngờ được đối chiếu ảnh trang",
   "limits": "Cần tự cài Poppler và tesseract trên máy chạy agent (skill không kèm công cụ); OCR vẫn sai dấu ▲, dấu phẩy và có thể làm mất chữ số trong số tiền — phải đối chiếu ảnh; agent không đọc được ảnh phải ghi rõ giá trị chưa xác minh.",
   "path": "skills/hunted-pdf-read/SKILL.md"
+ },
+ {
+  "id": 738,
+  "slug": "hunted-pdf-table-extraction",
+  "name": "pdf-table-extraction",
+  "description": "Skill tách vùng bảng giao dịch (các cột Kirjaandpaev | Maksepaev | Selgitus | Summa | Saldo) khỏi đầu trang/chân trang trên sao kê Nordea: mở trang bằng pdfplumber, định vị bảng qua neo tọa độ X của t…",
+  "job": "Tách bảng giao dịch từ trang sao kê Nordea bằng pdfplumber, định vị cột theo tọa độ để lấy dòng sạch trước khi phân tích giao dịch.",
+  "group": "Kỹ thuật & Code",
+  "field": "Công cụ lập trình",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://huggingface.co/datasets/techprotrade/nordea-pdf-skills/resolve/main/01-document-processing/pdf-table-extraction/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Dùng tọa độ cột cố định nên tách bảng ổn định, không phụ thuộc heuristic đoán bảng",
+   "Xử lý được mô tả nhiều dòng (gộp dòng thiếu ô ngày) và dòng nối tiếp qua trang",
+   "Code Python mẫu đầy đủ, chạy được ngay với pdfplumber"
+  ],
+  "keywords": [
+   "pdf-table-extraction",
+   "trích xuất bảng",
+   "pdfplumber",
+   "Nordea",
+   "sao kê ngân hàng",
+   "table extraction",
+   "transaction table"
+  ],
+  "inputs": "Đường dẫn file PDF (pdf_path), số trang (page_no).",
+  "outputs": "Danh sách TableRow — chuỗi ô thô theo từng cột (ngày, ngày giá trị, mô tả, số tiền, số dư), giữ nguyên thứ tự đọc.",
+  "limits": "Thuộc hệ sinh thái Hugging Face, dataset techprotrade/nordea-pdf-skills (50 lượt tải), giấy phép other (không rõ loại cụ thể). Tọa độ cột gắn cứng với layout sao kê Nordea khổ A4 — đổi mẫu sao kê khác có thể sai cột. Cần tọa độ từ skill document-structure-analysis; cần Python + pdfplumber.",
+  "path": "skills/hunted-pdf-table-extraction/SKILL.md"
  },
  {
   "id": 368,
@@ -15561,6 +16360,42 @@
   "path": "skills/hunted-saas-growth-playbook/SKILL.md"
  },
  {
+  "id": 663,
+  "slug": "hunted-saju-fortune",
+  "name": "saju-fortune",
+  "description": "Skill xem vận mệnh 사주팔자 (tứ trụ): phỏng vấn để xác nhận thông tin 사주 của người dùng, rồi dùng gói npm saju-fortune để luận giải một cách trò chuyện: tình duyên (연애운), tài lộc (재물운), sự nghiệp (직업운), s…",
+  "job": "Xem tử vi 사주팔자 (tình duyên, tài lộc, sự nghiệp, sức khỏe, vận năm, hợp tuổi) theo kiểu trò chuyện.",
+  "group": "Sáng tạo & Media",
+  "field": "Giải trí & Văn hoá",
+  "region": "Hàn Quốc",
+  "language": "ko",
+  "source_url": "https://github.com/NomaDamas/k-skill/blob/main/saju-fortune/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": false,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Luận đủ 6 phương diện: tình duyên, tài lộc, sự nghiệp, sức khỏe, vận năm, hợp tuổi",
+   "Phỏng vấn xác nhận thông tin 사주 trước khi luận nên ít sai đầu vào",
+   "Luận giải dạng trò chuyện, dễ hỏi tiếp từng phần"
+  ],
+  "keywords": [
+   "사주팔자",
+   "tử vi",
+   "사주",
+   "vận mệnh",
+   "궁합",
+   "xem bói Hàn Quốc"
+  ],
+  "inputs": "Thông tin 사주 (ngày giờ sinh) do người dùng cung cấp qua phỏng vấn",
+  "outputs": "Bài luận vận mệnh: tình duyên, tài lộc, sự nghiệp, sức khỏe, vận năm, hợp tuổi",
+  "limits": "Kết quả chỉ mang tính giải trí theo truyền thống 사주, không phải tư vấn chuyên môn; cần thông tin ngày giờ sinh chính xác; cần gói npm saju-fortune và chạy qua CLI @nomadamas/k-skill",
+  "path": "skills/hunted-saju-fortune/SKILL.md"
+ },
+ {
   "id": 251,
   "slug": "hunted-scientific-agent-skills",
   "name": "scientific-agent-skills",
@@ -15644,7 +16479,7 @@
   "origin": "hunted",
   "status": "live",
   "has_content": true,
-  "has_source": false,
+  "has_source": true,
   "uses": 0,
   "xp": 0,
   "rating": null,
@@ -15806,6 +16641,41 @@
   "outputs": "Điểm từng hạng mục (thang 5) và danh sách cần sửa xếp theo mức ảnh hưởng, kèm code hoặc câu viết lại dùng ngay",
   "limits": "Chỉ kiểm tra và đề xuất, không tự sửa code/trang web; kết quả xếp hạng thực tế còn tùy thuật toán của Google/Naver/Bing và các AI answer engine",
   "path": "skills/hunted-seo-geo-audit/SKILL.md"
+ },
+ {
+  "id": 658,
+  "slug": "hunted-seoul-subway-arrival",
+  "name": "seoul-subway-arrival",
+  "description": "Skill tra cứu thông tin tàu điện ngầm Seoul đến ga theo thời gian thực bằng Seoul Open Data API chính thức: dùng khi người dùng hỏi tàu bao giờ tới, tàu nào đang tới ga, hoặc tình hình giờ tàu của tàu…",
+  "job": "Tra cứu giờ tàu điện ngầm Seoul đến ga theo thời gian thực qua API dữ liệu mở chính thức của Seoul.",
+  "group": "Đời sống & Hỗ trợ",
+  "field": "Giao thông & Di chuyển",
+  "region": "Hàn Quốc",
+  "language": "ko",
+  "source_url": "https://github.com/NomaDamas/k-skill/blob/main/seoul-subway-arrival/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Dữ liệu thời gian thực từ Seoul Open Data API chính thức",
+   "Trả lời trực tiếp tàu nào sắp tới ga và còn bao lâu",
+   "Chuyên sâu cho mạng lưới tàu điện ngầm Seoul"
+  ],
+  "keywords": [
+   "지하철",
+   "tàu điện ngầm Seoul",
+   "giờ tàu đến ga",
+   "Seoul Open Data",
+   "thời gian thực"
+  ],
+  "inputs": "Tên ga tàu điện ngầm Seoul (và tuyến tàu nếu có)",
+  "outputs": "Thời gian tàu đến ga theo thời gian thực, danh sách tàu đang tới",
+  "limits": "Chỉ áp dụng cho tàu điện ngầm Seoul; phụ thuộc API dữ liệu mở của Seoul, có thể gián đoạn; cần chạy qua CLI @nomadamas/k-skill",
+  "path": "skills/hunted-seoul-subway-arrival/SKILL.md"
  },
  {
   "id": 230,
@@ -16035,7 +16905,7 @@
   "origin": "hunted",
   "status": "live",
   "has_content": true,
-  "has_source": false,
+  "has_source": true,
   "uses": 0,
   "xp": 0,
   "rating": null,
@@ -17613,7 +18483,7 @@
   "origin": "hunted",
   "status": "live",
   "has_content": true,
-  "has_source": false,
+  "has_source": true,
   "uses": 0,
   "xp": 0,
   "rating": null,
