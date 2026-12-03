@@ -52,5 +52,5 @@ https://github.com/obra/superpowers/blob/main/skills/writing-plans/SKILL.md
 
 ## Ghi chú
 
-- Tình trạng link: Kiểm tra 02/12/2026: link nguồn mở được.
+- Tình trạng link: Kiểm tra 03/12/2026: link nguồn mở được.
 - Nội dung gốc đầy đủ đã lưu trong Kho Lưu Trữ (10316 ký tự, kéo ngày 2026-11-19) — xem file source.md cùng thư mục.

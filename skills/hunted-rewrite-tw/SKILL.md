@@ -52,5 +52,5 @@ https://github.com/KerberosClaw/kc_ai_skills/blob/main/rewrite-tw/SKILL.md
 
 ## Ghi chú
 
-- Tình trạng link: Kiểm tra 02/12/2026: link nguồn mở được.
+- Tình trạng link: Kiểm tra 03/12/2026: link nguồn mở được.
 - Nội dung gốc đầy đủ đã lưu trong Kho Lưu Trữ (7709 ký tự, kéo ngày 2026-11-25) — xem file source.md cùng thư mục.
