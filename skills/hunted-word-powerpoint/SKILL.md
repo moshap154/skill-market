@@ -11,7 +11,7 @@ origin: "hunted"
 market_id: 691
 vault_id: 691
 status: live
-has_content: false
+has_content: true
 ---
 
 # اسکیل ساخت Word و PowerPoint فارسی
@@ -53,4 +53,4 @@ https://hamyarweb.ir/skills/persian-office-docs/
 ## Ghi chú
 
 - Tình trạng link: Kiểm tra 03/12/2026: link nguồn mở được.
-- Kho Lưu Trữ chưa có nội dung gốc đầy đủ cho skill này (chỉ có metadata).
+- Nội dung gốc đầy đủ đã lưu trong Kho Lưu Trữ (7043 ký tự, kéo ngày 2026-12-03) — xem file source.md cùng thư mục.
