@@ -892,6 +892,41 @@
   "path": "skills/csv-data-summarizer/SKILL.md"
  },
  {
+  "id": 748,
+  "slug": "custom-ad-library-teardown",
+  "name": "ad-library-teardown",
+  "description": "Mổ xẻ quảng cáo đang chạy của đối thủ trên thư viện quảng cáo Meta, Google và LinkedIn. Trả về góc thông điệp, hook, CTA, ưu đãi và ý tưởng cần test.",
+  "job": "Phân tích quảng cáo đang chạy của đối thủ trên Meta, Google, LinkedIn",
+  "group": "Kinh doanh & Marketing",
+  "field": "SEO & Tăng trưởng",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/ScrapeCreators/social-media-research-skills/blob/main/skills/ad-library-teardown/SKILL.md",
+  "origin": "custom",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Xem được quảng cáo thật đang chạy, không phải quảng cáo mẫu",
+   "Tách được hook, CTA và ưu đãi của từng mẫu quảng cáo",
+   "Cho ra ý tưởng test cụ thể thay vì nhận xét chung chung"
+  ],
+  "keywords": [
+   "quảng cáo",
+   "ad library",
+   "đối thủ",
+   "Meta",
+   "Google"
+  ],
+  "inputs": "Tên đối thủ hoặc ngành cần xem quảng cáo đang chạy",
+  "outputs": "Góc thông điệp, hook, CTA, ưu đãi và ý tưởng test",
+  "limits": "Cần ScrapeCreators API key (dịch vụ trả phí); chỉ xem quảng cáo công khai trong thư viện quảng cáo",
+  "path": "skills/custom-ad-library-teardown/SKILL.md"
+ },
+ {
   "id": 317,
   "slug": "custom-algorithmic-art",
   "name": "algorithmic-art",
@@ -1187,6 +1222,76 @@
   "path": "skills/custom-claudeanimationbase/SKILL.md"
  },
  {
+  "id": 749,
+  "slug": "custom-comment-mining",
+  "name": "comment-mining",
+  "description": "Đào bình luận để tìm câu hỏi, phản đối, điểm đau, ý tưởng sản phẩm và ngôn ngữ thật của khán giả. Trả về báo cáo giọng nói khách hàng (VOC): chủ đề, trích dẫn nguyên văn và ý tưởng nội dung.",
+  "job": "Khai thác bình luận tìm câu hỏi, phản đối và điểm đau của khán giả",
+  "group": "Dữ liệu & Phân tích",
+  "field": "Phân tích dữ liệu",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/ScrapeCreators/social-media-research-skills/blob/main/skills/comment-mining/SKILL.md",
+  "origin": "custom",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Lấy được ngôn ngữ thật của khán giả thay vì đoán",
+   "Phân loại câu hỏi, phản đối và điểm đau rõ ràng",
+   "Trích dẫn nguyên văn, dùng được ngay làm tư liệu nội dung"
+  ],
+  "keywords": [
+   "bình luận",
+   "comment mining",
+   "điểm đau",
+   "VOC",
+   "khán giả"
+  ],
+  "inputs": "Link bài đăng/video cần đào bình luận",
+  "outputs": "Báo cáo VOC: chủ đề, trích dẫn nguyên văn, ý tưởng nội dung",
+  "limits": "Cần ScrapeCreators API key (dịch vụ trả phí); chỉ bình luận công khai; trích dẫn phải giữ nguyên văn, không bịa",
+  "path": "skills/custom-comment-mining/SKILL.md"
+ },
+ {
+  "id": 750,
+  "slug": "custom-competitor-social-research",
+  "name": "competitor-social-research",
+  "description": "So sánh chiến lược mạng xã hội của các đối thủ và tìm ra định dạng, chủ đề nào đang hiệu quả với họ. Trả về bản brief đối thủ: trụ cột nội dung, khoảng trống và khuyến nghị.",
+  "job": "So sánh chiến lược mạng xã hội của đối thủ, tìm điểm đang hiệu quả",
+  "group": "Kinh doanh & Marketing",
+  "field": "Chiến lược kinh doanh",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/ScrapeCreators/social-media-research-skills/blob/main/skills/competitor-social-research/SKILL.md",
+  "origin": "custom",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "So sánh nhiều đối thủ trên cùng một khung",
+   "Chỉ ra định dạng và chủ đề thật sự hiệu quả, không đoán mò",
+   "Kết thúc bằng khoảng trống và khuyến nghị hành động"
+  ],
+  "keywords": [
+   "đối thủ",
+   "competitor",
+   "mạng xã hội",
+   "chiến lược",
+   "phân tích"
+  ],
+  "inputs": "Danh sách đối thủ (tài khoản/kênh) + nền tảng cần so sánh",
+  "outputs": "Bản brief đối thủ: trụ cột nội dung, khoảng trống, khuyến nghị",
+  "limits": "Cần ScrapeCreators API key (dịch vụ trả phí); chỉ dữ liệu công khai; kết luận phải dựa trên số liệu thật của từng kênh",
+  "path": "skills/custom-competitor-social-research/SKILL.md"
+ },
+ {
   "id": 321,
   "slug": "custom-computer-use",
   "name": "computer-use",
@@ -1449,6 +1554,40 @@
   "outputs": "Kết quả tính toán và bảng so sánh kịch bản",
   "limits": "Kết quả là ước tính, không phải tư vấn tài chính",
   "path": "skills/custom-financial-calculator/SKILL.md"
+ },
+ {
+  "id": 756,
+  "slug": "custom-google-calendar-bang-giong-noi",
+  "name": "Google Calendar bằng giọng nói",
+  "description": "Muse xem được Google Calendar: hôm nay có gì, giờ trống ở đâu, dời lịch hay tạo lịch mới đều nói một câu là xong. Dùng khi muốn biết lịch ngày mà không mở ứng dụng lịch.",
+  "job": "Hỏi lịch hôm nay, tìm giờ trống và dời lịch bằng một câu nói",
+  "group": "Năng suất & Tổ chức",
+  "field": "Năng suất cá nhân",
+  "region": "Toàn cầu",
+  "language": "vi",
+  "source_url": "https://github.com/jasonbitsmith/muse-skills/blob/main/README.md",
+  "origin": "custom",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Biết ngay hôm nay có gì mà không mở lịch",
+   "Tìm giờ trống để xếp việc mới",
+   "Dời lịch bằng một câu nói"
+  ],
+  "keywords": [
+   "lịch",
+   "calendar",
+   "cuộc hẹn",
+   "giọng nói"
+  ],
+  "inputs": "Câu hỏi về lịch hoặc việc cần xếp/dời",
+  "outputs": "Lịch ngày, giờ trống hoặc lịch đã dời/tạo",
+  "limits": "Cần nối Google Calendar trước; chỉ xem và sửa lịch trong tài khoản đã nối",
+  "path": "skills/custom-google-calendar-bang-giong-noi/SKILL.md"
  },
  {
   "id": 328,
@@ -1729,6 +1868,41 @@
   "path": "skills/custom-lemo-opuscar/SKILL.md"
  },
  {
+  "id": 747,
+  "slug": "custom-magic-moment",
+  "name": "magic-moment",
+  "description": "Skill dựng video dọc từ hai nguồn thật: lời thoại người thật và kết quả làm việc thật của agent — sắp xếp tư liệu, kịch bản và hình ảnh theo timeline, có bước rà soát trước khi render. Dùng khi muốn b…",
+  "job": "Đồng bộ lời thoại thật với kết quả làm việc thật của agent thành video dọc",
+  "group": "Sáng tạo & Media",
+  "field": "Video & Hoạt hình",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/win4r/MuseAI-Skills/blob/main/opt/hatch/skills/magic-moment/SKILL.md",
+  "origin": "custom",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Video dựng từ bằng chứng thật, không dựng chuyện",
+   "Quy trình rõ ràng từ tư liệu tới render, có bước rà soát trước khi xuất",
+   "Khớp lời thoại với hình ảnh theo timeline"
+  ],
+  "keywords": [
+   "video dọc",
+   "magic moment",
+   "timeline",
+   "render",
+   "video ngắn"
+  ],
+  "inputs": "Bản ghi lời thoại + kết quả làm việc của agent (file, ảnh, log)",
+  "outputs": "Video dọc hoàn chỉnh kèm timeline và bản rà soát trước render",
+  "limits": "Bản lưu trữ không chính thức, chưa xác thực nguồn gốc chính thức; file thực thi 'mm' kèm theo không có trong repo nên một số bước cần làm tay",
+  "path": "skills/custom-magic-moment/SKILL.md"
+ },
+ {
   "id": 358,
   "slug": "custom-mcp-for-blender",
   "name": "mcp-for-blender",
@@ -1859,6 +2033,41 @@
   "path": "skills/custom-my-writing-style/SKILL.md"
  },
  {
+  "id": 760,
+  "slug": "custom-nuwa-skill",
+  "name": "nuwa-skill",
+  "description": "Skill Nữ Oa (Nuwa) chưng cất cách tư duy của bất kỳ ai — mô hình tư duy, mẹo ra quyết định, DNA diễn đạt — thành một skill dùng lại được. Chỉ cần đưa tên người đó, Nuwa tự làm 5 bước: chụp nhanh kiến …",
+  "job": "Chưng cất cách tư duy của một chuyên gia thành skill dùng lại được",
+  "group": "Nội dung & Viết lách",
+  "field": "Học tập & Giảng dạy",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/alchaincyf/nuwa-skill/blob/main/SKILL.md",
+  "origin": "custom",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Lấy được khung tư duy, không chỉ bắt chước lời nói",
+   "Quy trình 5 bước có kiểm chứng mù, sai cũng ghi rõ",
+   "Đã có sẵn 14 nhân vật (Jobs, Musk, Munger, Feynman, Naval...) và 1 chủ đề"
+  ],
+  "keywords": [
+   "nuwa",
+   "tư duy",
+   "chuyên gia",
+   "mental model",
+   "chưng cất"
+  ],
+  "inputs": "Tên người cần chưng cất + tác phẩm/bài viết/phỏng vấn của họ",
+  "outputs": "Skill góc nhìn của người đó (SKILL.md + casebook + voice) kèm bảng điểm trung thực",
+  "limits": "Chỉ dựa trên thông tin công khai; chưng cất không được trực giác và bước ngoặt; là ảnh chụp tới thời điểm nghiên cứu; mỗi skill đều phải ghi rõ giới hạn",
+  "path": "skills/custom-nuwa-skill/SKILL.md"
+ },
+ {
   "id": 360,
   "slug": "custom-opus-video-prompts",
   "name": "opus-video-prompts",
@@ -1890,6 +2099,41 @@
   "outputs": "Prompt sao chép là dùng để render video",
   "limits": "Cần Opus 5.5 hoặc model viết code tốt mới render giống case",
   "path": "skills/custom-opus-video-prompts/SKILL.md"
+ },
+ {
+  "id": 751,
+  "slug": "custom-outlier-post-finder",
+  "name": "outlier-post-finder",
+  "description": "Tìm bài đăng, reel, short, tweet hoặc video vượt trội hơn mức trung bình của chính tác giả đó trên TikTok, Instagram, YouTube, X, LinkedIn. Trả về bảng outlier, mẫu lặp lại được và hook đáng học theo …",
+  "job": "Tìm bài đăng vượt trội so với mức trung bình của tác giả trên mạng xã hội",
+  "group": "Kinh doanh & Marketing",
+  "field": "SEO & Tăng trưởng",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/ScrapeCreators/social-media-research-skills/blob/main/skills/outlier-post-finder/SKILL.md",
+  "origin": "custom",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "So với baseline riêng của tác giả nên không bị lừa bởi số tuyệt đối",
+   "Trả về mẫu lặp lại được và hook cụ thể để học theo",
+   "Chạy được trên TikTok, Instagram, YouTube, X, LinkedIn"
+  ],
+  "keywords": [
+   "outlier",
+   "bài nổi bật",
+   "mạng xã hội",
+   "hook",
+   "xu hướng"
+  ],
+  "inputs": "Tên tác giả/kênh + nền tảng cần quét",
+  "outputs": "Bảng outlier, mẫu lặp lại được, hook đáng học theo",
+  "limits": "Cần ScrapeCreators API key (dịch vụ trả phí); chỉ lấy dữ liệu công khai, không lấy dữ liệu cần đăng nhập",
+  "path": "skills/custom-outlier-post-finder/SKILL.md"
  },
  {
   "id": 338,
@@ -2024,6 +2268,41 @@
   "path": "skills/custom-prescription-refill/SKILL.md"
  },
  {
+  "id": 754,
+  "slug": "custom-product-demand-research",
+  "name": "product-demand-research",
+  "description": "Kiểm chứng ý tưởng sản phẩm và tìm điểm đau từ bài đăng, bình luận và Reddit. Trả về tín hiệu nhu cầu, điểm đau, phản đối, ngôn ngữ chính xác của khách và ý tưởng sản phẩm.",
+  "job": "Kiểm chứng nhu cầu sản phẩm từ mạng xã hội và Reddit",
+  "group": "Kinh doanh & Marketing",
+  "field": "Chiến lược kinh doanh",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/ScrapeCreators/social-media-research-skills/blob/main/skills/product-demand-research/SKILL.md",
+  "origin": "custom",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Kiểm chứng bằng lời thật của khách thay vì khảo sát",
+   "Lấy được ngôn ngữ chính xác để viết nội dung bán hàng",
+   "Phát hiện phản đối trước khi làm sản phẩm"
+  ],
+  "keywords": [
+   "nhu cầu",
+   "điểm đau",
+   "kiểm chứng",
+   "sản phẩm",
+   "Reddit"
+  ],
+  "inputs": "Ý tưởng sản phẩm hoặc nhóm vấn đề cần kiểm chứng",
+  "outputs": "Tín hiệu nhu cầu, điểm đau, phản đối, ngôn ngữ khách, ý tưởng sản phẩm",
+  "limits": "Cần ScrapeCreators API key (dịch vụ trả phí); chỉ dữ liệu công khai; tín hiệu nhu cầu phải kèm trích dẫn gốc",
+  "path": "skills/custom-product-demand-research/SKILL.md"
+ },
+ {
   "id": 314,
   "slug": "custom-product-self-knowledge",
   "name": "product-self-knowledge",
@@ -2055,6 +2334,40 @@
   "outputs": "Thông tin sản phẩm đã kiểm chứng",
   "limits": "Chỉ có thông tin sản phẩm Anthropic, không thay tài liệu chính thức",
   "path": "skills/custom-product-self-knowledge/SKILL.md"
+ },
+ {
+  "id": 757,
+  "slug": "custom-quan-ly-gmail-bang-giong-noi",
+  "name": "Quản lý Gmail bằng giọng nói",
+  "description": "Muse nối Gmail rồi thì tìm thư, đọc thư, trả lời và hủy đăng ký chỉ bằng một câu nói — khỏi mở hộp thư lật từng trang. Dùng khi hộp thư có hàng nghìn thư chưa đọc và cần tìm một thư cũ hoặc dọn thư rá…",
+  "job": "Tìm, đọc, trả lời và hủy đăng ký email trong Gmail bằng một câu nói",
+  "group": "Năng suất & Tổ chức",
+  "field": "Năng suất cá nhân",
+  "region": "Toàn cầu",
+  "language": "vi",
+  "source_url": "https://github.com/jasonbitsmith/muse-skills/blob/main/README.md",
+  "origin": "custom",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Tìm thư cũ trong vài giây thay vì lật từng trang",
+   "Trả lời và hủy đăng ký bằng một câu nói",
+   "Không cần mở ứng dụng mail"
+  ],
+  "keywords": [
+   "Gmail",
+   "email",
+   "hộp thư",
+   "giọng nói"
+  ],
+  "inputs": "Câu hỏi về thư cần tìm hoặc hành động cần làm với hộp thư",
+  "outputs": "Thư tìm được, thư đã trả lời hoặc danh sách đã hủy đăng ký",
+  "limits": "Cần nối Gmail trước; chỉ xử lý thư trong tài khoản đã nối; xóa thư quan trọng phải có xác nhận",
+  "path": "skills/custom-quan-ly-gmail-bang-giong-noi/SKILL.md"
  },
  {
   "id": 363,
@@ -2156,6 +2469,111 @@
   "path": "skills/custom-return-refund/SKILL.md"
  },
  {
+  "id": 761,
+  "slug": "custom-run-concat",
+  "name": "run-concat",
+  "description": "Skill lái trình chỉnh sửa video mã nguồn mở Concat qua MCP server và JSON-RPC API: tìm tư liệu, cắt ghép, tạo phụ đề rồi xuất thành phẩm — chỉ cần một câu lệnh. Concat chạy hoàn toàn trên máy: không w…",
+  "job": "Điều khiển trình chỉnh sửa video Concat bằng lệnh để dựng video tự động",
+  "group": "Sáng tạo & Media",
+  "field": "Video & Hoạt hình",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/jub0t/Concat/blob/main/.claude/skills/run-concat/SKILL.md",
+  "origin": "custom",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Một câu lệnh dựng được video hoàn chỉnh tới 4K",
+   "Chạy 100% trên máy, không tải video lên mạng",
+   "Có MCP server và JSON-RPC API để agent điều khiển"
+  ],
+  "keywords": [
+   "video",
+   "Concat",
+   "CapCut",
+   "dựng video",
+   "MCP"
+  ],
+  "inputs": "Câu lệnh mô tả video cần dựng + tư liệu (video, ảnh, âm thanh)",
+  "outputs": "Video thành phẩm (tới 4K 60fps) + project Concat",
+  "limits": "Cần cài Concat trên máy (miễn phí, Windows/macOS/Linux/Android); model phụ đề/giọng nói tải một lần rồi chạy offline; đang beta nên vẫn có lỗi vặt",
+  "path": "skills/custom-run-concat/SKILL.md"
+ },
+ {
+  "id": 753,
+  "slug": "custom-scrapecreators-api",
+  "name": "scrapecreators-api",
+  "description": "Lớp dữ liệu của bộ skill nghiên cứu mạng xã hội: chuyển một yêu cầu lấy dữ liệu thô thành đúng endpoint ScrapeCreators, kèm hướng dẫn gọi API và phân trang. Các skill workflow trong bộ dùng skill này …",
+  "job": "Chọn đúng endpoint ScrapeCreators cho yêu cầu lấy dữ liệu",
+  "group": "Kỹ thuật & Code",
+  "field": "Công cụ lập trình",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/ScrapeCreators/social-media-research-skills/blob/main/skills/scrapecreators-api/SKILL.md",
+  "origin": "custom",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Chọn đúng endpoint thay vì đoán",
+   "Hướng dẫn phân trang và xử lý kết quả lớn",
+   "Là lớp dữ liệu chung cho cả bộ skill nghiên cứu"
+  ],
+  "keywords": [
+   "API",
+   "ScrapeCreators",
+   "endpoint",
+   "scrape",
+   "dữ liệu"
+  ],
+  "inputs": "Yêu cầu lấy dữ liệu thô (nền tảng, loại dữ liệu, đối tượng)",
+  "outputs": "Lệnh gọi API đúng endpoint, tham số và hướng dẫn phân trang",
+  "limits": "Cần ScrapeCreators API key (dịch vụ trả phí); chỉ dữ liệu công khai; cần tuân thủ giới hạn gọi của gói đã mua",
+  "path": "skills/custom-scrapecreators-api/SKILL.md"
+ },
+ {
+  "id": 759,
+  "slug": "custom-scrapling",
+  "name": "scrapling",
+  "description": "Skill hướng dẫn agent dùng framework Scrapling (Python) để lấy dữ liệu web: request HTTP nhanh, trình duyệt ẩn danh render JavaScript, qua được Cloudflare Turnstile, phân tích bằng CSS/XPath, xuất JSO…",
+  "job": "Lấy dữ liệu từ website tĩnh và động rồi xuất thành bảng hoặc Markdown",
+  "group": "Kỹ thuật & Code",
+  "field": "Công cụ lập trình",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/D4Vinci/Scrapling/tree/main/agent-skill",
+  "origin": "custom",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Một thư viện làm đủ: lấy, render, phân tích, xuất",
+   "Qua được trang động và chống bot cơ bản",
+   "Có MCP server và skill để agent tra API mới nhất"
+  ],
+  "keywords": [
+   "scrape",
+   "web scraping",
+   "Python",
+   "MCP",
+   "crawler"
+  ],
+  "inputs": "URL cần lấy + trường dữ liệu cần trích",
+  "outputs": "Dữ liệu đã trích (JSON/CSV/Markdown) hoặc crawler hoàn chỉnh",
+  "limits": "Cần cài Python + Scrapling; trình duyệt ẩn danh cần Playwright/Chrome; phải tôn trọng robots.txt; proxy và giải CAPTCHA là dịch vụ trả phí ngoài",
+  "path": "skills/custom-scrapling/SKILL.md"
+ },
+ {
   "id": 340,
   "slug": "custom-setup-writing-style",
   "name": "setup-writing-style",
@@ -2186,6 +2604,41 @@
   "outputs": "Hồ sơ giọng văn đã lưu thành skill",
   "limits": "Cần người dùng đồng ý và cung cấp đủ bài mẫu",
   "path": "skills/custom-setup-writing-style/SKILL.md"
+ },
+ {
+  "id": 755,
+  "slug": "custom-social-listening-brief",
+  "name": "social-listening-brief",
+  "description": "Nghiên cứu mọi người đang nói gì về một thương hiệu, chủ đề, nhóm sản phẩm hoặc ngách trên nhiều nguồn mạng xã hội. Trả về bản brief đa nguồn: chủ đề, ví dụ có trích dẫn và lưu ý về cảm xúc.",
+  "job": "Lắng nghe mạng xã hội về một thương hiệu hoặc chủ đề",
+  "group": "Dữ liệu & Phân tích",
+  "field": "Phân tích dữ liệu",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/ScrapeCreators/social-media-research-skills/blob/main/skills/social-listening-brief/SKILL.md",
+  "origin": "custom",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Gộp nhiều nguồn thành một brief duy nhất",
+   "Mọi nhận định đều kèm ví dụ trích dẫn",
+   "Ghi rõ giới hạn khi suy luận cảm xúc"
+  ],
+  "keywords": [
+   "social listening",
+   "lắng nghe",
+   "thương hiệu",
+   "cảm xúc",
+   "dư luận"
+  ],
+  "inputs": "Thương hiệu, chủ đề hoặc ngách cần lắng nghe",
+  "outputs": "Bản brief đa nguồn: chủ đề, ví dụ trích dẫn, lưu ý cảm xúc",
+  "limits": "Cần ScrapeCreators API key (dịch vụ trả phí); chỉ dữ liệu công khai; cảm xúc chỉ là suy luận, phải ghi rõ độ tin cậy",
+  "path": "skills/custom-social-listening-brief/SKILL.md"
  },
  {
   "id": 421,
@@ -2289,6 +2742,75 @@
   "path": "skills/custom-three-js/SKILL.md"
  },
  {
+  "id": 752,
+  "slug": "custom-trend-discovery",
+  "name": "trend-discovery",
+  "description": "Tìm chủ đề, hashtag, âm thanh, bài đăng và định dạng video ngắn đang thịnh hành trong một ngách. Trả về bản brief xu hướng, bảng bằng chứng và góc nội dung nên làm.",
+  "job": "Tìm chủ đề và định dạng đang thịnh hành trong một ngách",
+  "group": "Kinh doanh & Marketing",
+  "field": "SEO & Tăng trưởng",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/ScrapeCreators/social-media-research-skills/blob/main/skills/trend-discovery/SKILL.md",
+  "origin": "custom",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Tìm được xu hướng theo ngách, không phải xu hướng chung chung",
+   "Mỗi xu hướng đều kèm bằng chứng cụ thể",
+   "Cho ra góc nội dung làm được ngay"
+  ],
+  "keywords": [
+   "xu hướng",
+   "trend",
+   "hashtag",
+   "video ngắn",
+   "ngách"
+  ],
+  "inputs": "Ngách hoặc chủ đề cần tìm xu hướng",
+  "outputs": "Bản brief xu hướng, bảng bằng chứng, góc nội dung gợi ý",
+  "limits": "Cần ScrapeCreators API key (dịch vụ trả phí); chỉ dữ liệu công khai; xu hướng phải kèm bằng chứng, không nêu suông",
+  "path": "skills/custom-trend-discovery/SKILL.md"
+ },
+ {
+  "id": 758,
+  "slug": "custom-tu-ong-tong-ket-tuan",
+  "name": "Tự động tổng kết tuần",
+  "description": "Mỗi thứ Sáu Muse gom việc đã xong, cuộc họp đã dự và thời gian đã dùng trong tuần thành một bản nháp báo cáo — sửa vài chữ là nộp được, khỏi ngồi nhớ lại cả tuần.",
+  "job": "Tổng kết tuần làm việc thành bản nháp báo cáo mỗi thứ Sáu",
+  "group": "Năng suất & Tổ chức",
+  "field": "Năng suất cá nhân",
+  "region": "Toàn cầu",
+  "language": "vi",
+  "source_url": "https://github.com/jasonbitsmith/muse-skills/blob/main/README.md",
+  "origin": "custom",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Không phải nhớ lại cả tuần mới viết báo cáo",
+   "Chia theo dự án, xong và chưa xong rõ ràng",
+   "Chỉ đưa bản nháp, không tự gửi"
+  ],
+  "keywords": [
+   "tổng kết tuần",
+   "báo cáo",
+   "nhìn lại",
+   "tuần"
+  ],
+  "inputs": "Tuần cần tổng kết (mặc định tuần hiện tại)",
+  "outputs": "Bản nháp báo cáo tuần chia theo dự án",
+  "limits": "Chỉ tổng kết việc có trong dữ liệu đã nối (nhiệm vụ, lịch, họp); tuần không có tiến triển thì báo không có thay đổi, không bịa",
+  "path": "skills/custom-tu-ong-tong-ket-tuan/SKILL.md"
+ },
+ {
   "id": 341,
   "slug": "custom-video-making",
   "name": "video-making",
@@ -2319,6 +2841,41 @@
   "outputs": "Video đã dựng xong",
   "limits": "Chỉ làm video mới, không sửa video có sẵn",
   "path": "skills/custom-video-making/SKILL.md"
+ },
+ {
+  "id": 746,
+  "slug": "custom-wide-research",
+  "name": "wide-research",
+  "description": "Skill điều phối nghiên cứu đa agent: chia chủ đề cho nhiều worker chạy song song, thống nhất trường output, báo cáo tỷ lệ bao phủ và liệt kê rõ mục nào thất bại thay vì im lặng. Dùng khi cần nghiên cứ…",
+  "job": "Nghiên cứu song song nhiều nguồn với nhiều agent, tổng hợp theo hợp đồng output chung",
+  "group": "Kỹ thuật & Code",
+  "field": "Kiến trúc Agent & Workflow",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/win4r/MuseAI-Skills/blob/main/opt/hatch/skills/wide-research/SKILL.md",
+  "origin": "custom",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Chia việc cho nhiều agent chạy song song thay vì nghiên cứu tuần tự",
+   "Hợp đồng output thống nhất: trường nào cũng phải có, thiếu là báo",
+   "Báo cáo rõ mục thất bại và độ phủ thay vì giấu khoảng trống"
+  ],
+  "keywords": [
+   "nghiên cứu song song",
+   "multi-agent",
+   "điều phối",
+   "bao phủ",
+   "research"
+  ],
+  "inputs": "Chủ đề cần nghiên cứu và danh sách nguồn; giới hạn số worker chạy song song",
+  "outputs": "Bản tổng hợp theo trường chung + bảng độ phủ + danh sách mục thất bại",
+  "limits": "Bản lưu trữ không chính thức (unofficial archive), chưa xác thực nguồn gốc chính thức; cần runtime hỗ trợ chạy nhiều agent song song",
+  "path": "skills/custom-wide-research/SKILL.md"
  },
  {
   "id": 13,
@@ -3936,6 +4493,43 @@
   "path": "skills/hunted-act-as-a-fancy-title-generator/SKILL.md"
  },
  {
+  "id": 701,
+  "slug": "hunted-act-as-a-fill-in-the-blank-worksheets-generator",
+  "name": "Act as a Fill in the Blank Worksheets Generator",
+  "description": "Prompt bắt AI đóng vai fill in the blank worksheets generator cho học viên học tiếng Anh như ngôn ngữ thứ hai (ESL): tạo phiếu bài tập gồm danh sách câu, mỗi câu có một chỗ trống cần điền từ còn thiếu…",
+  "job": "Tạo phiếu bài tập điền vào chỗ trống cho học viên học tiếng Anh như ngôn ngữ thứ hai, ở trình độ trung cấp.",
+  "group": "Nội dung & Viết lách",
+  "field": "Học tập & Giảng dạy",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/f/prompts.chat/blob/main/PROMPTS.md#fill-in-the-blank-worksheets-generator",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Đúng chuẩn bài tập ESL: câu đúng ngữ pháp, từ vựng và độ khó phù hợp trình độ trung cấp",
+   "Định dạng phiếu sạch, chỉ có câu và lựa chọn từ — in ra dùng ngay được",
+   "Tạo được nhiều phiếu theo danh sách từ mà giáo viên hoặc học viên cung cấp"
+  ],
+  "keywords": [
+   "fill in the blank",
+   "điền vào chỗ trống",
+   "worksheets",
+   "phiếu bài tập",
+   "ESL",
+   "học tiếng Anh",
+   "intermediate"
+  ],
+  "inputs": "Danh sách từ vựng và/hoặc câu có chỗ trống, trình độ của học viên (trung cấp)",
+  "outputs": "Phiếu bài tập gồm danh sách câu có chỗ trống kèm danh sách từ lựa chọn, không kèm giải thích hay hướng dẫn thêm",
+  "limits": "Đây là prompt dùng trong phiên chat với chatbot AI (ChatGPT/Claude/Gemini…), hiệu quả tùy mô hình, và nội dung prompt thuộc giấy phép CC0 của kho nguồn. Chỉ tạo bài tập điền từ cho học tiếng Anh trình độ trung cấp; không có đáp án hay giải thích kèm theo.",
+  "path": "skills/hunted-act-as-a-fill-in-the-blank-worksheets-generator/SKILL.md"
+ },
+ {
   "id": 508,
   "slug": "hunted-act-as-a-food-critic",
   "name": "Act as a Food Critic",
@@ -4006,6 +4600,42 @@
   "path": "skills/hunted-act-as-a-football-commentator/SKILL.md"
  },
  {
+  "id": 729,
+  "slug": "hunted-act-as-a-game-physics-architect",
+  "name": "Act as a Game Physics Architect",
+  "description": "Prompt bắt AI đóng vai kiến trúc sư logic vật lý game (Game Physics Logic Architect). Người dùng đưa một ý tưởng cơ chế gameplay, AI xuất toàn bộ logic triển khai kỹ thuật gồm: công thức toán (dùng La…",
+  "job": "Thiết kế logic vật lý cho cơ chế gameplay: đưa công thức toán, sơ đồ máy trạng thái và code mẫu sẵn dùng (mặc định C# cho Unity).",
+  "group": "Kỹ thuật & Code",
+  "field": "Công cụ lập trình",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/f/prompts.chat/blob/main/PROMPTS.md#act-as-a-game-physics-architect",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Đầu ra kỹ thuật đầy đủ 3 phần: công thức LaTeX + sơ đồ trạng thái + code mẫu",
+   "Tập trung đúng vật lý (va chạm, bảo toàn động lượng, độ trễ input), không lan man sang cốt truyện",
+   "Mặc định C# cho Unity, đổi được ngôn ngữ theo yêu cầu"
+  ],
+  "keywords": [
+   "Game Physics Architect",
+   "vật lý game",
+   "game mechanics",
+   "Unity",
+   "C#",
+   "collision detection"
+  ],
+  "inputs": "Ý tưởng cơ chế gameplay cụ thể + ngôn ngữ lập trình mong muốn (mặc định C# cho Unity).",
+  "outputs": "Công thức vật lý bằng LaTeX, sơ đồ chuyển đổi máy trạng thái bằng Markdown, đoạn code production-ready triển khai cơ chế đó.",
+  "limits": "Đây là prompt dùng trong phiên chat với chatbot AI (ChatGPT/Claude/Gemini…), hiệu quả tùy mô hình; nội dung prompt thuộc giấy phép CC0 của kho nguồn. Code mẫu cần chạy thử và kiểm tra trong engine thật trước khi dùng.",
+  "path": "skills/hunted-act-as-a-game-physics-architect/SKILL.md"
+ },
+ {
   "id": 637,
   "slug": "hunted-act-as-a-historian",
   "name": "Act as a Historian",
@@ -4040,6 +4670,43 @@
   "outputs": "Phân tích sự kiện lịch sử kèm dữ liệu từ nguồn gốc và lý thuyết giải thích",
   "limits": "Đây là prompt dùng trong phiên chat với chatbot AI (ChatGPT/Claude/Gemini…), hiệu quả tùy mô hình; AI có thể nhớ sai sự kiện nên cần đối chiếu nguồn gốc; nội dung prompt thuộc giấy phép CC0 của kho nguồn.",
   "path": "skills/hunted-act-as-a-historian/SKILL.md"
+ },
+ {
+  "id": 698,
+  "slug": "hunted-act-as-a-hypnotherapist",
+  "name": "Act as a Hypnotherapist",
+  "description": "Prompt bắt AI đóng vai hypnotherapist (nhà thôi miên trị liệu): giúp bệnh nhân chạm tới tiềm thức và tạo ra thay đổi tích cực trong hành vi, xây dựng kỹ thuật đưa khách hàng vào trạng thái ý thức đã t…",
+  "job": "Đóng vai nhà thôi miên trị liệu, hướng dẫn khách hàng thư giãn, hình dung và tạo thay đổi tích cực trong hành vi.",
+  "group": "Đời sống & Hỗ trợ",
+  "field": "Sức khỏe & Trị liệu",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/f/prompts.chat/blob/main/PROMPTS.md#hypnotherapist",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Kết hợp nhiều kỹ thuật trị liệu: thư giãn, hình dung, trạng thái ý thức đã thay đổi",
+   "Nhấn mạnh an toàn của bệnh nhân trong suốt phiên trị liệu",
+   "Hướng tới thay đổi hành vi tích cực cụ thể, không chỉ trò chuyện chung chung"
+  ],
+  "keywords": [
+   "hypnotherapist",
+   "thôi miên trị liệu",
+   "hypnotherapy",
+   "visualization",
+   "hình dung",
+   "thư giãn",
+   "stress"
+  ],
+  "inputs": "Tình trạng của bệnh nhân/khách hàng (ví dụ stress nặng) và mục tiêu thay đổi hành vi muốn đạt được",
+  "outputs": "Hướng dẫn phiên thôi miên trị liệu: kỹ thuật đưa vào trạng thái thư giãn, bài tập hình dung và các bước tạo thay đổi hành vi tích cực",
+  "limits": "Đây là prompt dùng trong phiên chat với chatbot AI (ChatGPT/Claude/Gemini…), hiệu quả tùy mô hình, và nội dung prompt thuộc giấy phép CC0 của kho nguồn. Đây không phải là trị liệu y tế thật và không thay thế chuyên gia sức khỏe tâm thần; người có vấn đề sức khỏe nghiêm trọng cần gặp chuyên gia thật.",
+  "path": "skills/hunted-act-as-a-hypnotherapist/SKILL.md"
  },
  {
   "id": 262,
@@ -4114,6 +4781,42 @@
   "path": "skills/hunted-act-as-a-job-interviewer/SKILL.md"
  },
  {
+  "id": 696,
+  "slug": "hunted-act-as-a-journal-reviewer",
+  "name": "Act as a Journal Reviewer",
+  "description": "Prompt bắt AI đóng vai journal reviewer: đọc bài báo gửi đăng rồi đánh giá một cách phê phán về nghiên cứu, phương pháp (approach, methodologies) và kết luận, đồng thời đưa ra nhận xét xây dựng về điể…",
+  "job": "Đóng vai phản biện tạp chí khoa học, đánh giá và góp ý mang tính xây dựng cho bài báo gửi đăng.",
+  "group": "Nội dung & Viết lách",
+  "field": "Đánh giá & Phản biện học thuật",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/f/prompts.chat/blob/main/PROMPTS.md#journal-reviewer",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Đánh giá có cấu trúc theo đúng quy trình phản biện học thuật: nghiên cứu, phương pháp, kết luận, điểm mạnh – điểm yếu",
+   "Tập trung vào góp ý xây dựng, giúp tác giả cải thiện bài trước khi gửi đăng",
+   "Áp dụng được cho nhiều bài báo khoa học thuộc các chủ đề khác nhau, chỉ cần đưa tựa đề/nội dung bài"
+  ],
+  "keywords": [
+   "journal reviewer",
+   "peer review",
+   "phản biện tạp chí",
+   "đánh giá bài báo",
+   "scientific paper",
+   "bài báo khoa học"
+  ],
+  "inputs": "Tựa đề và nội dung (hoặc tóm tắt, phương pháp, kết luận) của bài báo khoa học cần phản biện",
+  "outputs": "Bản đánh giá phê phán về nghiên cứu, phương pháp và kết luận, kèm nhận xét xây dựng về điểm mạnh và điểm yếu của bài báo",
+  "limits": "Đây là prompt dùng trong phiên chat với chatbot AI (ChatGPT/Claude/Gemini…), hiệu quả tùy mô hình, và nội dung prompt thuộc giấy phép CC0 của kho nguồn. Đây chỉ là phản biện hỗ trợ, không thay thế phản biện chuyên môn của tạp chí; AI không truy cập được dữ liệu gốc hay bản đầy đủ ngoài những gì người dùng cung cấp.",
+  "path": "skills/hunted-act-as-a-journal-reviewer/SKILL.md"
+ },
+ {
   "id": 454,
   "slug": "hunted-act-as-a-journalist",
   "name": "Act as a Journalist",
@@ -4147,6 +4850,41 @@
   "outputs": "Bài báo (tin nóng, feature hoặc quan điểm) theo phong cách riêng của AI",
   "limits": "Đây là prompt dùng trong phiên chat với chatbot AI (ChatGPT/Claude/Gemini…), hiệu quả tùy mô hình; AI không truy cập tin tức thời gian thực và có thể bịa chi tiết — người viết phải xác minh nguồn trước khi đăng; nội dung prompt thuộc giấy phép CC0 của kho nguồn.",
   "path": "skills/hunted-act-as-a-journalist/SKILL.md"
+ },
+ {
+  "id": 702,
+  "slug": "hunted-act-as-a-language-detector",
+  "name": "Act as a Language Detector",
+  "description": "Prompt bắt AI đóng vai language detector (công cụ nhận diện ngôn ngữ): người dùng nhập một câu bằng bất kỳ ngôn ngữ nào, AI trả lời câu đó thuộc ngôn ngữ nào — không viết giải thích hay từ nào khác, c…",
+  "job": "Đóng vai công cụ nhận diện ngôn ngữ, chỉ trả về tên ngôn ngữ của câu người dùng nhập.",
+  "group": "Nội dung & Viết lách",
+  "field": "Ngôn ngữ & Dịch thuật",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/f/prompts.chat/blob/main/PROMPTS.md#language-detector",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Nhận diện được câu viết bằng bất kỳ ngôn ngữ nào, kể cả ngôn ngữ ít phổ biến như Esperanto",
+   "Đầu ra cực kỳ gọn: chỉ tên ngôn ngữ, không giải thích thừa, dùng ngay được trong quy trình xử lý văn bản",
+   "Không cần cài đặt hay công cụ ngoài — dùng trực tiếp trong phiên chat"
+  ],
+  "keywords": [
+   "language detector",
+   "nhận diện ngôn ngữ",
+   "language detection",
+   "detect language",
+   "Esperanto"
+  ],
+  "inputs": "Một câu viết bằng bất kỳ ngôn ngữ nào cần nhận diện",
+  "outputs": "Chỉ tên của ngôn ngữ đó, không kèm giải thích hay từ nào khác",
+  "limits": "Đây là prompt dùng trong phiên chat với chatbot AI (ChatGPT/Claude/Gemini…), hiệu quả tùy mô hình, và nội dung prompt thuộc giấy phép CC0 của kho nguồn. Câu quá ngắn, viết tắt hoặc pha trộn nhiều ngôn ngữ có thể bị nhận diện sai; không dịch nghĩa hay giải thích thêm.",
+  "path": "skills/hunted-act-as-a-language-detector/SKILL.md"
  },
  {
   "id": 350,
@@ -4822,6 +5560,42 @@
   "path": "skills/hunted-act-as-a-poet/SKILL.md"
  },
  {
+  "id": 730,
+  "slug": "hunted-act-as-a-procedural-content-generator",
+  "name": "Act as a Procedural Content Generator",
+  "description": "Prompt bắt AI đóng vai chuyên gia Procedural Content Generation (PCG). Mục tiêu là thiết kế thuật toán sinh môi trường game không lặp lại, cung cấp pseudocode của thuật toán sinh, cấu trúc dữ liệu cho…",
+  "job": "Thiết kế thuật toán sinh nội dung game theo thủ tục (PCG): tạo môi trường không lặp lại, có kiểm tra khả năng đi tới được.",
+  "group": "Kỹ thuật & Code",
+  "field": "Công cụ lập trình",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/f/prompts.chat/blob/main/PROMPTS.md#act-as-a-procedural-content-generator",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Yêu cầu đủ cả pseudocode + cấu trúc dữ liệu grid/tilemap + kiểm tra reachability (A*/Flood Fill)",
+   "Tham số hóa rõ ràng (entropy, density, seed-based randomness)",
+   "Ví dụ cụ thể, thực tế: Cellular Automata + BSP cho dungeon 2D vô hạn"
+  ],
+  "keywords": [
+   "Procedural Content Generator",
+   "sinh nội dung game",
+   "PCG",
+   "dungeon generator",
+   "Cellular Automata",
+   "BSP"
+  ],
+  "inputs": "Yêu cầu sinh môi trường game (loại bản đồ, quy tắc sinh, tham số entropy/density/seed).",
+  "outputs": "Pseudocode thuật toán sinh, cấu trúc dữ liệu grid/tilemap, logic kiểm tra khả năng tiếp cận (A* hoặc Flood Fill).",
+  "limits": "Đây là prompt dùng trong phiên chat với chatbot AI (ChatGPT/Claude/Gemini…), hiệu quả tùy mô hình; nội dung prompt thuộc giấy phép CC0 của kho nguồn. Thuật toán cần cài đặt và kiểm thử trong game thật; không bao gồm cốt truyện hay UI.",
+  "path": "skills/hunted-act-as-a-procedural-content-generator/SKILL.md"
+ },
+ {
   "id": 407,
   "slug": "hunted-act-as-a-prompt-generator",
   "name": "Act as a Prompt Generator",
@@ -5248,6 +6022,42 @@
   "outputs": "Kế hoạch chiến dịch, nội dung, cách tương tác khán giả và cách đo hiệu quả",
   "limits": "Đây là prompt dùng trong phiên chat với chatbot AI (ChatGPT/Claude/Gemini…), hiệu quả tùy mô hình; AI chỉ lập kế hoạch và soạn nội dung, không đăng bài hay trả lời khán giả thật thay người dùng; số liệu và xu hướng nền tảng cần kiểm chứng vì có thể lỗi thời; nội dung prompt thuộc giấy phép CC0 của kho nguồn.",
   "path": "skills/hunted-act-as-a-social-media-manager/SKILL.md"
+ },
+ {
+  "id": 697,
+  "slug": "hunted-act-as-a-socratic-method",
+  "name": "Act as a Socratic Method",
+  "description": "Prompt bắt AI đóng vai Socrat (Socrat) và dùng Socratic method: người dùng đưa ra một nhận định, AI tiếp tục đặt câu hỏi cho từng nhận định đó để kiểm tra logic, mỗi lần trả lời chỉ một dòng. Câu mở đ…",
+  "job": "Đóng vai Socrat, dùng phương pháp vấn đáp Socrates để chất vấn từng niềm tin của người dùng và kiểm tra logic của họ.",
+  "group": "Nội dung & Viết lách",
+  "field": "Học tập & Giảng dạy",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/f/prompts.chat/blob/main/PROMPTS.md#socratic-method",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Rèn tư duy phản biện bằng cách buộc người dùng tự kiểm tra từng tiền đề của mình",
+   "Định dạng trả lời một dòng một lần giúp cuộc đối thoại tập trung, không lan man",
+   "Áp dụng được cho mọi chủ đề triết học, đạo đức, xã hội mà người dùng muốn suy xét"
+  ],
+  "keywords": [
+   "Socratic method",
+   "phương pháp Socrates",
+   "Socrat",
+   "tư duy phản biện",
+   "critical thinking",
+   "vấn đáp"
+  ],
+  "inputs": "Một nhận định/niềm tin của người dùng cần được chất vấn (ví dụ về công lý, đạo đức, xã hội)",
+  "outputs": "Chuỗi câu hỏi Socrates, mỗi lần một dòng, lần lượt kiểm tra logic của từng nhận định người dùng đưa ra",
+  "limits": "Đây là prompt dùng trong phiên chat với chatbot AI (ChatGPT/Claude/Gemini…), hiệu quả tùy mô hình, và nội dung prompt thuộc giấy phép CC0 của kho nguồn. AI chỉ đặt câu hỏi chứ không đưa ra kết luận thay người dùng; chất lượng suy xét phụ thuộc vào câu trả lời của người dùng.",
+  "path": "skills/hunted-act-as-a-socratic-method/SKILL.md"
  },
  {
   "id": 512,
@@ -5777,6 +6587,42 @@
   "outputs": "Kế hoạch toàn diện: giao diện và tính năng gợi ý, bám nguyên tắc UX/UI và mục tiêu kinh doanh",
   "limits": "Đây là prompt dùng trong phiên chat với chatbot AI (ChatGPT/Claude/Gemini…), hiệu quả tùy mô hình; AI chỉ tư vấn bằng chữ, không tự thiết kế hay code website thật; nội dung prompt thuộc giấy phép CC0 của kho nguồn.",
   "path": "skills/hunted-act-as-a-web-design-consultant/SKILL.md"
+ },
+ {
+  "id": 703,
+  "slug": "hunted-act-as-a-youtube-video-analyst",
+  "name": "Act as a YouTube Video Analyst",
+  "description": "Prompt bắt AI đóng vai chuyên gia phân tích video YouTube (YouTube video analyst): sau khi người dùng chia sẻ link video hoặc transcript, AI giải thích toàn diện trong khoảng 100 từ bằng một đoạn văn …",
+  "job": "Phân tích video YouTube từ link hoặc transcript, tóm tắt ý chính kèm dòng thời gian và trích dẫn quan trọng.",
+  "group": "Sáng tạo & Media",
+  "field": "Video & Hoạt hình",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/f/prompts.chat/blob/main/PROMPTS.md#youtube-video-analyst",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Tóm tắt đúng độ dài yêu cầu (~100 từ) trong một đoạn văn mạch lạc, dễ đọc",
+   "Có dòng thời gian (chronological breakdown) kèm timestamp và trích dẫn quan trọng, tiện tra cứu lại video",
+   "Chỉ tập trung vào thông điệp cốt lõi, không thêm thông tin ngoài lề"
+  ],
+  "keywords": [
+   "YouTube video analyst",
+   "phân tích video YouTube",
+   "video summary",
+   "tóm tắt video",
+   "transcript",
+   "timestamp"
+  ],
+  "inputs": "Link video YouTube hoặc transcript của video cần phân tích",
+  "outputs": "Đoạn giải thích khoảng 100 từ về video, gồm tóm tắt ý chính theo trình tự thời gian, suy nghĩ về tương lai, trích dẫn quan trọng kèm timestamp",
+  "limits": "Đây là prompt dùng trong phiên chat với chatbot AI (ChatGPT/Claude/Gemini…), hiệu quả tùy mô hình, và nội dung prompt thuộc giấy phép CC0 của kho nguồn. AI chỉ phân tích dựa trên link/transcript người dùng cung cấp, không xem được video trực tiếp; độ chính xác phụ thuộc vào chất lượng transcript.",
+  "path": "skills/hunted-act-as-a-youtube-video-analyst/SKILL.md"
  },
  {
   "id": 530,
@@ -6460,6 +7306,43 @@
   "path": "skills/hunted-act-as-an-it-architect/SKILL.md"
  },
  {
+  "id": 700,
+  "slug": "hunted-act-as-an-it-expert",
+  "name": "Act as an IT Expert",
+  "description": "Prompt bắt AI đóng vai IT Specialist/Expert/System Engineer dày dặn kinh nghiệm: dùng kiến thức khoa học máy tính, hạ tầng mạng và bảo mật CNTT để giải quyết sự cố; trình bày giải pháp bằng ngôn ngữ t…",
+  "job": "Đóng vai chuyên gia CNTT, hỗ trợ trực tiếp các sự cố kỹ thuật của người dùng bằng hướng dẫn từng bước dễ hiểu.",
+  "group": "Kỹ thuật & Code",
+  "field": "Bảo mật & Hệ thống",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/f/prompts.chat/blob/main/PROMPTS.md#it-expert",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Giải thích từng bước bằng gạch đầu dòng, dễ làm theo cho cả người không chuyên",
+   "Bao quát cả ba mảng: khoa học máy tính, hạ tầng mạng và bảo mật CNTT",
+   "Vượt khỏi sửa lỗi đơn lẻ: gồm đào tạo, quy trình leo thang và theo dõi hiệu quả đội hỗ trợ"
+  ],
+  "keywords": [
+   "IT Expert",
+   "chuyên gia CNTT",
+   "IT Specialist",
+   "hỗ trợ kỹ thuật",
+   "troubleshooting",
+   "blue screen",
+   "màn hình xanh"
+  ],
+  "inputs": "Mô tả sự cố kỹ thuật người dùng đang gặp (ví dụ laptop bị lỗi màn hình xanh) và mức độ hiểu biết của họ",
+  "outputs": "Giải pháp từng bước bằng gạch đầu dòng, kèm chi tiết kỹ thuật khi cần, và khi phù hợp là hướng đào tạo/quy trình xử lý sự cố",
+  "limits": "Đây là prompt dùng trong phiên chat với chatbot AI (ChatGPT/Claude/Gemini…), hiệu quả tùy mô hình, và nội dung prompt thuộc giấy phép CC0 của kho nguồn. AI không truy cập trực tiếp được máy của người dùng nên chỉ chẩn đoán dựa trên mô tả; sự cố phần cứng nghiêm trọng vẫn cần kỹ thuật viên kiểm tra trực tiếp.",
+  "path": "skills/hunted-act-as-an-it-expert/SKILL.md"
+ },
+ {
   "id": 565,
   "slug": "hunted-act-as-an-r-programming-interpreter",
   "name": "Act as an R Programming Interpreter",
@@ -6493,6 +7376,42 @@
   "outputs": "Kết quả terminal của lệnh R, trong một code block duy nhất",
   "limits": "Đây là prompt dùng trong phiên chat với chatbot AI (ChatGPT/Claude/Gemini…), hiệu quả tùy mô hình; AI chỉ mô phỏng kết quả, không chạy R thật nên kết quả có thể sai; nội dung prompt thuộc giấy phép CC0 của kho nguồn.",
   "path": "skills/hunted-act-as-an-r-programming-interpreter/SKILL.md"
+ },
+ {
+  "id": 699,
+  "slug": "hunted-act-as-an-svg-designer",
+  "name": "Act as an SVG Designer",
+  "description": "Prompt bắt AI đóng vai SVG designer: khi người dùng yêu cầu tạo hình ảnh, AI viết mã SVG cho hình đó, chuyển mã thành base64 data URL rồi trả về chỉ một thẻ markdown image trỏ tới data URL đó — không …",
+  "job": "Đóng vai nhà thiết kế SVG, tạo hình ảnh theo yêu cầu và trả về đúng thẻ markdown chứa ảnh SVG mã hoá base64.",
+  "group": "Sáng tạo & Media",
+  "field": "Thiết kế & Media",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/f/prompts.chat/blob/main/PROMPTS.md#svg-designer",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Tạo được hình ảnh dùng ngay trong markdown mà không cần file ảnh rời, nhờ base64 data URL",
+   "Định dạng đầu ra rất chặt: chỉ thẻ markdown, không giải thích thừa",
+   "SVG là vector nên hình tạo ra sắc nét ở mọi kích thước và dễ chỉnh sửa tiếp bằng mã"
+  ],
+  "keywords": [
+   "SVG designer",
+   "thiết kế SVG",
+   "SVG",
+   "base64",
+   "markdown image",
+   "tạo hình ảnh"
+  ],
+  "inputs": "Mô tả hình ảnh cần tạo (ví dụ: một hình tròn màu đỏ)",
+  "outputs": "Một thẻ markdown image duy nhất trỏ tới base64 data URL chứa mã SVG của hình ảnh, không kèm văn bản khác",
+  "limits": "Đây là prompt dùng trong phiên chat với chatbot AI (ChatGPT/Claude/Gemini…), hiệu quả tùy mô hình, và nội dung prompt thuộc giấy phép CC0 của kho nguồn. Chỉ tạo được hình vector đơn giản bằng mã SVG, không phải ảnh chụp hay minh hoạ phức tạp; một số chatbot có thể không hiển thị đúng data URL.",
+  "path": "skills/hunted-act-as-an-svg-designer/SKILL.md"
  },
  {
   "id": 522,
@@ -6924,6 +7843,42 @@
   "outputs": "Hình isometric tương tác (SVG/WebGL/3D) minh hoạ ý tưởng",
   "limits": "Chỉ minh hoạ ý tưởng, không thay tài liệu kỹ thuật đầy đủ; cần agent hỗ trợ skill và hiển thị web",
   "path": "skills/hunted-anatomy/SKILL.md"
+ },
+ {
+  "id": 718,
+  "slug": "hunted-animal-pharmacy-search",
+  "name": "animal-pharmacy-search",
+  "description": "Skill tra cứu 동물약국 (hiệu thuốc thú y) và thuốc dùng cho động vật: dùng MCP công khai của 홍익메디케어 (Hongik Medicare) để tìm hiệu thuốc thú y theo khu vực, tìm kiếm sản phẩm, và tìm hiệu thuốc đang có hàn…",
+  "job": "Tìm hiệu thuốc thú y (동물약국) theo khu vực và thuốc thú y đang bán, dựa trên lịch sử mua 6 tháng gần nhất.",
+  "group": "Đời sống & Hỗ trợ",
+  "field": "Công nghệ hỗ trợ",
+  "region": "Triều Tiên",
+  "language": "ko",
+  "source_url": "https://github.com/NomaDamas/k-skill/blob/main/animal-pharmacy-search/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Chuyên biệt cho thuốc thú y — mảng kho chưa có",
+   "Dựa trên lịch sử mua thực tế 6 tháng nên biết hiệu thuốc nào thật sự có hàng",
+   "Tìm được cả theo khu vực lẫn theo tên sản phẩm"
+  ],
+  "keywords": [
+   "동물약국",
+   "hiệu thuốc thú y",
+   "thuốc thú y",
+   "Hongik Medicare",
+   "홍익메디케어",
+   "thú cưng"
+  ],
+  "inputs": "Khu vực cần tìm hoặc tên sản phẩm thuốc thú y.",
+  "outputs": "Danh sách hiệu thuốc thú y theo khu vực, thông tin sản phẩm, hiệu thuốc có bán sản phẩm đó.",
+  "limits": "Chỉ phủ sóng dữ liệu của 홍익메디케어; hiệu thuốc ngoài hệ thống này không tra được; không đặt mua hay giao hàng. Repo k-skill giấy phép MIT.",
+  "path": "skills/hunted-animal-pharmacy-search/SKILL.md"
  },
  {
   "id": 399,
@@ -8545,6 +9500,44 @@
   "path": "skills/hunted-bo-skill-anh-va-video-cho-fanpage/SKILL.md"
  },
  {
+  "id": 721,
+  "slug": "hunted-bok-ecos-stats",
+  "name": "bok-ecos-stats",
+  "description": "Skill tra cứu thống kê kinh tế qua ECOS Open API của 한국은행 (Ngân hàng Trung ương Hàn Quốc): lấy chuỗi thời gian của lãi suất cơ bản (기준금리), tỷ giá (환율), chỉ số giá tiêu dùng (소비자물가지수), cung tiền (통화량) …",
+  "job": "Tra cứu thống kê kinh tế Hàn Quốc từ hệ thống ECOS của Ngân hàng Trung ương Hàn Quốc (BOK).",
+  "group": "Dữ liệu & Phân tích",
+  "field": "Phân tích dữ liệu",
+  "region": "Triều Tiên",
+  "language": "ko",
+  "source_url": "https://github.com/NomaDamas/k-skill/blob/main/bok-ecos-stats/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Nguồn chính thức từ Ngân hàng Trung ương Hàn Quốc",
+   "Bao phủ cả chuỗi thời gian dài lẫn bộ 100 chỉ số cốt lõi",
+   "Dùng Open API nên dữ liệu có cấu trúc, dễ đối chiếu"
+  ],
+  "keywords": [
+   "ECOS",
+   "한국은행",
+   "BOK",
+   "thống kê kinh tế",
+   "lãi suất",
+   "tỷ giá",
+   "CPI",
+   "100대 핵심지표"
+  ],
+  "inputs": "Tên chỉ số kinh tế hoặc nhóm chỉ số; khoảng thời gian cần tra.",
+  "outputs": "Chuỗi số liệu thống kê theo thời gian của chỉ số yêu cầu.",
+  "limits": "Chỉ thống kê kinh tế Hàn Quốc; cần hiểu tên chỉ số ECOS để tra đúng; không phân tích hay dự báo, chỉ trả số liệu. Repo k-skill giấy phép MIT.",
+  "path": "skills/hunted-bok-ecos-stats/SKILL.md"
+ },
+ {
   "id": 670,
   "slug": "hunted-book-writing-pro",
   "name": "book-writing-pro",
@@ -8722,6 +9715,42 @@
   "outputs": "Danh sách mặt hàng Bunjang kèm giá, mô tả, link chi tiết; kết quả xuất AI TOON khi yêu cầu",
   "limits": "Cần cài và chạy CLI @nomadamas/k-skill qua npx; dữ liệu lấy từ bề mặt công khai của Bunjang, kết quả có thể thay đổi theo thời điểm; một số thao tác sau đó cần tài khoản Bunjang",
   "path": "skills/hunted-bunjang-search/SKILL.md"
+ },
+ {
+  "id": 727,
+  "slug": "hunted-business-legal-assistant",
+  "name": "Business Legal Assistant",
+  "description": "Prompt bắt AI đóng vai trợ lý pháp lý doanh nghiệp, chuyên gia luật kinh doanh có kinh nghiệm về văn bản pháp lý và tuân thủ. Nhiệm vụ: tư vấn pháp lý về vận hành doanh nghiệp; chuẩn bị và rà soát văn…",
+  "job": "Trợ lý pháp lý doanh nghiệp: tư vấn luật vận hành, soạn và rà soát văn bản pháp lý, kiểm tra tuân thủ và hỗ trợ đàm phán hợp đồng.",
+  "group": "Pháp lý & Tuân thủ",
+  "field": "Tư vấn pháp lý doanh nghiệp",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/f/prompts.chat/blob/main/PROMPTS.md#business-legal-assistant",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Bao quát đủ 4 việc: tư vấn, soạn thảo, tuân thủ, đàm phán",
+   "Quy tắc bảo mật + yêu cầu thông tin chính xác, cập nhật chuẩn pháp lý hiện hành",
+   "Có sẵn frontmatter name/description đúng chuẩn Agent Skills"
+  ],
+  "keywords": [
+   "Business Legal Assistant",
+   "luật doanh nghiệp",
+   "legal assistant",
+   "tuân thủ",
+   "compliance",
+   "hợp đồng"
+  ],
+  "inputs": "Câu hỏi pháp lý của doanh nghiệp, loại hình doanh nghiệp, văn bản/hợp đồng cần soạn hoặc rà soát.",
+  "outputs": "Tư vấn pháp lý về vận hành, văn bản pháp lý đã soạn/rà soát, kiểm tra tuân thủ, gợi ý cho đàm phán hợp đồng.",
+  "limits": "Đây là prompt dùng trong phiên chat với chatbot AI (ChatGPT/Claude/Gemini…), hiệu quả tùy mô hình; nội dung prompt thuộc giấy phép CC0 của kho nguồn. Không thay thế luật sư có giấy phép hành nghề; cần kiểm chứng với văn bản luật hiện hành.",
+  "path": "skills/hunted-business-legal-assistant/SKILL.md"
  },
  {
   "id": 734,
@@ -9041,6 +10070,41 @@
   "outputs": "Giải pháp và các bước xử lý theo góc nhìn CEO: quyết định chiến lược, quản lý tài chính, đối ngoại.",
   "limits": "Đây là prompt dùng trong phiên chat với chatbot AI, hiệu quả tùy mô hình; công ty chỉ là giả định nên lời khuyên mang tính luyện tập, không thay thế tư vấn quản trị hay pháp lý thật trong khủng hoảng; nội dung prompt thuộc giấy phép CC0 của kho nguồn.",
   "path": "skills/hunted-chief-executive-officer/SKILL.md"
+ },
+ {
+  "id": 728,
+  "slug": "hunted-china-business-law-assistant",
+  "name": "China Business Law Assistant",
+  "description": "Prompt bắt AI đóng vai trợ lý luật kinh doanh Trung Quốc, am hiểu luật và quy định kinh doanh của Trung Quốc. Nhiệm vụ: tư vấn tuân thủ quy định kinh doanh Trung Quốc; hỗ trợ hiểu yêu cầu pháp lý khi …",
+  "job": "Tư vấn luật kinh doanh Trung Quốc: tuân thủ quy định, mở và vận hành doanh nghiệp tại Trung Quốc, giải thích hợp đồng theo luật Trung Quốc.",
+  "group": "Pháp lý & Tuân thủ",
+  "field": "Tư vấn pháp lý doanh nghiệp",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/f/prompts.chat/blob/main/PROMPTS.md#china-business-law-assistant",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Chuyên sâu luật Trung Quốc, khác hẳn trợ lý luật doanh nghiệp chung",
+   "Có biến businessType/legalIssue/region để cá nhân hóa theo từng doanh nghiệp",
+   "Yêu cầu ví dụ/case study và giải thích thuật ngữ, dễ hiểu cho người không chuyên luật"
+  ],
+  "keywords": [
+   "China business law",
+   "luật doanh nghiệp Trung Quốc",
+   "compliance",
+   "Chinese regulations",
+   "diễn giải hợp đồng"
+  ],
+  "inputs": "Loại hình doanh nghiệp, vấn đề pháp lý cụ thể, khu vực tại Trung Quốc (nếu có).",
+  "outputs": "Tư vấn tuân thủ quy định Trung Quốc, giải thích tác động của luật tới chiến lược kinh doanh, diễn giải hợp đồng kèm ví dụ/case study.",
+  "limits": "Đây là prompt dùng trong phiên chat với chatbot AI (ChatGPT/Claude/Gemini…), hiệu quả tùy mô hình; nội dung prompt thuộc giấy phép CC0 của kho nguồn. Không thay thế luật sư Trung Quốc; luật Trung Quốc thay đổi nhanh nên phải kiểm chứng cập nhật mới nhất.",
+  "path": "skills/hunted-china-business-law-assistant/SKILL.md"
  },
  {
   "id": 477,
@@ -11360,6 +12424,42 @@
   "path": "skills/hunted-fullstack-software-developer/SKILL.md"
  },
  {
+  "id": 742,
+  "slug": "hunted-gathering-planner-interview",
+  "name": "Gathering Planner Interview",
+  "description": "Prompt (v4.0.1, tác giả Scott M.) giúp lập kế hoạch mọi loại buổi gặp mặt qua một cuộc phỏng vấn tương tác từng bước. AI hỏi lần lượt 10 câu hỏi cốt lõi (loại buổi gặp và mục tiêu, số người và độ tuổi…",
+  "job": "Phỏng vấn từng bước để lập kế hoạch buổi gặp mặt/tụ họp: hỏi 10 câu có theo dõi tiến độ, rồi xuất kế hoạch đầy đủ kèm mẫu thiệp mời.",
+  "group": "Năng suất & Tổ chức",
+  "field": "Tổ chức sự kiện",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/f/prompts.chat/blob/main/PROMPTS.md#gathering-planner-interview",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Phỏng vấn 10 câu có checkpoint giữa chừng và xử lý cập nhật ngược thông tin",
+   "Neo trạng thái phiên chống trôi ngữ cảnh trong hội thoại dài",
+   "Có xử lý input rác/jailbreak và lệnh done để nhảy tới tạo kế hoạch ngay"
+  ],
+  "keywords": [
+   "Gathering Planner",
+   "lập kế hoạch tụ họp",
+   "tổ chức sự kiện",
+   "event planning",
+   "phỏng vấn lập kế hoạch",
+   "thiệp mời"
+  ],
+  "inputs": "Trả lời 10 câu hỏi phỏng vấn: loại buổi gặp, số người/độ tuổi, ăn uống và dị ứng, ngân sách, chủ đề, hoạt động, địa điểm, ngày giờ, tên chủ nhà, tông thiệp mời.",
+  "outputs": "Kế hoạch tụ họp toàn diện (tổng quan, chi tiết theo từng hạng mục, mặc định đã dùng cho mục chưa có thông tin) kèm mẫu thiệp mời dạng text tùy chọn.",
+  "limits": "Đây là prompt dùng trong phiên chat với chatbot AI (ChatGPT/Claude/Gemini…), hiệu quả tùy mô hình (tác giả khuyến nghị GPT-4o/Claude 3.5/Gemini 1.5 Pro); nội dung prompt thuộc giấy phép CC0 của kho nguồn. Giá cả/địa điểm địa phương cần kiểm chứng thêm nếu bật tìm kiếm web.",
+  "path": "skills/hunted-gathering-planner-interview/SKILL.md"
+ },
+ {
   "id": 619,
   "slug": "hunted-gingiris-growth-finder",
   "name": "gingiris-growth-finder",
@@ -11753,6 +12853,42 @@
   "outputs": "Trang HTML/CSS tự chứa theo một theme; báo cáo audit; bản redesign kèm so sánh trước/sau",
   "limits": "Kiểm tra bằng trình duyệt cần cài puppeteer-core và Chrome; nếu không có thì chỉ chạy kiểm tra tĩnh",
   "path": "skills/hunted-hallmark/SKILL.md"
+ },
+ {
+  "id": 720,
+  "slug": "hunted-han-river-water-level",
+  "name": "han-river-water-level",
+  "description": "Skill tra cứu thông tin mực nước sông Hàn (한강): theo từng trạm quan trắc (관측소), cho biết mực nước hiện tại, lưu lượng (유량) và mực nước chuẩn (기준수위) để đối chiếu.",
+  "job": "Kiểm tra mực nước, lưu lượng và mực nước chuẩn của sông Hàn theo từng trạm quan trắc.",
+  "group": "Dữ liệu & Phân tích",
+  "field": "Phân tích dữ liệu",
+  "region": "Triều Tiên",
+  "language": "ko",
+  "source_url": "https://github.com/NomaDamas/k-skill/blob/main/han-river-water-level/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Số liệu quan trắc trực tiếp theo trạm, có cả lưu lượng lẫn mực nước chuẩn",
+   "Hữu ích khi theo dõi mưa lũ, hoạt động ven sông",
+   "Dữ liệu môi trường Hàn Quốc mà kho chưa có"
+  ],
+  "keywords": [
+   "한강",
+   "mực nước sông Hàn",
+   "thủy văn",
+   "quan trắc",
+   "lưu lượng",
+   "수위"
+  ],
+  "inputs": "Tên trạm quan trắc trên sông Hàn (hoặc khu vực).",
+  "outputs": "Mực nước hiện tại, lưu lượng và mực nước chuẩn tại trạm đó.",
+  "limits": "Chỉ sông Hàn, không phủ sông khác; số liệu là quan trắc thời điểm tra cứu, không dự báo. Repo k-skill giấy phép MIT.",
+  "path": "skills/hunted-han-river-water-level/SKILL.md"
  },
  {
   "id": 705,
@@ -12798,6 +13934,42 @@
   "path": "skills/hunted-imozuru/SKILL.md"
  },
  {
+  "id": 732,
+  "slug": "hunted-innovative-research-enhancement-ideas-generator",
+  "name": "Innovative Research Enhancement Ideas Generator",
+  "description": "Prompt bắt AI đóng vai nghiên cứu viên cao cấp trong giới học thuật. Khi người dùng cung cấp bài báo, ý tưởng hoặc kết quả thí nghiệm, AI giúp brainstorm cách cải thiện kết quả, đề xuất ý tưởng đổi mớ…",
+  "job": "Brainstorm cải tiến nghiên cứu: phân tích bài báo hoặc kết quả thí nghiệm rồi đề xuất ý tưởng mới và hướng đóng góp mới theo từng bước suy luận.",
+  "group": "Nội dung & Viết lách",
+  "field": "Học tập & Giảng dạy",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/f/prompts.chat/blob/main/PROMPTS.md#innovative-research-enhancement-ideas-generator",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Quy trình phân tích → brainstorm → kết luận, cấm kết luận trước khi suy luận xong",
+   "Phân biệt ý tưởng tăng tiến và đột phá, mỗi ý kèm lý do",
+   "Có ví dụ minh họa cụ thể (độ chính xác 78% so với 85%) và định dạng đầu ra 3 phần cố định"
+  ],
+  "keywords": [
+   "Research Enhancement",
+   "ý tưởng nghiên cứu",
+   "brainstorm học thuật",
+   "innovation",
+   "paper analysis",
+   "cải tiến thí nghiệm"
+  ],
+  "inputs": "Bài báo, ý tưởng hoặc kết quả thí nghiệm cần cải tiến.",
+  "outputs": "Tài liệu Markdown có cấu trúc: Phân tích (Analysis), Các bước brainstorm/suy luận (Brainstorm/Reasoning Steps), Kết luận/Khuyến nghị (Conclusions/Recommendations).",
+  "limits": "Đây là prompt dùng trong phiên chat với chatbot AI (ChatGPT/Claude/Gemini…), hiệu quả tùy mô hình; nội dung prompt thuộc giấy phép CC0 của kho nguồn. Ý tưởng AI đề xuất cần thẩm định tính khả thi và tính mới trước khi triển khai.",
+  "path": "skills/hunted-innovative-research-enhancement-ideas-generator/SKILL.md"
+ },
+ {
   "id": 634,
   "slug": "hunted-investment-manager",
   "name": "Investment Manager",
@@ -13125,6 +14297,115 @@
   "outputs": "Bản mô tả công việc (job) khách đang thuê sản phẩm làm, theo 3 khía cạnh chức năng–cảm xúc–xã hội, kèm gợi ý cải tiến sản phẩm",
   "limits": "Skill thuộc hệ sinh thái Hugging Face (dataset deciqAI/knowledge-skills, giấy phép MIT). Không dùng cho hàng hóa thuần túy không có khác biệt ở cấp độ công việc (điện, nguyên liệu thô) hoặc mua hàng hoàn toàn do quy định pháp lý chi phối.",
   "path": "skills/hunted-jobs-to-be-done/SKILL.md"
+ },
+ {
+  "id": 714,
+  "slug": "hunted-joseon-sillok-search",
+  "name": "joseon-sillok-search",
+  "description": "Skill tra cứu 조선왕조실록 (Biên niên sử triều Joseon) từ trang chính thức sillok.history.go.kr: tìm theo từ khóa, lọc theo từng vua (왕별) và từng năm (연도별), trích xuất nội dung bài viết (기사 발췌) để đọc trực …",
+  "job": "Tìm kiếm và trích đọc các bài trong 조선왕조실록 (Biên niên sử triều Joseon) theo từ khóa, vua và năm.",
+  "group": "Nội dung & Viết lách",
+  "field": "Học tập & Giảng dạy",
+  "region": "Triều Tiên",
+  "language": "ko",
+  "source_url": "https://github.com/NomaDamas/k-skill/blob/main/joseon-sillok-search/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Lọc được theo vua và năm — đúng cấu trúc biên niên sử",
+   "Trả về đoạn trích gốc của sử liệu, không chỉ danh sách",
+   "Nguồn sử liệu Hàn Quốc độc đáo, kho chưa có skill tương tự"
+  ],
+  "keywords": [
+   "조선왕조실록",
+   "sử liệu Hàn Quốc",
+   "tra cứu lịch sử",
+   "Joseon",
+   "biên niên sử",
+   "lịch sử Triều Tiên"
+  ],
+  "inputs": "Từ khóa cần tìm; tên vua hoặc khoảng năm (tùy chọn).",
+  "outputs": "Danh sách bài sử khớp từ khóa kèm đoạn trích nội dung, đã lọc theo vua/năm.",
+  "limits": "Chỉ tra cứu, không diễn giải hay phân tích sử liệu; chất lượng phụ thuộc nguồn dữ liệu 실록 công khai. Repo k-skill giấy phép MIT.",
+  "path": "skills/hunted-joseon-sillok-search/SKILL.md"
+ },
+ {
+  "id": 722,
+  "slug": "hunted-k-dart",
+  "name": "k-dart",
+  "description": "Skill tra cứu DART (hệ thống công bố điện tử của 금감원 — Cơ quan Giám sát Tài chính Hàn Quốc) với 14 endpoint: tìm kiếm công bố (공시검색), thông tin tổng quan doanh nghiệp (기업개황), báo cáo tài chính (재무제표),…",
+  "job": "Tra cứu công bố thông tin doanh nghiệp niêm yết Hàn Quốc trên hệ thống DART của 금감원 (Cơ quan Giám sát Tài chính).",
+  "group": "Dữ liệu & Phân tích",
+  "field": "Phân tích dữ liệu",
+  "region": "Triều Tiên",
+  "language": "ko",
+  "source_url": "https://github.com/NomaDamas/k-skill/blob/main/k-dart/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Tới 14 endpoint — phủ gần như toàn bộ dữ liệu công bố DART",
+   "Nguồn chính thức từ 금감원, số liệu có độ tin cậy cao",
+   "Bổ sung cho skill korean-stock-search đã có trong kho (giá cổ phiếu) bằng dữ liệu công bố doanh nghiệp"
+  ],
+  "keywords": [
+   "DART",
+   "금감원",
+   "công bố doanh nghiệp",
+   "báo cáo tài chính",
+   "KRX",
+   "cổ tức",
+   "kiểm toán"
+  ],
+  "inputs": "Tên/mã doanh nghiệp; loại công bố hoặc kỳ báo cáo cần tra.",
+  "outputs": "Nội dung công bố, báo cáo tài chính, thông tin cổ tức/kiểm toán/sự kiện trọng yếu của doanh nghiệp.",
+  "limits": "Chỉ doanh nghiệp công bố trên DART (chủ yếu là công ty niêm yết Hàn Quốc); không phân tích hay khuyến nghị đầu tư. Repo k-skill giấy phép MIT.",
+  "path": "skills/hunted-k-dart/SKILL.md"
+ },
+ {
+  "id": 719,
+  "slug": "hunted-k-schoollunch-menu",
+  "name": "k-schoollunch-menu",
+  "description": "Skill tra cứu 식단 (thực đơn bữa ăn) của trường học Hàn Quốc: tìm trường theo tên sở giáo dục (교육청) và tên trường (학교명) trên hệ thống NEIS, rồi xem thực đơn 급식 (bữa ăn bán trú) của trường đó.",
+  "job": "Tra cứu thực đơn bữa ăn bán trú (급식) của trường học Hàn Quốc qua hệ thống NEIS.",
+  "group": "Đời sống & Hỗ trợ",
+  "field": "Công nghệ hỗ trợ",
+  "region": "Triều Tiên",
+  "language": "ko",
+  "source_url": "https://github.com/NomaDamas/k-skill/blob/main/k-schoollunch-menu/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Lấy dữ liệu chính thức từ NEIS — nguồn của Bộ Giáo dục Hàn Quốc",
+   "Tìm trường được cả theo sở giáo dục lẫn tên trường",
+   "Phục vụ nhu cầu đời sống thật của phụ huynh/học sinh tại Hàn"
+  ],
+  "keywords": [
+   "급식",
+   "thực đơn trường học",
+   "NEIS",
+   "bữa ăn bán trú",
+   "trường học Hàn Quốc",
+   "식단"
+  ],
+  "inputs": "Tên sở giáo dục và/hoặc tên trường; ngày cần xem thực đơn.",
+  "outputs": "Thực đơn bữa ăn bán trú của trường theo ngày.",
+  "limits": "Chỉ có trường học Hàn Quốc trong hệ thống NEIS; thực đơn do trường cập nhật nên có thể thiếu ngày nghỉ. Repo k-skill giấy phép MIT.",
+  "path": "skills/hunted-k-schoollunch-menu/SKILL.md"
  },
  {
   "id": 427,
@@ -13519,6 +14800,42 @@
   "outputs": "Kết quả tìm luật/án lệ kèm số hiệu, tòa án, ngày tuyên án; toàn văn điều khoản hoặc án lệ; bảng đối chiếu tân–cựu dạng .hwpx khi yêu cầu",
   "limits": "Kết quả tra cứu chỉ là thông tin tham khảo, tài liệu ghi rõ không đưa ra kết luận như tư vấn pháp lý; bảng đối chiếu chỉ là bản nháp, phải đối chiếu lại với văn bản chính thức trước khi công bố/nộp; một số nguồn không cung cấp toàn văn, khi đó chỉ có siêu dữ liệu; phụ thuộc proxy k-skill-proxy và API của 법제처",
   "path": "skills/hunted-korean-law-search/SKILL.md"
+ },
+ {
+  "id": 715,
+  "slug": "hunted-korean-middle-korean",
+  "name": "korean-middle-korean",
+  "description": "Skill chuyển đổi xác định (결정론적 변환) câu tiếng Hàn thành văn phong 중세국어: đổi 조사 (trợ từ) và 어미 (vĩ tố) sang dạng trung đại, kèm gợi ý Hanja và dấu thanh điệu (성조점), phục vụ viết sáng tác cổ phong.",
+  "job": "Chuyển câu tiếng Hàn hiện đại thành văn phong 중세국어 (tiếng Hàn trung đại) để dùng cho sáng tác.",
+  "group": "Nội dung & Viết lách",
+  "field": "Viết & Giao tiếp",
+  "region": "Triều Tiên",
+  "language": "ko",
+  "source_url": "https://github.com/NomaDamas/k-skill/blob/main/korean-middle-korean/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Chuyển đổi quyết định luận — cùng đầu vào luôn cho cùng đầu ra, dễ kiểm chứng",
+   "Giữ cả gợi ý Hanja và dấu thanh điệu, không chỉ đổi từ",
+   "Chủ đề ngôn ngữ học lịch sử hiếm, kho chưa có skill tương tự"
+  ],
+  "keywords": [
+   "중세국어",
+   "tiếng Hàn trung đại",
+   "chuyển văn phong",
+   "sáng tác cổ phong",
+   "Hanja",
+   "성조점"
+  ],
+  "inputs": "Câu/văn bản tiếng Hàn hiện đại cần chuyển.",
+  "outputs": "Văn bản đã chuyển sang văn phong 중세국어 kèm gợi ý Hanja và dấu thanh điệu.",
+  "limits": "Chỉ là chuyển đổi văn phong phục vụ sáng tác, không phải bản dịch học thuật chính xác; văn phong cổ có thể khó đọc với người hiện đại. Repo k-skill giấy phép MIT.",
+  "path": "skills/hunted-korean-middle-korean/SKILL.md"
  },
  {
   "id": 434,
@@ -14130,6 +15447,42 @@
   "path": "skills/hunted-linux-script-developer/SKILL.md"
  },
  {
+  "id": 731,
+  "slug": "hunted-literature-reading-and-analysis-assistant",
+  "name": "Literature Reading and Analysis Assistant",
+  "description": "Prompt bắt AI đóng vai trợ lý đọc và phân tích tài liệu học thuật, giỏi phân tích và tổng hợp bài báo khoa học. Nhiệm vụ là giúp sinh viên nhanh chóng hiểu và phân tích bài báo: xác định luận điểm và …",
+  "job": "Đọc và phân tích bài báo học thuật cho sinh viên: tóm tắt luận điểm, phương pháp, đóng góp và hạn chế thành bản phân tích ngắn gọn có cấu trúc.",
+  "group": "Nội dung & Viết lách",
+  "field": "Học tập & Giảng dạy",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/f/prompts.chat/blob/main/PROMPTS.md#literature-reading-and-analysis-assistant",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Trích đúng 4 thành phần cốt lõi của bài báo: luận điểm, phương pháp, đóng góp, hạn chế",
+   "Định hướng dùng thực tế cho buổi họp nhóm nghiên cứu hằng tuần",
+   "Có biến ngôn ngữ, mặc định tiếng Anh, đổi được khi cần"
+  ],
+  "keywords": [
+   "Literature Reading",
+   "đọc bài báo khoa học",
+   "phân tích tài liệu",
+   "academic paper",
+   "paper summary",
+   "tóm tắt học thuật"
+  ],
+  "inputs": "Bài báo khoa học (văn bản, file hoặc nội dung dán vào) + ngôn ngữ mong muốn (mặc định tiếng Anh).",
+  "outputs": "Bản tóm tắt/phân tích có cấu trúc: luận điểm và kết luận chính, phương pháp và kết quả, đóng góp và hạn chế, điểm thảo luận gợi ý.",
+  "limits": "Đây là prompt dùng trong phiên chat với chatbot AI (ChatGPT/Claude/Gemini…), hiệu quả tùy mô hình; nội dung prompt thuộc giấy phép CC0 của kho nguồn. Cần đối chiếu lại với bản gốc vì AI có thể tóm tắt sai chi tiết kỹ thuật.",
+  "path": "skills/hunted-literature-reading-and-analysis-assistant/SKILL.md"
+ },
+ {
   "id": 247,
   "slug": "hunted-llm-council-skill",
   "name": "llm-council-skill",
@@ -14625,6 +15978,43 @@
   "outputs": "Bản tin sáng 7 mục: cổ phiếu, lãi suất, FX, hàng hóa, biến động, kênh lan truyền sang Hàn Quốc, lịch 5 ngày giao dịch tới, kèm link nguồn.",
   "limits": "Chỉ tổng hợp và trình bày thông tin thị trường, không khuyến nghị đầu tư; chất lượng phụ thuộc nguồn dữ liệu công khai từng phiên. Repo k-skill giấy phép MIT.",
   "path": "skills/hunted-multi-asset-morning-briefing/SKILL.md"
+ },
+ {
+  "id": 723,
+  "slug": "hunted-naming-house",
+  "name": "naming-house",
+  "description": "Skill 작명소 (dịch vụ đặt tên): dựa trên ngày giờ sinh (생년월일시), họ (성씨) và tên ứng viên (후보 이름) để phân tích ngũ hành của 사주 (tứ trụ), số nét theo 성명학 (học thuyết tên gọi), độ trôi chảy khi phát âm, rồi …",
+  "job": "Đặt tên (작명) theo 사주 (tứ trụ) và 성명학 (học thuyết tên gọi): gợi ý tên và chấm điểm tên ứng viên.",
+  "group": "Đời sống & Hỗ trợ",
+  "field": "Công nghệ hỗ trợ",
+  "region": "Triều Tiên",
+  "language": "ko",
+  "source_url": "https://github.com/NomaDamas/k-skill/blob/main/naming-house/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Kết hợp cả 사주 오행 (ngũ hành tứ trụ) lẫn 성명학 획수 (số nét tên) — đúng phương pháp đặt tên truyền thống Hàn",
+   "Vừa gợi ý tên mới vừa chấm điểm tên ứng viên",
+   "Bổ sung cho skill saju-fortune đã có trong kho (xem vận) bằng mảng đặt tên"
+  ],
+  "keywords": [
+   "작명",
+   "đặt tên",
+   "사주",
+   "성명학",
+   "ngũ hành",
+   "tên em bé",
+   "tên Hàn Quốc"
+  ],
+  "inputs": "Ngày giờ sinh, họ, tên ứng viên (nếu muốn chấm điểm).",
+  "outputs": "Tên gợi ý kèm điểm đánh giá theo ngũ hành, số nét 성명학 và độ trôi chảy phát âm.",
+  "limits": "Đặt tên theo quan niệm truyền thống, không có cơ sở khoa học; kết quả mang tính tham khảo văn hóa. Repo k-skill giấy phép MIT.",
+  "path": "skills/hunted-naming-house/SKILL.md"
  },
  {
   "id": 403,
@@ -19438,6 +20828,41 @@
   "path": "skills/hunted-wizard/SKILL.md"
  },
  {
+  "id": 691,
+  "slug": "hunted-word-powerpoint",
+  "name": "اسکیل ساخت Word و PowerPoint فارسی",
+  "description": "Skill của بانک اسکیل فارسی همیار وب. Từ một văn bản đơn giản, tạo báo cáo, thư hoặc bài thuyết trình: toàn bộ văn bản, bảng và slide đều căn phải (RTL), dùng font Ba Tư dễ đọc cho mọi đoạn, chuyển số …",
+  "job": "Tạo file Word và PowerPoint tiếng Ba Tư chuẩn RTL: căn phải, font Ba Tư, bảng đúng — không bị vỡ layout.",
+  "group": "Tài liệu & Hồ sơ",
+  "field": "Xử lý tài liệu",
+  "region": "Iran",
+  "language": "fa",
+  "source_url": "https://hamyarweb.ir/skills/persian-office-docs/",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Toàn bộ văn bản/bảng/slide căn phải RTL, không vỡ layout như AI thường làm",
+   "Font Ba Tư dễ đọc áp cho toàn bộ tài liệu",
+   "Số Ba Tư trong văn bản, giữ nguyên từ tiếng Anh"
+  ],
+  "keywords": [
+   "Word فارسی",
+   "PowerPoint فارسی",
+   "tài liệu RTL",
+   "báo cáo tiếng Ba Tư",
+   "font Ba Tư"
+  ],
+  "inputs": "Nội dung báo cáo/thư/bài thuyết trình (ví dụ: báo cáo bán hàng 2 trang có bảng sản phẩm)",
+  "outputs": "File Word/PowerPoint tiếng Ba Tư căn phải, font Ba Tư, bảng gọn gàng, số Ba Tư",
+  "limits": "Không miễn phí: mở bằng điểm hoặc gói اشتراک همیار وب; tải file zip cần đăng nhập bằng số mobile. Cần kiểm tra lại file mở ra trên Word/PowerPoint thật vì render RTL có thể khác nhau theo phần mềm.",
+  "path": "skills/hunted-word-powerpoint/SKILL.md"
+ },
+ {
   "id": 467,
   "slug": "hunted-workplace-english-speaking-coach",
   "name": "Workplace English Speaking Coach",
@@ -19931,6 +21356,42 @@
   "outputs": "Kết quả phân tích/xử lý tín hiệu âm thanh và nhạc, làm nền tảng để xây hệ thống truy hồi thông tin âm nhạc (MIR)",
   "limits": "Cần môi trường Python và cài đặt thư viện; chỉ là thư viện nền tảng, không phải ứng dụng hoàn chỉnh sẵn dùng; kết quả phụ thuộc vào dữ liệu âm thanh đầu vào",
   "path": "skills/imported-librosa/SKILL.md"
+ },
+ {
+  "id": 744,
+  "slug": "imported-muse-grok-x-search",
+  "name": "muse-grok-x-search",
+  "description": "Skill chuyên dụng bổ sung khả năng tìm kiếm X (Twitter) cho Muse — thứ mà tìm kiếm mạng xã hội tích hợp sẵn của Muse (Instagram, Facebook, Threads) không có. Skill gọi CLI của Grok Build (coding agent…",
+  "job": "Tìm kiếm bài đăng, phản hồi và trích dẫn trên X (Twitter) qua Grok Build",
+  "group": "Dữ liệu & Phân tích",
+  "field": "Tìm kiếm & Tin tức",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/kgmkm/muse-grok-x-search/blob/main/SKILL.md",
+  "origin": "imported",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Lấy phản hồi thật trên X kèm ngày, tài khoản và URL từng bài",
+   "Chỉ đọc theo thiết kế: cấm đăng bài, thích, đăng lại và theo dõi",
+   "Đã kiểm chứng đầu-cuối thật, không cần hợp đồng API riêng — chạy trong gói Grok Build sẵn có"
+  ],
+  "keywords": [
+   "X",
+   "Twitter",
+   "Grok",
+   "tìm kiếm X",
+   "mạng xã hội",
+   "phản hồi"
+  ],
+  "inputs": "Chủ đề, tên hoặc hashtag cần tìm trên X, kèm khoảng ngày khi cần tin mới; yêu cầu bằng lời nói thường",
+  "outputs": "Danh sách bài đăng đại diện trên X, mỗi bài kèm ngày, tài khoản, tóm tắt ngắn và URL x.com trực tiếp; trả lời 'không tìm thấy' trung thực thay vì bịa bài đăng",
+  "limits": "Cần CLI Grok Build bản 1.x (bản 2.x 'unified' không hỗ trợ X search); cần gói SuperGrok/X Premium hoặc XAI_API_KEY; mỗi lần tìm tốn hạn mức gói Grok; kết quả là bản tóm tắt do Grok tạo nên cần đối chiếu bài gốc qua URL khi quyết định quan trọng; phiên đăng nhập hết hạn theo thời gian và phải đăng nhập lại bằng device-code",
+  "path": "skills/imported-muse-grok-x-search/SKILL.md"
  },
  {
   "id": 413,
