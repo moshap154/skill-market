@@ -51,5 +51,5 @@ https://github.com/michalparkola/tapestry-skills-for-claude-code/tree/main/tapes
 
 ## Ghi chú
 
-- Tình trạng link: Kiểm tra 02/12/2026: link nguồn vẫn lỗi (Link nguồn trả mã 404.) Lỗi liên tiếp 13 lần — giữ trong lưu trữ.
+- Tình trạng link: Kiểm tra 03/12/2026: link nguồn vẫn lỗi (Link nguồn trả mã 404.) Lỗi liên tiếp 14 lần — giữ trong lưu trữ.
 - Kho Lưu Trữ chưa có nội dung gốc đầy đủ cho skill này (chỉ có metadata).
