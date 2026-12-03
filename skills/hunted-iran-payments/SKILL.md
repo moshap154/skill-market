@@ -52,5 +52,5 @@ https://github.com/mkarami313/Claude-skill/blob/main/skills/iran-payments/SKILL.
 
 ## Ghi chú
 
-- Tình trạng link: Kiểm tra 02/12/2026: link nguồn mở được trở lại — đã tự khôi phục về chợ.
+- Tình trạng link: Kiểm tra 03/12/2026: link nguồn mở được.
 - Nội dung gốc đầy đủ đã lưu trong Kho Lưu Trữ (5473 ký tự, kéo ngày 2026-12-01) — xem file source.md cùng thư mục.

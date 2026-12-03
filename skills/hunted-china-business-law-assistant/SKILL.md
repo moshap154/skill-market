@@ -52,5 +52,5 @@ https://github.com/f/prompts.chat/blob/main/PROMPTS.md#china-business-law-assist
 
 ## Ghi chú
 
-- Tình trạng link: Kiểm tra 02/12/2026: link nguồn mở được.
+- Tình trạng link: Kiểm tra 03/12/2026: link nguồn mở được.
 - Nội dung gốc đầy đủ đã lưu trong Kho Lưu Trữ (899 ký tự, kéo ngày 2026-12-02) — xem file source.md cùng thư mục.
