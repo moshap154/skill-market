@@ -3669,6 +3669,42 @@
   "path": "skills/humanizer/SKILL.md"
  },
  {
+  "id": 774,
+  "slug": "hunted-ab-testing",
+  "name": "ab-testing",
+  "description": "Skill về thử nghiệm A/B: lập kế hoạch, chạy hoặc đọc kết quả test, và trả lời các câu hỏi phán đoán — kết quả có thật không, có dừng được chưa, bản nào thắng, có đáng test hay không. Bao phủ cỡ mẫu (s…",
+  "job": "Lập kế hoạch, chạy và đọc kết quả thử nghiệm A/B: kết quả có thật không, dừng được chưa, bản nào thắng.",
+  "group": "Kinh doanh & Marketing",
+  "field": "Chiến lược kinh doanh",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/ab-testing/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Hướng dẫn phán đoán dừng/tiếp tục test dựa trên ý nghĩa thống kê, không chỉ nhìn số thô",
+   "Bắt đầu từ giả thuyết, mỗi test chỉ thay một yếu tố",
+   "Có khung quản lý backlog thử nghiệm để ưu tiên test đáng làm"
+  ],
+  "keywords": [
+   "A/B testing",
+   "thử nghiệm A/B",
+   "significance",
+   "ý nghĩa thống kê",
+   "sample size",
+   "cỡ mẫu"
+  ],
+  "inputs": "Mục tiêu test, hai (hoặc nhiều) biến thể cần so sánh, dữ liệu lưu lượng truy cập và kết quả đo được",
+  "outputs": "Kế hoạch thử nghiệm (giả thuyết, cỡ mẫu, thời lượng), phán đoán kết quả và khuyến nghị dừng hay tiếp tục",
+  "limits": "Kết luận chỉ tin cậy khi đủ cỡ mẫu và thời lượng; không thay setup theo dõi analytics; không đảm bảo tăng chuyển đổi",
+  "path": "skills/hunted-ab-testing/SKILL.md"
+ },
+ {
   "id": 250,
   "slug": "hunted-academic-research-skills",
   "name": "academic-research-skills",
@@ -7667,6 +7703,42 @@
   "path": "skills/hunted-ai-launch-playbook/SKILL.md"
  },
  {
+  "id": 775,
+  "slug": "hunted-ai-seo",
+  "name": "ai-seo",
+  "description": "Skill tối ưu hiển thị trên AI (AEO/GEO): giúp nội dung được trích dẫn và giới thiệu trong câu trả lời AI như ChatGPT, Perplexity, AI Overviews; chẩn đoán vì sao AI trích dẫn đối thủ thay vì mình, nội …",
+  "job": "Giúp nội dung được AI trích dẫn và giới thiệu trong câu trả lời của ChatGPT, Perplexity, AI Overviews.",
+  "group": "Kinh doanh & Marketing",
+  "field": "SEO & Tăng trưởng",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/ai-seo/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Tập trung đúng mảng mới: được AI trích dẫn (AEO/GEO), khác với SEO truyền thống",
+   "Đánh giá khả năng hiển thị AI hiện tại trước khi đề xuất thay đổi",
+   "Phân biệt rõ với seo-audit và schema để không làm trùng việc"
+  ],
+  "keywords": [
+   "AI SEO",
+   "AEO",
+   "GEO",
+   "AI Overviews",
+   "llms.txt",
+   "AI visibility"
+  ],
+  "inputs": "Tên miền/nội dung cần kiểm tra, đối thủ đang được AI trích dẫn, mục tiêu hiển thị trên AI",
+  "outputs": "Đánh giá khả năng hiển thị AI hiện tại và đề xuất nội dung/định dạng (kể cả llms.txt) để tăng tỷ lệ được trích dẫn",
+  "limits": "Việc AI có trích dẫn hay không do mô hình quyết định, skill chỉ tăng khả năng; không thay SEO kỹ thuật truyền thống",
+  "path": "skills/hunted-ai-seo/SKILL.md"
+ },
+ {
   "id": 533,
   "slug": "hunted-ai-trying-to-escape-the-box",
   "name": "AI Trying to Escape the Box",
@@ -10143,6 +10215,42 @@
   "path": "skills/hunted-chinese-content-writing-guideline/SKILL.md"
  },
  {
+  "id": 789,
+  "slug": "hunted-citation-management",
+  "name": "citation-management",
+  "description": "Skill quản lý trích dẫn toàn diện cho nghiên cứu học thuật: tìm kiếm OpenAlex, PubMed và Google Scholar, trích xuất metadata chính xác, xác minh trích dẫn và tạo mục BibTeX đúng định dạng. Dùng khi cầ…",
+  "job": "Quản lý trích dẫn học thuật: tìm bài báo, xác minh metadata, tạo BibTeX chuẩn từ DOI.",
+  "group": "Tài liệu & Hồ sơ",
+  "field": "Xử lý tài liệu",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/citation-management/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Tìm trên 3 nguồn học thuật: OpenAlex, PubMed, Google Scholar",
+   "Xác minh metadata và trích dẫn trước khi tạo BibTeX, tránh trích dẫn sai",
+   "Chuyển DOI thành BibTeX đúng định dạng, dùng trực tiếp trong LaTeX"
+  ],
+  "keywords": [
+   "citation management",
+   "quản lý trích dẫn",
+   "BibTeX",
+   "DOI",
+   "OpenAlex",
+   "PubMed"
+  ],
+  "inputs": "DOI, tiêu đề bài báo hoặc từ khoá tìm kiếm, danh sách trích dẫn cần xác minh",
+  "outputs": "Metadata bài báo đã xác minh và mục BibTeX đúng định dạng, sẵn sàng đưa vào tài liệu tham khảo",
+  "limits": "Phụ thuộc dữ liệu của OpenAlex/PubMed/Google Scholar; bài báo không có trên các nguồn này có thể không tìm được",
+  "path": "skills/hunted-citation-management/SKILL.md"
+ },
+ {
   "id": 210,
   "slug": "hunted-claude-api",
   "name": "claude-api",
@@ -10391,6 +10499,42 @@
   "path": "skills/hunted-code-reviewer/SKILL.md"
  },
  {
+  "id": 779,
+  "slug": "hunted-cold-email",
+  "name": "cold-email",
+  "description": "Skill viết và chạy cold outbound B2B: email lạnh, follow-up, tên miền gửi (sending domains), khả năng vào hộp thư (deliverability), LinkedIn và cadence (lịch chạm). Nguyên tắc: gửi từ tên miền phụ, xá…",
+  "job": "Viết và chạy email lạnh B2B: thư mở đầu, follow-up, tên miền gửi, khả năng vào inbox, lịch chạm.",
+  "group": "Kinh doanh & Marketing",
+  "field": "Chiến lược kinh doanh",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/cold-email/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Quy tắc deliverability thực dụng: tên miền phụ, xác minh list, tắt open tracking",
+   "Dừng mọi kênh khi prospect trả lời — tránh spam sau khi đã có phản hồi",
+   "Nguyên tắc viết rõ ràng: mỗi câu phải xứng đáng, cá nhân hoá gắn với vấn đề thật"
+  ],
+  "keywords": [
+   "cold email",
+   "email lạnh",
+   "B2B outbound",
+   "deliverability",
+   "follow-up",
+   "cadence"
+  ],
+  "inputs": "Danh sách khách tiềm năng đã xác minh, vấn đề của người nhận, đề nghị giá trị và tên miền gửi phụ",
+  "outputs": "Email lạnh và follow-up đã viết theo giọng đồng nghiệp, kèm khuyến nghị tên miền gửi và lịch chạm",
+  "limits": "Chỉ dùng danh sách đã xác minh và tên miền phụ; không gửi hàng loạt bừa bãi; hiệu quả phụ thuộc chất lượng list và vấn đề nhắm tới",
+  "path": "skills/hunted-cold-email/SKILL.md"
+ },
+ {
   "id": 516,
   "slug": "hunted-cold-read",
   "name": "cold-read",
@@ -10423,6 +10567,42 @@
   "outputs": "Danh sách chỗ khó hiểu, kèm bản đã sửa theo góp ý",
   "limits": "Cần agent hỗ trợ subagent; không kiểm tra tính đúng chuyên môn",
   "path": "skills/hunted-cold-read/SKILL.md"
+ },
+ {
+  "id": 778,
+  "slug": "hunted-competitor-profiling",
+  "name": "competitor-profiling",
+  "description": "Skill nghiên cứu đối thủ thành hồ sơ có ghi ngày (dated profiles): đối thủ tính giá bao nhiêu, tuyên bố điều gì, đang làm gì, và kết luận nào về họ là công bằng. Bao phủ định vị (positioning), giá, tí…",
+  "job": "Nghiên cứu đối thủ thành hồ sơ có ghi ngày: đối thủ tính giá nào, tuyên bố gì, đang làm gì.",
+  "group": "Kinh doanh & Marketing",
+  "field": "Chiến lược kinh doanh",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/competitor-profiling/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Nguyên tắc sự thật quan sát tách khỏi suy luận, tránh kết luận vội về đối thủ",
+   "Hồ sơ có ghi ngày nên theo dõi được thay đổi theo thời gian",
+   "Khung so sánh có cấu trúc: định vị, giá, tính năng, đánh giá, SEO"
+  ],
+  "keywords": [
+   "competitor profiling",
+   "nghiên cứu đối thủ",
+   "positioning",
+   "định vị",
+   "pricing",
+   "battle cards"
+  ],
+  "inputs": "Tên đối thủ cần nghiên cứu, nguồn dữ liệu công khai (website, giá, đánh giá, SEO)",
+  "outputs": "Hồ sơ đối thủ có ghi ngày: định vị, giá, tính năng, đánh giá, SEO, phân biệt rõ sự thật và suy luận",
+  "limits": "Chỉ dùng dữ liệu công khai quan sát được; không suy đoán nội bộ đối thủ; hồ sơ cần cập nhật định kỳ vì có ghi ngày",
+  "path": "skills/hunted-competitor-profiling/SKILL.md"
  },
  {
   "id": 620,
@@ -10496,6 +10676,77 @@
   "path": "skills/hunted-connect/SKILL.md"
  },
  {
+  "id": 777,
+  "slug": "hunted-content-strategy",
+  "name": "content-strategy",
+  "description": "Skill lập chiến lược nội dung: lên kế hoạch nội dung, chọn chủ đề hoặc bài viết ưu tiên, quyết định viết về gì, và chẩn đoán vì sao bài đăng không mang lại khách hàng. Bao phủ cụm chủ đề (topic cluste…",
+  "job": "Lập kế hoạch nội dung: chọn chủ đề ưu tiên, cụm chủ đề, lịch biên tập gắn với khách hàng và tìm kiếm.",
+  "group": "Kinh doanh & Marketing",
+  "field": "Chiến lược kinh doanh",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/content-strategy/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Gắn kế hoạch nội dung với khách hàng và tìm kiếm, không viết theo cảm tính",
+   "Chẩn đoán nguyên nhân bài đăng không ra khách trước khi lên kế hoạch mới",
+   "Có khung topic clusters và lịch biên tập cụ thể"
+  ],
+  "keywords": [
+   "content strategy",
+   "chiến lược nội dung",
+   "topic clusters",
+   "editorial calendar",
+   "lịch biên tập"
+  ],
+  "inputs": "Bối cảnh kinh doanh, nghiên cứu khách hàng, hiện trạng nội dung và bức tranh cạnh tranh",
+  "outputs": "Kế hoạch nội dung: cụm chủ đề ưu tiên, lộ trình và lịch biên tập gắn với khách hàng/tìm kiếm",
+  "limits": "Là skill lập kế hoạch, không tự viết bài; hiệu quả phụ thuộc chất lượng nghiên cứu khách hàng đầu vào",
+  "path": "skills/hunted-content-strategy/SKILL.md"
+ },
+ {
+  "id": 773,
+  "slug": "hunted-copywriting",
+  "name": "copywriting",
+  "description": "Skill viết copy cho trang web: trang chủ, landing page, trang giá, trang tính năng, hoặc chọn headline và thông điệp dẫn đầu. Chẩn đoán đầu vào trước (brief trống, giọng thật hay sửa từng điểm) và chỉ…",
+  "job": "Viết hoặc viết lại nội dung trang web (trang chủ, landing, giá, tính năng) đúng giọng thật của thương hiệu.",
+  "group": "Nội dung & Viết lách",
+  "field": "Viết & Giao tiếp",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/copywriting/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Chẩn đoán brief đầu vào trước khi viết, không viết theo mẫu chung chung",
+   "Chỉ sửa đúng phần cần sửa, giữ nguyên phần đã tốt",
+   "Mọi claim phải có căn cứ, claim thiếu bằng chứng được nêu rõ thay vì bịa"
+  ],
+  "keywords": [
+   "copywriting",
+   "viết nội dung",
+   "landing page",
+   "headline",
+   "thông điệp",
+   "conversion"
+  ],
+  "inputs": "Brief hoặc bản copy hiện có, mô tả sản phẩm/đề nghị, đối tượng khách hàng, giọng thương hiệu và bằng chứng cho các claim",
+  "outputs": "Bản copy trang web đã viết/viết lại kèm headline, thông điệp chính và ghi chú về claim chưa đủ bằng chứng",
+  "limits": "Không bịa claim về sản phẩm; chỉ dùng trong phạm vi nội dung trang web, không thay nghiên cứu khách hàng thật",
+  "path": "skills/hunted-copywriting/SKILL.md"
+ },
+ {
   "id": 425,
   "slug": "hunted-coupang-product-search",
   "name": "coupang-product-search",
@@ -10530,6 +10781,43 @@
   "outputs": "Danh sách sản phẩm kèm tên, giá, liên kết, ảnh, số lượt đánh giá, điểm số, trạng thái Rocket/miễn phí vận chuyển",
   "limits": "Chỉ tìm kiếm, không đặt hàng hay thanh toán; giá và trạng thái giao hàng thay đổi theo thời gian thực; cần proxy k-skill-proxy có cấu hình khóa Coupang, nếu chưa cấu hình sẽ lỗi 503; khi đưa liên kết sản phẩm phải kèm thông báo đây là liên kết tiếp thị liên kết Coupang Partners",
   "path": "skills/hunted-coupang-product-search/SKILL.md"
+ },
+ {
+  "id": 769,
+  "slug": "hunted-cpa-return-review",
+  "name": "cpa-return-review",
+  "description": "Skill hướng dẫn CPA rà soát tờ khai thuế Mỹ (mẫu 1040 cá nhân hoặc 1120-S công ty S) trước khi nộp, bằng 5 lượt quét riêng biệt thay vì đọc một mạch từ đầu tới cuối: Lượt 1 — danh tính và tư thế khai …",
+  "job": "Rà soát tờ khai thuế 1040/1120-S đã chuẩn bị xong trước khi nộp qua 5 lượt quét riêng biệt để bắt lỗi trước khi tới tay khách hàng.",
+  "group": "Tài chính & Kế toán",
+  "field": "Thuế & Khai thuế",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://huggingface.co/datasets/deciqAI/knowledge-skills/resolve/main/cpa-return-review/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "5 lượt quét tách biệt, mỗi lượt bắt một lớp lỗi khác nhau — đọc một mạch chỉ bắt được lỗi đã nghi ngờ",
+   "Gate mạnh: dòng biến mất quan trọng hơn con số sai; số liệu chỉ có nguồn là 'phần mềm tự mang sang' coi như chưa kiểm chứng",
+   "Nhật ký phát hiện có mức độ nghiêm trọng và phân loại NOTE cho kế hoạch năm sau"
+  ],
+  "keywords": [
+   "CPA",
+   "tax return review",
+   "1040",
+   "1120-S",
+   "rà soát tờ khai thuế",
+   "thuế Mỹ",
+   "IRS"
+  ],
+  "inputs": "Tờ khai 1040 hoặc 1120-S đã chuẩn bị xong, tờ khai năm trước, tài liệu nguồn (information returns, sổ sách, chứng từ)",
+  "outputs": "Nhật ký phát hiện (vị trí, mức độ, cách xử lý, người/hạn giải quyết) và tờ khai đã rà soát sẵn sàng nộp khi không còn BLOCKER/CORRECTION mở",
+  "limits": "Skill thuộc hệ sinh thái Hugging Face (dataset deciqAI/knowledge-skills, giấy phép MIT), là skill kiến thức dạng văn bản. Ghi rõ KHÔNG phải tư vấn thuế/pháp lý; không chứa ngưỡng, mức thuế hay thời hạn nào — mọi con số phải tra hướng dẫn IRS/bang hiện hành và logic phần mềm năm hiện tại; người ký chịu trách nhiệm cuối cùng. Chỉ áp dụng cho tờ khai Mỹ đã chuẩn bị xong, không dùng khi đang chuẩn bị tờ khai hoặc chỉ hỏi một xử lý kỹ thuật đơn lẻ.",
+  "path": "skills/hunted-cpa-return-review/SKILL.md"
  },
  {
   "id": 298,
@@ -11998,6 +12286,42 @@
   "path": "skills/hunted-executing-plans/SKILL.md"
  },
  {
+  "id": 790,
+  "slug": "hunted-experimental-design",
+  "name": "experimental-design",
+  "description": "Skill thiết kế thí nghiệm và nghiên cứu TRƯỚC khi thu thập dữ liệu: chọn thiết kế, ngẫu nhiên hoá (randomization), chia khối (blocking) và sắp xếp tổ hợp xử lý sao cho kết quả diễn giải được. Dùng khi…",
+  "job": "Thiết kế thí nghiệm TRƯỚC khi thu thập dữ liệu: chọn thiết kế, ngẫu nhiên hoá, chia khối, DOE.",
+  "group": "Dữ liệu & Phân tích",
+  "field": "Nghiên cứu khoa học",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/experimental-design/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Thiết kế trước khi thu dữ liệu nên tránh được thí nghiệm không diễn giải được",
+   "Bao phủ đầy đủ: ngẫu nhiên hoá, chia khối, phân tầng, giai thừa, DOE, crossover",
+   "Có bước chọn thiết kế và sinh thiết kế cụ thể, không chỉ lý thuyết"
+  ],
+  "keywords": [
+   "experimental design",
+   "thiết kế thí nghiệm",
+   "randomization",
+   "ngẫu nhiên hoá",
+   "blocking",
+   "DOE"
+  ],
+  "inputs": "Mục tiêu nghiên cứu, yếu tố cần kiểm tra, số mẫu/đối tượng khả thi và ràng buộc thực nghiệm",
+  "outputs": "Thiết kế thí nghiệm: phương án phân nhóm, ngẫu nhiên hoá, chia khối và tổ hợp xử lý, sẵn sàng triển khai",
+  "limits": "Chỉ thiết kế trước khi thu dữ liệu; không phân tích dữ liệu đã thu; cần chuyên gia kiểm tra với thí nghiệm phức tạp, rủi ro cao",
+  "path": "skills/hunted-experimental-design/SKILL.md"
+ },
+ {
   "id": 535,
   "slug": "hunted-explainer-with-analogies",
   "name": "Explainer with Analogies",
@@ -12064,6 +12388,42 @@
   "outputs": "Kết luận còn lại sau khi lọc nhiễu, danh sách lần thử",
   "limits": "Chỉ thử trên 3 tình huống giả định do tác giả tự tạo",
   "path": "skills/hunted-exploratory-analysis/SKILL.md"
+ },
+ {
+  "id": 785,
+  "slug": "hunted-exploratory-data-analysis",
+  "name": "exploratory-data-analysis",
+  "description": "Skill phân tích khám phá dữ liệu (EDA) có giới hạn, chạy cục bộ trên các file khoa học được hỗ trợ rõ ràng. Hỗ trợ hồ sơ CSV/TSV/JSON đã khử nhạy cảm; tuỳ chọn NumPy, HDF5, FASTA/FASTQ và kiểm tra met…",
+  "job": "Phân tích khám phá dữ liệu khoa học cục bộ, có giới hạn: hồ sơ CSV/JSON, thiếu dữ liệu, ngoại lệ.",
+  "group": "Dữ liệu & Phân tích",
+  "field": "Phân tích dữ liệu",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/exploratory-data-analysis/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Ranh giới rõ ràng: định dạng không hỗ trợ thì từ chối thay vì đoán mò",
+   "Kiểm tra rò rỉ và thiếu dữ liệu ngay từ bước khám phá",
+   "Chạy cục bộ, dữ liệu nhạy cảm được khử trước khi phân tích"
+  ],
+  "keywords": [
+   "exploratory data analysis",
+   "EDA",
+   "phân tích khám phá",
+   "CSV",
+   "missing data",
+   "outlier"
+  ],
+  "inputs": "File dữ liệu khoa học được hỗ trợ (CSV/TSV/JSON, tuỳ chọn NumPy/HDF5/FASTA), đã khử thông tin nhạy cảm",
+  "outputs": "Báo cáo EDA: hồ sơ dữ liệu, thiếu dữ liệu/rò rỉ, ngoại lệ, độ nhạy biến đổi và khung báo cáo chặt chẽ",
+  "limits": "Chỉ xử lý định dạng được hỗ trợ rõ ràng, định dạng lạ bị từ chối; cần Python 3.11+ cho CLI lõi; dữ liệu phải khử nhạy cảm trước",
+  "path": "skills/hunted-exploratory-data-analysis/SKILL.md"
  },
  {
   "id": 643,
@@ -13361,42 +13721,6 @@
   "path": "skills/hunted-html-report-generation/SKILL.md"
  },
  {
-  "id": 575,
-  "slug": "hunted-huggingface-best",
-  "name": "huggingface-best",
-  "description": "Skill chính thức của Hugging Face: tìm model tốt nhất cho một tác vụ bằng cách truy vấn các leaderboard benchmark chính thức của HF, bổ sung dữ liệu kích thước model, lọc theo thiết bị của người dùng …",
-  "job": "Tìm model tốt nhất cho một tác vụ bằng bảng xếp hạng benchmark chính thức của Hugging Face",
-  "group": "Dữ liệu & Phân tích",
-  "field": "Phân tích dữ liệu",
-  "region": "Toàn cầu",
-  "language": "en",
-  "source_url": "https://github.com/huggingface/skills/blob/main/skills/huggingface-best/SKILL.md",
-  "origin": "hunted",
-  "status": "live",
-  "has_content": true,
-  "has_source": true,
-  "uses": 0,
-  "xp": 0,
-  "rating": null,
-  "strengths": [
-   "Dựa trên leaderboard benchmark chính thức của HF, không phải cảm tính",
-   "Lọc model theo đúng thiết bị người dùng (RAM/VRAM) nên gợi ý dùng được thật",
-   "Trả bảng so sánh có điểm benchmark để đối chiếu trực tiếp"
-  ],
-  "keywords": [
-   "best model",
-   "benchmark",
-   "leaderboard",
-   "model recommendation",
-   "so sánh model",
-   "Hugging Face"
-  ],
-  "inputs": "Tác vụ cần model làm và thiết bị/ràng buộc phần cứng của người dùng (nếu có)",
-  "outputs": "Bảng so sánh các model tốt nhất kèm điểm benchmark và gợi ý model vừa thiết bị",
-  "limits": "Thuộc hệ sinh thái Hugging Face; điểm benchmark thay đổi theo thời gian và leaderboard; gợi ý phụ thuộc dữ liệu benchmark có sẵn. Giấy phép Apache-2.0.",
-  "path": "skills/hunted-huggingface-best/SKILL.md"
- },
- {
   "id": 576,
   "slug": "hunted-huggingface-datasets",
   "name": "huggingface-datasets",
@@ -13756,6 +14080,41 @@
   "outputs": "File Markdown hoặc JSON đã chuyển (kèm blocks và metadata), file .hwpx khi chuyển ngược, hoặc kết quả so sánh hai phiên bản",
   "limits": "Tài liệu hỏng hoặc một số biểu mẫu đặc biệt có thể cho kết quả kèm cảnh báo; file PDF dạng ảnh cần thêm bộ OCR thì chất lượng mới đầy đủ; trích trường biểu mẫu phụ thuộc chất lượng nhãn của mẫu gốc, có trường có thể không nhận ra; cần Node.js 18+ và gói kordoc (kèm pdfjs-dist)",
   "path": "skills/hunted-hwp/SKILL.md"
+ },
+ {
+  "id": 787,
+  "slug": "hunted-hypothesis-generation",
+  "name": "hypothesis-generation",
+  "description": "Skill xây dựng giả thuyết khoa học gắn với bằng chứng: đặt câu hỏi nghiên cứu, giả thuyết ứng viên, giải thích đối thủ (rival explanations), claim nhân quả hoặc tương quan, dự đoán phân biệt (discrimi…",
+  "job": "Biến quan sát ban đầu thành giả thuyết khoa học có thể kiểm chứng, kèm dự đoán và kế hoạch preregistration.",
+  "group": "Dữ liệu & Phân tích",
+  "field": "Nghiên cứu khoa học",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/hypothesis-generation/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Phân biệt rõ quan sát, giả thuyết và sự thật; giả thuyết không bị coi là kết luận",
+   "Luôn kèm giải thích đối thủ và dự đoán phân biệt để kiểm chứng được",
+   "Ra được kế hoạch phân tích sẵn sàng preregistration"
+  ],
+  "keywords": [
+   "hypothesis generation",
+   "giả thuyết khoa học",
+   "preregistration",
+   "research question",
+   "causal claim"
+  ],
+  "inputs": "Quan sát hoặc kết quả sơ bộ, bối cảnh nghiên cứu và bằng chứng hiện có",
+  "outputs": "Câu hỏi nghiên cứu, giả thuyết ứng viên, giải thích đối thủ, dự đoán phân biệt và kế hoạch phân tích preregistration",
+  "limits": "Chỉ tạo giả thuyết có thể kiểm chứng, không chứng minh giả thuyết đúng; cần dữ liệu thực nghiệm để kiểm định",
+  "path": "skills/hunted-hypothesis-generation/SKILL.md"
  },
  {
   "id": 490,
@@ -15483,6 +15842,42 @@
   "path": "skills/hunted-literature-reading-and-analysis-assistant/SKILL.md"
  },
  {
+  "id": 782,
+  "slug": "hunted-literature-review",
+  "name": "literature-review",
+  "description": "Skill tổng quan tài liệu (literature review) hệ thống, theo phạm vi (scoping) và tường thuật (narrative) bằng PubMed, arXiv, bioRxiv, Semantic Scholar và các nguồn phù hợp khác. Dùng để tổng hợp nghiê…",
+  "job": "Tổng quan tài liệu hệ thống, theo phạm vi hoặc tường thuật bằng PubMed, arXiv, Semantic Scholar.",
+  "group": "Nội dung & Viết lách",
+  "field": "Đánh giá & Phản biện học thuật",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/literature-review/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Tìm kiếm có thể tái lập với theo dõi độ bao phủ, số bản ghi và giới hạn bằng chứng",
+   "Bao phủ nhiều nguồn học thuật: PubMed, arXiv, bioRxiv, Semantic Scholar",
+   "Xuất được bản review Markdown và PDF, kèm báo cáo PRISMA và hình minh hoạ"
+  ],
+  "keywords": [
+   "literature review",
+   "tổng quan tài liệu",
+   "PubMed",
+   "arXiv",
+   "Semantic Scholar",
+   "PRISMA"
+  ],
+  "inputs": "Câu hỏi nghiên cứu, phạm vi tổng quan, cơ sở dữ liệu cần tìm và tiêu chí sàng lọc",
+  "outputs": "Bản tổng quan tài liệu (Markdown/PDF) kèm bảng sàng lọc, kiểm tra trích dẫn và ghi chú giới hạn bằng chứng",
+  "limits": "Hỗ trợ lập kế hoạch meta-analysis nhưng không có engine meta-analysis; chất lượng phụ thuộc độ bao phủ nguồn tìm được",
+  "path": "skills/hunted-literature-review/SKILL.md"
+ },
+ {
   "id": 247,
   "slug": "hunted-llm-council-skill",
   "name": "llm-council-skill",
@@ -15692,6 +16087,79 @@
   "outputs": "Danh sách sản phẩm Kurly kèm giá hiện tại, trạng thái giảm giá và còn/hết hàng",
   "limits": "Chỉ tra cứu bề mặt công khai không cần đăng nhập; đặt hàng/thanh toán cần tài khoản Kurly; cần chạy qua CLI @nomadamas/k-skill",
   "path": "skills/hunted-market-kurly-search/SKILL.md"
+ },
+ {
+  "id": 791,
+  "slug": "hunted-market-research-reports",
+  "name": "market-research-reports",
+  "description": "Skill xây dựng báo cáo nghiên cứu thị trường có truy xuất bằng chứng (evidence-traceable) và kịch bản ước tính quy mô thị trường hoặc dự báo dựa trên giả định. Dùng cho định nghĩa thị trường, bằng chứ…",
+  "job": "Xây báo cáo nghiên cứu thị trường có truy xuất bằng chứng và ước tính TAM/SAM/SOM, kịch bản dự báo.",
+  "group": "Dữ liệu & Phân tích",
+  "field": "Phân tích dữ liệu",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/market-research-reports/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Mọi con số truy xuất được tới bằng chứng, đối chiếu TAM/SAM/SOM rõ ràng",
+   "Phân tích độ nhạy dự báo thay vì đưa một con số duy nhất",
+   "Khung báo cáo có thể kiểm tra, kèm mẫu LaTeX tuỳ chọn"
+  ],
+  "keywords": [
+   "market research",
+   "nghiên cứu thị trường",
+   "TAM",
+   "SAM",
+   "SOM",
+   "market sizing",
+   "forecast"
+  ],
+  "inputs": "Phạm vi thị trường cần nghiên cứu, bằng chứng ngành/khách hàng và giả định cho kịch bản dự báo",
+  "outputs": "Báo cáo nghiên cứu thị trường có truy xuất bằng chứng, ước tính TAM/SAM/SOM và kịch bản dự báo kèm độ nhạy",
+  "limits": "Nghiên cứu trực tuyến cần người dùng cho phép truy cập mạng; dự báo dựa trên giả định nên cần nêu rõ giả định; mẫu LaTeX cần XeLaTeX/LuaLaTeX",
+  "path": "skills/hunted-market-research-reports/SKILL.md"
+ },
+ {
+  "id": 781,
+  "slug": "hunted-marketing-plan",
+  "name": "marketing-plan",
+  "description": "Skill lập kế hoạch marketing hoặc go-to-market đầy đủ cho khách hàng, công ty được tư vấn hoặc sản phẩm của chính mình; trả lời cách xếp thứ tự và ưu tiên nhiều sáng kiến với đội ngũ và ngân sách cố đ…",
+  "job": "Lập kế hoạch marketing hoặc go-to-market đầy đủ: kênh, ngân sách, đội ngũ, mục tiêu theo AARRR.",
+  "group": "Kinh doanh & Marketing",
+  "field": "Chiến lược kinh doanh",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/marketing-plan/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Quy trình 3 giai đoạn rõ ràng, giai đoạn REVIEW duyệt tương tác từng mục trong 13 mục",
+   "Buộc cân đối kênh, ngân sách, đội ngũ và mục tiêu AARRR với nguồn lực cố định",
+   "Có bước ước tính quy mô thị trường trước khi chọn kênh"
+  ],
+  "keywords": [
+   "marketing plan",
+   "kế hoạch marketing",
+   "go-to-market",
+   "AARRR",
+   "market sizing",
+   "quy mô thị trường"
+  ],
+  "inputs": "Bối cảnh sản phẩm/khách hàng, ngân sách, quy mô đội ngũ, mục tiêu và dữ liệu thị trường",
+  "outputs": "Kế hoạch marketing/go-to-market đầy đủ 13 mục: kênh, ngân sách, đội ngũ, mục tiêu AARRR, market sizing",
+  "limits": "Cần dữ liệu đầu vào thật về ngân sách, đội ngũ và thị trường; kế hoạch cần duyệt tương tác từng mục, không làm một lần xong ngay",
+  "path": "skills/hunted-marketing-plan/SKILL.md"
  },
  {
   "id": 242,
@@ -16633,6 +17101,42 @@
   "path": "skills/hunted-pdf-table-extraction/SKILL.md"
  },
  {
+  "id": 783,
+  "slug": "hunted-peer-review",
+  "name": "peer-review",
+  "description": "Skill chuẩn bị bản nháp phản biện (peer review) có căn cứ bằng chứng và đánh giá bản thảo có cấu trúc. Hỗ trợ phản biện bản thảo khoa học, protocol, preprint hoặc đề xuất nghiên cứu đã được phép: chọn…",
+  "job": "Soạn bản nháp phản biện khoa học có căn cứ bằng chứng: đánh giá bản thảo, phương pháp, thống kê, đạo đức.",
+  "group": "Nội dung & Viết lách",
+  "field": "Đánh giá & Phản biện học thuật",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/peer-review/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Mọi nhận xét gắn với bằng chứng cụ thể, kiểm tra claim-bằng chứng rõ ràng",
+   "Bao phủ toàn diện: phương pháp, thống kê, tái lập, đạo đức, hình/bảng, trích dẫn",
+   "Có ranh giới an toàn bắt buộc và nhấn mạnh trách nhiệm của người phản biện"
+  ],
+  "keywords": [
+   "peer review",
+   "phản biện khoa học",
+   "manuscript",
+   "bản thảo",
+   "reporting guideline",
+   "reproducibility"
+  ],
+  "inputs": "Bản thảo/protocol/preprint hoặc đề xuất nghiên cứu được phép phản biện, phạm vi đánh giá và bằng chứng kèm theo",
+  "outputs": "Bản nháp phản biện có cấu trúc và kế hoạch trả lời phản biện, phân biệt rõ sự thật và nhận xét",
+  "limits": "Chỉ dùng cho tài liệu được phép phản biện; bản nháp do AI soạn cần người phản biện chịu trách nhiệm cuối cùng; không tự thay quyết định biên tập",
+  "path": "skills/hunted-peer-review/SKILL.md"
+ },
+ {
   "id": 368,
   "slug": "hunted-perf-profiler",
   "name": "perf-profiler",
@@ -17177,6 +17681,42 @@
   "path": "skills/hunted-product-manager/SKILL.md"
  },
  {
+  "id": 780,
+  "slug": "hunted-product-marketing",
+  "name": "product-marketing",
+  "description": "Skill tạo/cập nhật tài liệu bối cảnh product marketing (.agents/product-marketing.md): ghi lại sản phẩm, chân dung khách hàng lý tưởng (ICP), định vị (positioning), đối thủ, ngôn ngữ khách hàng và giọ…",
+  "job": "Tạo và cập nhật tài liệu bối cảnh product marketing (.agents/product-marketing.md) cho dự án mới.",
+  "group": "Kinh doanh & Marketing",
+  "field": "Chiến lược kinh doanh",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/product-marketing/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Tài liệu bối cảnh duy nhất làm nền cho mọi skill marketing khác trong dự án",
+   "Buộc làm rõ ICP và định vị trước khi chạy chiến dịch",
+   "Có quy trình kiểm tra tài liệu hiện có trước khi thu thập thông tin mới"
+  ],
+  "keywords": [
+   "product marketing",
+   "positioning",
+   "định vị",
+   "ICP",
+   "brand voice",
+   "giọng thương hiệu"
+  ],
+  "inputs": "Thông tin sản phẩm, khách hàng mục tiêu, đối thủ và tài liệu product-marketing.md hiện có (nếu có)",
+  "outputs": "Tài liệu .agents/product-marketing.md: tổng quan sản phẩm, ICP, định vị, đối thủ, ngôn ngữ khách hàng, giọng thương hiệu",
+  "limits": "Là tài liệu bối cảnh, không thay nghiên cứu khách hàng thật; cần cập nhật khi ICP hoặc định vị thay đổi",
+  "path": "skills/hunted-product-marketing/SKILL.md"
+ },
+ {
   "id": 639,
   "slug": "hunted-project-manager",
   "name": "Project Manager",
@@ -17606,6 +18146,42 @@
   "path": "skills/hunted-requesting-code-review/SKILL.md"
  },
  {
+  "id": 788,
+  "slug": "hunted-research-grants",
+  "name": "research-grants",
+  "description": "Skill hỗ trợ chuẩn bị và phản biện đề xuất nghiên cứu xin tài trợ cho NSF, NIH, DOE, DARPA và NSTC (Đài Loan): yêu cầu riêng từng chương trình, mục tiêu (aims), tiêu chí phản biện, ngân sách, tác động…",
+  "job": "Hỗ trợ chuẩn bị và phản biện đề xuất xin tài trợ nghiên cứu NSF, NIH, DOE, DARPA, NSTC.",
+  "group": "Dữ liệu & Phân tích",
+  "field": "Nghiên cứu khoa học",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/research-grants/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Bao phủ 5 cơ quan tài trợ lớn với yêu cầu riêng từng chương trình",
+   "Có ma trận tuân thủ để đối chiếu đề xuất với yêu cầu cơ quan",
+   "Hỗ trợ cả nộp mới lẫn nộp lại sau khi bị từ chối"
+  ],
+  "keywords": [
+   "research grants",
+   "tài trợ nghiên cứu",
+   "NSF",
+   "NIH",
+   "proposal",
+   "đề xuất nghiên cứu"
+  ],
+  "inputs": "Chương trình tài trợ đích, dàn ý/mục tiêu đề xuất, ngân sách dự kiến và yêu cầu của cơ quan tài trợ",
+  "outputs": "Đề xuất nghiên cứu đã chuẩn bị/phản biện kèm ma trận tuân thủ, ngân sách và phần broader impacts",
+  "limits": "Cần truy cập mạng để xác minh yêu cầu hiện hành của cơ quan (yêu cầu thay đổi theo kỳ); nhà nghiên cứu chịu trách nhiệm cuối cùng về nội dung nộp",
+  "path": "skills/hunted-research-grants/SKILL.md"
+ },
+ {
   "id": 695,
   "slug": "hunted-revayat-novel",
   "name": "revayat-novel",
@@ -17822,6 +18398,42 @@
   "path": "skills/hunted-scientific-agent-skills/SKILL.md"
  },
  {
+  "id": 784,
+  "slug": "hunted-scientific-writing",
+  "name": "scientific-writing",
+  "description": "Skill soạn thảo, sửa đổi và kiểm tra bản thảo hoặc báo cáo khoa học với truy xuất nguồn bằng chứng rõ ràng (evidence provenance), bao phủ hướng dẫn báo cáo (reporting guideline), trách nhiệm tác giả (…",
+  "job": "Soạn, sửa và kiểm tra bản thảo khoa học với truy xuất nguồn bằng chứng và kiểm tra nhất quán cục bộ.",
+  "group": "Nội dung & Viết lách",
+  "field": "Viết & Giao tiếp",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/scientific-writing/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Mọi nội dung gắn với nguồn bằng chứng, truy xuất được",
+   "Kiểm tra nhất quán cục bộ và bao phủ reporting guideline trước khi nộp",
+   "Có kiểm soát bảo mật cho bản thảo chưa công bố"
+  ],
+  "keywords": [
+   "scientific writing",
+   "viết khoa học",
+   "manuscript",
+   "bản thảo",
+   "evidence provenance",
+   "reporting guideline"
+  ],
+  "inputs": "Bản thảo hoặc dàn ý, dữ liệu/bằng chứng kèm theo, tạp chí đích và reporting guideline áp dụng",
+  "outputs": "Bản thảo đã soạn/sửa/kiểm tra kèm tài liệu tham khảo, bảng, hình và ghi chú tuyên bố, sẵn sàng nộp",
+  "limits": "CLI tuỳ chọn cần Python 3.11+; người viết vẫn chịu trách nhiệm cuối cùng về tính chính xác và quyền tác giả",
+  "path": "skills/hunted-scientific-writing/SKILL.md"
+ },
+ {
   "id": 229,
   "slug": "hunted-scroll-craft",
   "name": "scroll-craft",
@@ -17994,6 +18606,42 @@
   "outputs": "Phần Reasoning and Plan (lập luận + kế hoạch từng bước) rồi phần Output là bản văn đã sửa hoặc câu trả lời trực tiếp theo chuẩn học thuật.",
   "limits": "Đây là prompt dùng trong phiên chat với chatbot AI (ChatGPT/Claude/Gemini…), hiệu quả tùy mô hình; nội dung prompt thuộc giấy phép CC0 của kho nguồn. AI không thay thế phản biện chuyên môn của tạp chí.",
   "path": "skills/hunted-senior-academic-advisor/SKILL.md"
+ },
+ {
+  "id": 772,
+  "slug": "hunted-seo-audit",
+  "name": "seo-audit",
+  "description": "Skill kiểm tra SEO từ repo marketingskills: chẩn đoán khi traffic giảm, trang không xếp hạng, hoặc cần kiểm tra canonical, hreflang, redirect. Bao phủ SEO kỹ thuật, lập chỉ mục (indexing), cập nhật th…",
+  "job": "Kiểm tra, chẩn đoán SEO kỹ thuật và on-page để tìm nguyên nhân tụt traffic, không lên top.",
+  "group": "Kinh doanh & Marketing",
+  "field": "SEO & Tăng trưởng",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/seo-audit/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Khung audit có thứ tự ưu tiên rõ ràng, bắt đầu từ chẩn đoán ban đầu trước khi đi sâu",
+   "Bao phủ cả kỹ thuật (canonical, hreflang, redirect, indexing) lẫn on-page và Core Web Vitals",
+   "Ghi rõ giới hạn phát hiện schema markup, tránh kết luận vượt quá dữ liệu kiểm tra được"
+  ],
+  "keywords": [
+   "SEO audit",
+   "kiểm tra SEO",
+   "technical SEO",
+   "SEO kỹ thuật",
+   "Core Web Vitals",
+   "indexing"
+  ],
+  "inputs": "URL trang web hoặc tên miền cần kiểm tra, mô tả triệu chứng (tụt traffic, không lên top), quyền truy cập dữ liệu Search Console/Analytics nếu có",
+  "outputs": "Báo cáo chẩn đoán SEO theo mức ưu tiên: lỗi kỹ thuật, vấn đề on-page, đề xuất khắc phục",
+  "limits": "Chỉ chẩn đoán dựa trên dữ liệu kiểm tra được; không tự sửa code hay cấu hình máy chủ; cần dữ liệu thật từ Search Console để kết luận chính xác",
+  "path": "skills/hunted-seo-audit/SKILL.md"
  },
  {
   "id": 543,
@@ -18851,6 +19499,43 @@
   "outputs": "Bản dự thảo thỏa thuận đối tác thiết kế khoảng 1 trang A4, bao quát IP, bảo mật, quyền thương mại và dữ liệu",
   "limits": "Đây là prompt dùng trong phiên chat với chatbot AI (ChatGPT/Claude/Gemini…), hiệu quả tùy mô hình; bản dự thảo do AI soạn không thay tư vấn pháp lý chuyên nghiệp, cần luật sư rà soát trước khi ký; nội dung prompt thuộc giấy phép CC0 của kho nguồn.",
   "path": "skills/hunted-startup-tech-lawyer/SKILL.md"
+ },
+ {
+  "id": 786,
+  "slug": "hunted-statistical-analysis",
+  "name": "statistical-analysis",
+  "description": "Skill phân tích thống kê có hướng dẫn cho dữ liệu nghiên cứu: chọn test, kiểm tra giả định, cỡ hiệu ứng (effect sizes), phân tích power, phương án Bayesian và báo cáo theo định dạng APA. Dùng khi cần …",
+  "job": "Phân tích thống kê có hướng dẫn: chọn test, kiểm tra giả định, cỡ hiệu ứng, power, báo cáo APA.",
+  "group": "Dữ liệu & Phân tích",
+  "field": "Phân tích dữ liệu",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/statistical-analysis/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Tự chọn test phù hợp ngay cả khi người dùng không nêu tên test",
+   "Kiểm tra giả định và báo cáo cỡ hiệu ứng, không chỉ p-value",
+   "Xuất kết quả theo định dạng APA, kèm power analysis và phương án Bayesian"
+  ],
+  "keywords": [
+   "statistical analysis",
+   "phân tích thống kê",
+   "t-test",
+   "ANOVA",
+   "effect size",
+   "APA",
+   "power analysis"
+  ],
+  "inputs": "Dữ liệu nghiên cứu (thực nghiệm/khảo sát), câu hỏi hoặc giả thuyết cần kiểm định",
+  "outputs": "Kết quả phân tích: test đã chọn, kiểm tra giả định, cỡ hiệu ứng, power và bản viết kết quả theo APA",
+  "limits": "Kết quả chỉ tin cậy khi giả định của test được đáp ứng; không thay chuyên gia thống kê cho thiết kế phức tạp",
+  "path": "skills/hunted-statistical-analysis/SKILL.md"
  },
  {
   "id": 442,
@@ -24925,6 +25610,42 @@
   "outputs": "Thao tác hoàn tất ngay trên HubSpot: liên hệ, giao dịch, công ty, ticket và tương tác email",
   "limits": "Cần kết nối HubSpot qua Composio (Rube MCP); quyền thao tác theo tài khoản HubSpot của bạn",
   "path": "archived/hubspot-automation/SKILL.md"
+ },
+ {
+  "id": 575,
+  "slug": "hunted-huggingface-best",
+  "name": "huggingface-best",
+  "description": "Skill chính thức của Hugging Face: tìm model tốt nhất cho một tác vụ bằng cách truy vấn các leaderboard benchmark chính thức của HF, bổ sung dữ liệu kích thước model, lọc theo thiết bị của người dùng …",
+  "job": "Tìm model tốt nhất cho một tác vụ bằng bảng xếp hạng benchmark chính thức của Hugging Face",
+  "group": "Dữ liệu & Phân tích",
+  "field": "Phân tích dữ liệu",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/huggingface/skills/blob/main/skills/huggingface-best/SKILL.md",
+  "origin": "archived",
+  "status": "archived",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Dựa trên leaderboard benchmark chính thức của HF, không phải cảm tính",
+   "Lọc model theo đúng thiết bị người dùng (RAM/VRAM) nên gợi ý dùng được thật",
+   "Trả bảng so sánh có điểm benchmark để đối chiếu trực tiếp"
+  ],
+  "keywords": [
+   "best model",
+   "benchmark",
+   "leaderboard",
+   "model recommendation",
+   "so sánh model",
+   "Hugging Face"
+  ],
+  "inputs": "Tác vụ cần model làm và thiết bị/ràng buộc phần cứng của người dùng (nếu có)",
+  "outputs": "Bảng so sánh các model tốt nhất kèm điểm benchmark và gợi ý model vừa thiết bị",
+  "limits": "Thuộc hệ sinh thái Hugging Face; điểm benchmark thay đổi theo thời gian và leaderboard; gợi ý phụ thuộc dữ liệu benchmark có sẵn. Giấy phép Apache-2.0.",
+  "path": "archived/hunted-huggingface-best/SKILL.md"
  },
  {
   "id": 174,
