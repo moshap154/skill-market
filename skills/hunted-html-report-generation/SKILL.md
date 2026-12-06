@@ -52,5 +52,5 @@ https://github.com/HHC225/Japanese-Client-Breaker/blob/main/.claude/skills/08_ht
 
 ## Ghi chú
 
-- Tình trạng link: Kiểm tra 03/12/2026: link nguồn mở được.
+- Tình trạng link: Kiểm tra 06/12/2026: link nguồn mở được.
 - Nội dung gốc đầy đủ đã lưu trong Kho Lưu Trữ (5989 ký tự, kéo ngày 2026-11-29) — xem file source.md cùng thư mục.

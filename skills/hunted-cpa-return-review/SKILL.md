@@ -52,5 +52,5 @@ https://huggingface.co/datasets/deciqAI/knowledge-skills/resolve/main/cpa-return
 
 ## Ghi chú
 
-- Tình trạng link: Kiểm tra 04/12/2026: link nguồn mở được.
+- Tình trạng link: Kiểm tra 06/12/2026: link nguồn mở được.
 - Nội dung gốc đầy đủ đã lưu trong Kho Lưu Trữ (12378 ký tự, kéo ngày 2026-12-04) — xem file source.md cùng thư mục.
