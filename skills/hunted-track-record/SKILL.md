@@ -52,5 +52,5 @@ https://huggingface.co/datasets/LucioLiu/track-record/resolve/main/SKILL.md
 
 ## Ghi chú
 
-- Tình trạng link: Kiểm tra 03/12/2026: link nguồn mở được.
+- Tình trạng link: Kiểm tra 06/12/2026: link nguồn mở được.
 - Nội dung gốc đầy đủ đã lưu trong Kho Lưu Trữ (16443 ký tự, kéo ngày 2026-12-01) — xem file source.md cùng thư mục.

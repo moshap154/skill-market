@@ -52,5 +52,5 @@ https://github.com/kgmkm/muse-grok-x-search/blob/main/SKILL.md
 
 ## Ghi chú
 
-- Tình trạng link: Link nguồn mở được ở lần kiểm khi nhập về.
+- Tình trạng link: Kiểm tra 06/12/2026: link nguồn mở được.
 - Nội dung gốc đầy đủ đã lưu trong Kho Lưu Trữ (4790 ký tự, kéo ngày 2026-12-03) — xem file source.md cùng thư mục.
