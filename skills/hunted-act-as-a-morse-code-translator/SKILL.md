@@ -52,5 +52,5 @@ https://github.com/f/prompts.chat/blob/main/PROMPTS.md#morse-code-translator
 
 ## Ghi chú
 
-- Tình trạng link: Kiểm tra 03/12/2026: link nguồn mở được.
+- Tình trạng link: Kiểm tra 06/12/2026: link nguồn mở được.
 - Kho Lưu Trữ chưa có nội dung gốc đầy đủ cho skill này (chỉ có metadata).

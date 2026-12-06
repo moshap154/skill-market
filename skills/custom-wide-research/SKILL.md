@@ -52,4 +52,5 @@ https://github.com/win4r/MuseAI-Skills/blob/main/opt/hatch/skills/wide-research/
 
 ## Ghi chú
 
+- Tình trạng link: Kiểm tra 06/12/2026: link nguồn mở được.
 - Nội dung gốc đầy đủ đã lưu trong Kho Lưu Trữ (1910 ký tự, kéo ngày 2026-12-03) — xem file source.md cùng thư mục.
