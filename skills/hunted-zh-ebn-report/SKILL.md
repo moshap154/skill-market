@@ -9,9 +9,9 @@ language: "zh-TW"
 source_url: "https://github.com/htlin222/zh-ebn-report-skill/blob/main/zh-ebn-report/SKILL.md"
 origin: "hunted"
 market_id: 846
-vault_id: 
+vault_id: 853
 status: live
-has_content: false
+has_content: true
 ---
 
 # zh-ebn-report
@@ -52,4 +52,5 @@ https://github.com/htlin222/zh-ebn-report-skill/blob/main/zh-ebn-report/SKILL.md
 
 ## Ghi chú
 
-- Tình trạng link: Kiểm tra 06/12/2026: link nguồn mở được.
+- Tình trạng link: Kiểm tra 07/12/2026: link nguồn mở được.
+- Nội dung gốc đầy đủ đã lưu trong Kho Lưu Trữ (10355 ký tự, kéo ngày 2026-12-07) — xem file source.md cùng thư mục.
