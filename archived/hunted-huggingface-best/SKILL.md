@@ -52,5 +52,5 @@ https://github.com/huggingface/skills/blob/main/skills/huggingface-best/SKILL.md
 
 ## Ghi chú
 
-- Tình trạng link: Kiểm tra 06/12/2026: link nguồn vẫn lỗi (Link nguồn trả mã 404.) Lỗi liên tiếp 7 lần — giữ trong lưu trữ.
+- Tình trạng link: Kiểm tra 07/12/2026: link nguồn vẫn lỗi (Link nguồn trả mã 404.) Lỗi liên tiếp 9 lần — giữ trong lưu trữ.
 - Nội dung gốc đầy đủ đã lưu trong Kho Lưu Trữ (5811 ký tự, kéo ngày 2026-11-28) — xem file source.md cùng thư mục.

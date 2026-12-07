@@ -52,5 +52,5 @@ https://huggingface.co/spaces/headvox/miragea-skills/resolve/main/skills/article
 
 ## Ghi chú
 
-- Tình trạng link: Kiểm tra 06/12/2026: link nguồn mở được.
+- Tình trạng link: Kiểm tra 07/12/2026: link nguồn mở được.
 - Nội dung gốc đầy đủ đã lưu trong Kho Lưu Trữ (2123 ký tự, kéo ngày 2026-12-02) — xem file source.md cùng thư mục.

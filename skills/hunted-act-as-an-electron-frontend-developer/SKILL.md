@@ -9,9 +9,9 @@ language: "en"
 source_url: "https://github.com/f/prompts.chat/blob/main/PROMPTS.md#act-as-an-electron-frontend-developer"
 origin: "hunted"
 market_id: 854
-vault_id: 
+vault_id: 861
 status: live
-has_content: false
+has_content: true
 ---
 
 # Act as an Electron Frontend Developer
@@ -52,4 +52,5 @@ https://github.com/f/prompts.chat/blob/main/PROMPTS.md#act-as-an-electron-fronte
 
 ## Ghi chú
 
-- Tình trạng link: Kiểm tra 06/12/2026: link nguồn mở được.
+- Tình trạng link: Kiểm tra 07/12/2026: link nguồn mở được.
+- Nội dung gốc đầy đủ đã lưu trong Kho Lưu Trữ (801 ký tự, kéo ngày 2026-12-07) — xem file source.md cùng thư mục.

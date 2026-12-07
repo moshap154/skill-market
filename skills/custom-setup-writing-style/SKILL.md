@@ -51,5 +51,5 @@ https://drive.google.com/file/d/1lD4iwxpAsubz1tOGQk_BclDxmV9IoLpK/view
 
 ## Ghi chú
 
-- Tình trạng link: Kiểm tra 06/12/2026: link nguồn mở được.
+- Tình trạng link: Kiểm tra 07/12/2026: link nguồn mở được.
 - Kho Lưu Trữ chưa có nội dung gốc đầy đủ cho skill này (chỉ có metadata).

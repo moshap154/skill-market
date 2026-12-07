@@ -52,5 +52,5 @@ https://github.com/f/prompts.chat/blob/main/PROMPTS.md#svg-designer
 
 ## Ghi chú
 
-- Tình trạng link: Kiểm tra 06/12/2026: link nguồn mở được.
+- Tình trạng link: Kiểm tra 07/12/2026: link nguồn mở được.
 - Nội dung gốc đầy đủ đã lưu trong Kho Lưu Trữ (488 ký tự, kéo ngày 2026-12-01) — xem file source.md cùng thư mục.

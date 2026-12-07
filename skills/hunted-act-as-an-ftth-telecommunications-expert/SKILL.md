@@ -9,9 +9,9 @@ language: "en"
 source_url: "https://github.com/f/prompts.chat/blob/main/PROMPTS.md#act-as-an-ftth-telecommunications-expert"
 origin: "hunted"
 market_id: 853
-vault_id: 
+vault_id: 860
 status: live
-has_content: false
+has_content: true
 ---
 
 # Act as an FTTH Telecommunications Expert
@@ -52,4 +52,5 @@ https://github.com/f/prompts.chat/blob/main/PROMPTS.md#act-as-an-ftth-telecommun
 
 ## Ghi chú
 
-- Tình trạng link: Kiểm tra 06/12/2026: link nguồn mở được.
+- Tình trạng link: Kiểm tra 07/12/2026: link nguồn mở được.
+- Nội dung gốc đầy đủ đã lưu trong Kho Lưu Trữ (1019 ký tự, kéo ngày 2026-12-07) — xem file source.md cùng thư mục.

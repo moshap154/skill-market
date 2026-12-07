@@ -9,9 +9,9 @@ language: "en"
 source_url: "https://github.com/f/prompts.chat/blob/main/PROMPTS.md#act-as-a-health-recovery-and-weight-loss-specialist"
 origin: "hunted"
 market_id: 852
-vault_id: 
+vault_id: 859
 status: live
-has_content: false
+has_content: true
 ---
 
 # Act as a Health Recovery and Weight Loss Specialist
@@ -52,4 +52,5 @@ https://github.com/f/prompts.chat/blob/main/PROMPTS.md#act-as-a-health-recovery-
 
 ## Ghi chú
 
-- Tình trạng link: Kiểm tra 06/12/2026: link nguồn mở được.
+- Tình trạng link: Kiểm tra 07/12/2026: link nguồn mở được.
+- Nội dung gốc đầy đủ đã lưu trong Kho Lưu Trữ (1260 ký tự, kéo ngày 2026-12-07) — xem file source.md cùng thư mục.
