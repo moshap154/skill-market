@@ -9,9 +9,9 @@ language: "zh-TW"
 source_url: "https://github.com/derekhsu/tw-price-compare/blob/main/SKILL.md"
 origin: "hunted"
 market_id: 840
-vault_id: 
+vault_id: 847
 status: live
-has_content: false
+has_content: true
 ---
 
 # tw-price-compare
@@ -52,4 +52,5 @@ https://github.com/derekhsu/tw-price-compare/blob/main/SKILL.md
 
 ## Ghi chú
 
-- Tình trạng link: Kiểm tra 06/12/2026: link nguồn mở được.
+- Tình trạng link: Kiểm tra 07/12/2026: link nguồn mở được.
+- Nội dung gốc đầy đủ đã lưu trong Kho Lưu Trữ (2701 ký tự, kéo ngày 2026-12-07) — xem file source.md cùng thư mục.

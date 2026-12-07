@@ -9,9 +9,9 @@ language: "en"
 source_url: "https://github.com/supabase/agent-skills/blob/main/skills/supabase-postgres-best-practices/SKILL.md"
 origin: "hunted"
 market_id: 861
-vault_id: 
+vault_id: 868
 status: live
-has_content: false
+has_content: true
 ---
 
 # supabase-postgres-best-practices
@@ -52,4 +52,5 @@ https://github.com/supabase/agent-skills/blob/main/skills/supabase-postgres-best
 
 ## Ghi chú
 
-- Tình trạng link: Kiểm tra 06/12/2026: link nguồn mở được.
+- Tình trạng link: Kiểm tra 07/12/2026: link nguồn mở được.
+- Nội dung gốc đầy đủ đã lưu trong Kho Lưu Trữ (3228 ký tự, kéo ngày 2026-12-07) — xem file source.md cùng thư mục.

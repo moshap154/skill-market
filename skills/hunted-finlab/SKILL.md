@@ -9,9 +9,9 @@ language: "en"
 source_url: "https://github.com/koreal6803/finlab-ai/blob/main/skills/finlab/SKILL.md"
 origin: "hunted"
 market_id: 845
-vault_id: 
+vault_id: 852
 status: live
-has_content: false
+has_content: true
 ---
 
 # finlab
@@ -52,4 +52,5 @@ https://github.com/koreal6803/finlab-ai/blob/main/skills/finlab/SKILL.md
 
 ## Ghi chú
 
-- Tình trạng link: Kiểm tra 06/12/2026: link nguồn mở được.
+- Tình trạng link: Kiểm tra 07/12/2026: link nguồn mở được.
+- Nội dung gốc đầy đủ đã lưu trong Kho Lưu Trữ (24354 ký tự, kéo ngày 2026-12-07) — xem file source.md cùng thư mục.

@@ -52,5 +52,5 @@ https://github.com/NomaDamas/k-skill/blob/main/docs/features/korean-spell-check.
 
 ## Ghi chú
 
-- Tình trạng link: Kiểm tra 06/12/2026: link nguồn mở được.
+- Tình trạng link: Kiểm tra 07/12/2026: link nguồn mở được.
 - Nội dung gốc đầy đủ đã lưu trong Kho Lưu Trữ (2375 ký tự, kéo ngày 2026-11-21) — xem file source.md cùng thư mục.

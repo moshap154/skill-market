@@ -9,9 +9,9 @@ language: "zh-TW"
 source_url: "https://github.com/allenloves/de-ai-tone/blob/master/SKILL.md"
 origin: "hunted"
 market_id: 844
-vault_id: 
+vault_id: 851
 status: live
-has_content: false
+has_content: true
 ---
 
 # de-ai-tone
@@ -52,4 +52,5 @@ https://github.com/allenloves/de-ai-tone/blob/master/SKILL.md
 
 ## Ghi chú
 
-- Tình trạng link: Kiểm tra 06/12/2026: link nguồn mở được.
+- Tình trạng link: Kiểm tra 07/12/2026: link nguồn mở được.
+- Nội dung gốc đầy đủ đã lưu trong Kho Lưu Trữ (10120 ký tự, kéo ngày 2026-12-07) — xem file source.md cùng thư mục.

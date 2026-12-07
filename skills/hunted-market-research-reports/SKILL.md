@@ -52,5 +52,5 @@ https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/skills/market-re
 
 ## Ghi chú
 
-- Tình trạng link: Kiểm tra 06/12/2026: link nguồn mở được.
+- Tình trạng link: Kiểm tra 07/12/2026: link nguồn mở được.
 - Nội dung gốc đầy đủ đã lưu trong Kho Lưu Trữ (15332 ký tự, kéo ngày 2026-12-04) — xem file source.md cùng thư mục.

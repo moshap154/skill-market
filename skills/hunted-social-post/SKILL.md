@@ -9,9 +9,9 @@ language: "zh-TW"
 source_url: "https://github.com/Hao0321/claude-skill-social-post/blob/main/social-post/SKILL.md"
 origin: "hunted"
 market_id: 848
-vault_id: 
+vault_id: 855
 status: live
-has_content: false
+has_content: true
 ---
 
 # social-post
@@ -52,4 +52,5 @@ https://github.com/Hao0321/claude-skill-social-post/blob/main/social-post/SKILL.
 
 ## Ghi chú
 
-- Tình trạng link: Kiểm tra 06/12/2026: link nguồn mở được.
+- Tình trạng link: Kiểm tra 07/12/2026: link nguồn mở được.
+- Nội dung gốc đầy đủ đã lưu trong Kho Lưu Trữ (13298 ký tự, kéo ngày 2026-12-07) — xem file source.md cùng thư mục.

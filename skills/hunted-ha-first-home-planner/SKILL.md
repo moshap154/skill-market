@@ -9,9 +9,9 @@ language: "zh-TW"
 source_url: "https://github.com/drpwchen/ha-first-home-skill/blob/main/skills/ha-first-home-planner/SKILL.md"
 origin: "hunted"
 market_id: 847
-vault_id: 
+vault_id: 854
 status: live
-has_content: false
+has_content: true
 ---
 
 # ha-first-home-planner
@@ -52,4 +52,5 @@ https://github.com/drpwchen/ha-first-home-skill/blob/main/skills/ha-first-home-p
 
 ## Ghi chú
 
-- Tình trạng link: Kiểm tra 06/12/2026: link nguồn mở được.
+- Tình trạng link: Kiểm tra 07/12/2026: link nguồn mở được.
+- Nội dung gốc đầy đủ đã lưu trong Kho Lưu Trữ (7512 ký tự, kéo ngày 2026-12-07) — xem file source.md cùng thư mục.

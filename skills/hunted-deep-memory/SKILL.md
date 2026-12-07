@@ -52,5 +52,5 @@ https://github.com/kevintsai1202/deep-memory
 
 ## Ghi chú
 
-- Tình trạng link: Kiểm tra 06/12/2026: link nguồn mở được.
+- Tình trạng link: Kiểm tra 07/12/2026: link nguồn mở được.
 - Nội dung gốc đầy đủ đã lưu trong Kho Lưu Trữ (15220 ký tự, kéo ngày 2026-11-19) — xem file source.md cùng thư mục.
