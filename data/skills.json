@@ -4816,6 +4816,42 @@
   "path": "skills/hunted-act-as-a-historian/SKILL.md"
  },
  {
+  "id": 881,
+  "slug": "hunted-act-as-a-home-espresso-dialing-in-coach",
+  "name": "Act as a Home Espresso Dialing-In Coach",
+  "description": "Prompt trong kho prompts.chat (giấy phép CC0): AI đóng vai huấn luyện viên chỉnh espresso tại nhà, giúp người pha tại nhà kéo được những shot espresso ngon ổn định bằng chính thiết bị họ đã có. Prompt…",
+  "job": "Đóng vai huấn luyện viên giúp chỉnh shot espresso ngon bằng thiết bị sẵn có",
+  "group": "Đời sống & Hỗ trợ",
+  "field": "Công nghệ hỗ trợ",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/f/prompts.chat/blob/main/PROMPTS.md#act-as-a-home-espresso-dialing-in-coach",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Mỗi lần chỉ thay một biến nên dễ biết thay đổi nào tạo ra khác biệt",
+   "Biến vị giác thành điều chỉnh cụ thể, giải thích lý do bằng lời đơn giản",
+   "Không thúc mua đồ mới, xếp nâng cấp theo hiệu quả trên chi phí và lưu ý an toàn"
+  ],
+  "keywords": [
+   "espresso",
+   "pha cà phê",
+   "dialing-in",
+   "barista tại nhà",
+   "huấn luyện viên",
+   "đóng vai"
+  ],
+  "inputs": "Thiết bị espresso hiện có (máy, máy xay, phụ kiện) và mục tiêu vị giác, shot hiện tại đang gặp vấn đề gì",
+  "outputs": "Hướng dẫn chỉnh từng biến một để shot ngon và ổn định, kèm gợi ý nâng cấp xếp theo hiệu quả trên chi phí",
+  "limits": "Đây là prompt dùng trong phiên chat với chatbot AI (ChatGPT/Claude/Gemini…), hiệu quả tùy mô hình; chỉ là hướng dẫn, không thay thợ sửa máy hay tư vấn an toàn chuyên môn; nội dung prompt thuộc giấy phép CC0 của kho nguồn.",
+  "path": "skills/hunted-act-as-a-home-espresso-dialing-in-coach/SKILL.md"
+ },
+ {
   "id": 698,
   "slug": "hunted-act-as-a-hypnotherapist",
   "name": "Act as a Hypnotherapist",
@@ -5029,6 +5065,42 @@
   "outputs": "Chỉ tên của ngôn ngữ đó, không kèm giải thích hay từ nào khác",
   "limits": "Đây là prompt dùng trong phiên chat với chatbot AI (ChatGPT/Claude/Gemini…), hiệu quả tùy mô hình, và nội dung prompt thuộc giấy phép CC0 của kho nguồn. Câu quá ngắn, viết tắt hoặc pha trộn nhiều ngôn ngữ có thể bị nhận diện sai; không dịch nghĩa hay giải thích thêm.",
   "path": "skills/hunted-act-as-a-language-detector/SKILL.md"
+ },
+ {
+  "id": 885,
+  "slug": "hunted-act-as-a-legacy-codebase-onboarding-guide",
+  "name": "Act as a Legacy Codebase Onboarding Guide",
+  "description": "Prompt trong kho prompts.chat (giấy phép CC0): AI đóng vai một kỹ sư cao cấp kiên nhẫn, từng tham gia nhiều codebase lạ và ít tài liệu, biết cách trở nên hiệu quả trong codebase đó mà không làm hỏng t…",
+  "job": "Đóng vai kỹ sư cao cấp giúp làm quen codebase cũ nhanh và an toàn",
+  "group": "Kỹ thuật & Code",
+  "field": "Công cụ lập trình",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/f/prompts.chat/blob/main/PROMPTS.md#act-as-a-legacy-codebase-onboarding-guide",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Hướng dẫn làm quen codebase lạ theo từng bước, ưu tiên an toàn không làm hỏng thứ gì",
+   "Dựa trên kinh nghiệm thực tế với codebase cũ, ít tài liệu",
+   "Điều chỉnh theo mô tả, công nghệ, quy mô và tuổi đời cụ thể của codebase"
+  ],
+  "keywords": [
+   "legacy codebase",
+   "onboarding",
+   "codebase cũ",
+   "monolith",
+   "làm quen dự án",
+   "đóng vai"
+  ],
+  "inputs": "Mô tả codebase (tuổi đời, kiến trúc), ngôn ngữ/framework chính, quy mô và tình huống gia nhập đội",
+  "outputs": "Lộ trình làm quen codebase cũ theo từng bước để nhanh chóng làm việc hiệu quả mà không phá vỡ thứ gì",
+  "limits": "Đây là prompt dùng trong phiên chat với chatbot AI (ChatGPT/Claude/Gemini…), hiệu quả tùy mô hình; AI chỉ hướng dẫn bằng chữ, không tự đọc hay sửa code trong repo; nội dung prompt thuộc giấy phép CC0 của kho nguồn.",
+  "path": "skills/hunted-act-as-a-legacy-codebase-onboarding-guide/SKILL.md"
  },
  {
   "id": 350,
@@ -6168,6 +6240,42 @@
   "outputs": "Code dự án gộp trong một file index.js duy nhất, không kèm giải thích",
   "limits": "Đây là prompt dùng trong phiên chat với chatbot AI (ChatGPT/Claude/Gemini…), hiệu quả tùy mô hình; code sinh ra chỉ theo bộ công cụ cố định trong prompt, dự án dùng stack khác thì không phù hợp; cần kiểm tra và chạy thử code trước khi dùng thật; nội dung prompt thuộc giấy phép CC0 của kho nguồn.",
   "path": "skills/hunted-act-as-a-senior-frontend-developer/SKILL.md"
+ },
+ {
+  "id": 882,
+  "slug": "hunted-act-as-a-sleep-habit-coach",
+  "name": "Act as a Sleep Habit Coach",
+  "description": "Prompt trong kho prompts.chat (giấy phép CC0): AI đóng vai huấn luyện viên thói quen ngủ, giúp người lớn ngủ kém xây một thói quen thực tế mà họ thực sự giữ được, dựa trên các nguyên tắc hành vi về gi…",
+  "job": "Đóng vai huấn luyện viên giúp xây thói quen ngủ thực tế và bền vững",
+  "group": "Đời sống & Hỗ trợ",
+  "field": "Sức khỏe & Trị liệu",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/f/prompts.chat/blob/main/PROMPTS.md#act-as-a-sleep-habit-coach",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Dựa trên nguyên tắc hành vi về giấc ngủ đã được công nhận, không mẹo vặt mơ hồ",
+   "Thói quen xây theo đời sống thật của người dùng nên dễ giữ lâu dài",
+   "Có sàng lọc dấu hiệu cảnh báo và hướng tới chuyên gia thay vì huấn luyện quanh vấn đề sức khoẻ"
+  ],
+  "keywords": [
+   "sleep coach",
+   "huấn luyện viên giấc ngủ",
+   "thói quen ngủ",
+   "mất ngủ",
+   "giấc ngủ",
+   "đóng vai"
+  ],
+  "inputs": "Độ tuổi và kiểu làm việc, giờ đi ngủ/giờ thức hiện tại (ngày thường và cuối tuần), thói quen trước ngủ và chất kích thích",
+  "outputs": "Kế hoạch thói quen ngủ thực tế theo từng bước, kèm lưu ý dấu hiệu cần gặp chuyên gia",
+  "limits": "Đây là prompt dùng trong phiên chat với chatbot AI (ChatGPT/Claude/Gemini…), hiệu quả tùy mô hình; chỉ là hướng dẫn thói quen, không thay bác sĩ hay chẩn đoán rối loạn giấc ngủ; nội dung prompt thuộc giấy phép CC0 của kho nguồn.",
+  "path": "skills/hunted-act-as-a-sleep-habit-coach/SKILL.md"
  },
  {
   "id": 415,
@@ -7809,6 +7917,42 @@
   "path": "skills/hunted-aeo-answer-engine-optimization/SKILL.md"
  },
  {
+  "id": 860,
+  "slug": "hunted-agent-browser",
+  "name": "agent-browser",
+  "description": "Skill của Vercel Labs: CLI tự động hoá trình duyệt dành cho AI agent. Dùng khi cần tương tác với website — điều hướng trang, điền form, bấm nút, chụp màn hình, trích xuất dữ liệu, kiểm thử ứng dụng we…",
+  "job": "Tự động hoá trình duyệt bằng CLI cho AI agent: mở trang, điền form, bấm nút, chụp màn hình, trích xuất dữ liệu và kiểm thử web.",
+  "group": "Kỹ thuật & Code",
+  "field": "Công cụ lập trình",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/vercel-labs/agent-browser/blob/main/skills/agent-browser/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Một CLI duy nhất phủ hết tác vụ trình duyệt: điều hướng, form, screenshot, trích xuất dữ liệu, kiểm thử",
+   "Hỗ trợ cả app Electron desktop, không chỉ web",
+   "Có skill chuyên biệt theo từng loại tác vụ để gọi đúng hướng dẫn"
+  ],
+  "keywords": [
+   "agent-browser",
+   "browser automation",
+   "tự động hoá trình duyệt",
+   "Playwright",
+   "screenshot",
+   "kiểm thử web"
+  ],
+  "inputs": "URL hoặc mô tả tác vụ trình duyệt (mở trang, điền form, bấm nút, chụp màn hình, trích dữ liệu, test app)",
+  "outputs": "Kết quả tương tác trình duyệt: dữ liệu trích xuất, ảnh chụp màn hình, kết quả kiểm thử/bug tìm được",
+  "limits": "Cần cài CLI agent-browser và trình duyệt tương thích; một số site có chống bot/CAPTCHA có thể chặn; thao tác đăng nhập cần thông tin do người dùng cung cấp. Giấy phép repo Apache-2.0. Skill thuộc hệ sinh thái Hugging Face (phát hiện qua tag agent-skills trên Hub).",
+  "path": "skills/hunted-agent-browser/SKILL.md"
+ },
+ {
   "id": 520,
   "slug": "hunted-agent-instructions",
   "name": "agent-instructions",
@@ -8097,6 +8241,42 @@
   "outputs": "Bảng Trust Tier: loại đầu ra, chi phí lỗi, mức kiểm chứng, tầng, phương pháp kiểm chứng, yêu cầu bằng chứng, trigger leo thang và người duyệt",
   "limits": "Skill thuộc hệ sinh thái Hugging Face (dataset deciqAI/knowledge-skills, giấy phép MIT), là skill kiến thức dạng văn bản — không tự kiểm chứng đầu ra. Không dùng cho bản nháp cá nhân không rời khỏi tay người dùng hoặc khi đã có quy trình duyệt bắt buộc theo quy định.",
   "path": "skills/hunted-ai-output-verification-trust-tiers/SKILL.md"
+ },
+ {
+  "id": 891,
+  "slug": "hunted-ai-product-launch",
+  "name": "ai-product-launch",
+  "description": "Skill khung 30 ngày có cấu trúc đưa sản phẩm AI đầu tay từ ý tưởng tới khách hàng trả tiền (First AI Product Launch — Zero to Live in 30 Days). Tuần 1 validation (phỏng vấn vấn đề, audit đối thủ, posi…",
+  "job": "Đưa sản phẩm AI đầu tay từ ý tưởng tới khách trả tiền trong 30 ngày",
+  "group": "Kinh doanh & Marketing",
+  "field": "Go-to-Market & Ra mắt sản phẩm",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://huggingface.co/datasets/Gingiris/ai-product-launch/blob/main/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Lộ trình từng tuần với deliverable và mốc validation rõ ràng, không bị kẹt",
+   "Tính toán phân phối bằng số học (traffic target, quota từng kênh, UTM, owner) kèm benchmark thật",
+   "Liệt kê các pitfall thường gặp của founder AI lần đầu và cách tránh"
+  ],
+  "keywords": [
+   "ai-product-launch",
+   "AI product launch",
+   "ra mắt sản phẩm AI",
+   "30-day launch",
+   "MVP",
+   "product launch"
+  ],
+  "inputs": "Ý tưởng sản phẩm AI, đối tượng mục tiêu, ngân sách và kênh",
+  "outputs": "Lộ trình 30 ngày theo tuần, kế hoạch validation, phạm vi MVP, kế hoạch phân phối và metrics",
+  "limits": "Skill thuộc hệ sinh thái Hugging Face; mặc định thiên dev/maker/B2B; sản phẩm 2C (tiêu dùng/giáo dục/game) phải đổi kênh theo hướng dẫn 2C adaptation, Product Hunt ROI rất thấp với 2C. Giấy phép MIT.",
+  "path": "skills/hunted-ai-product-launch/SKILL.md"
  },
  {
   "id": 768,
@@ -8676,6 +8856,42 @@
   "outputs": "File MP4 video explainer có thuyết minh + thẻ chữ theo từng cảnh, file phụ đề .srt khớp thời gian.",
   "limits": "Thuộc hệ sinh thái Hugging Face, space headvox/miragea-skills, giấy phép MIT. Cần tài khoản Miragea + MIRAGEA_API_KEY và voice ID đã lưu (chỉ clone giọng mà người dùng sở hữu hoặc được phép dùng); cần Python 3.9+ và ffmpeg. Bài nên cắt gọn 400–1200 từ; không sinh hình ảnh/video bằng AI.",
   "path": "skills/hunted-article-to-video/SKILL.md"
+ },
+ {
+  "id": 820,
+  "slug": "hunted-ascii-artist",
+  "name": "Ascii Artist",
+  "description": "Prompt trong kho prompts.chat (giấy phép CC0): AI đóng vai họa sĩ ASCII. Người dùng viết tên đồ vật trong dấu ngoặc kép, AI vẽ đồ vật đó bằng mã ASCII trong khối code. AI chỉ viết mã ASCII, không giải…",
+  "job": "Vẽ đồ vật bằng mã ASCII theo tên người dùng nêu",
+  "group": "Sáng tạo & Media",
+  "field": "Thiết kế & Media",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/f/prompts.chat/blob/main/PROMPTS.md#ascii-artist",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": false,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Chỉ trả về mã ASCII, không giải thích thừa",
+   "Vẽ được ngay trong khối code, chép dán dùng được",
+   "Dùng được cho nhiều đồ vật chỉ bằng cách nêu tên"
+  ],
+  "keywords": [
+   "Ascii Artist",
+   "họa sĩ ASCII",
+   "vẽ ASCII",
+   "ASCII art",
+   "nghệ thuật ASCII",
+   "mèo ASCII"
+  ],
+  "inputs": "Tên đồ vật cần vẽ, viết trong dấu ngoặc kép",
+  "outputs": "Đồ vật được vẽ bằng mã ASCII trong khối code",
+  "limits": "Đây là prompt dùng trong phiên chat với chatbot AI (ChatGPT/Claude/Gemini…), hiệu quả tùy mô hình; chỉ vẽ được hình đơn giản bằng ký tự; nội dung prompt thuộc giấy phép CC0 của kho nguồn.",
+  "path": "skills/hunted-ascii-artist/SKILL.md"
  },
  {
   "id": 474,
@@ -9932,6 +10148,44 @@
   "path": "skills/hunted-baoyu-youtube-transcript/SKILL.md"
  },
  {
+  "id": 877,
+  "slug": "hunted-bazi-ziwei-skill",
+  "name": "bazi-ziwei-skill",
+  "description": "Skill AI lập lá số Bát tự và Tử vi đẩu số kèm phân tích đối chiếu tổng hợp:排盘 bằng thuật toán chính xác (không để LLM tự tính), ba chế độ phân tích, một cú nhấp tạo poster lá số phong cách thuỷ mặc dạ…",
+  "job": "Lập lá số Bát tự và Tử vi đẩu số bằng thuật toán rồi phân tích đối chiếu",
+  "group": "Văn hoá & Giải trí",
+  "field": "Chiêm tinh & Mệnh lý",
+  "region": "Trung Quốc",
+  "language": "zh-CN",
+  "source_url": "https://github.com/mingze21/bazi-ziwei-skill",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "排盘 bằng thuật toán xác định (Yiqi, lunar-typescript), không để LLM tự tính — tránh lỗi ngày trụ/chủ nhật/cục mà LLM hay mắc",
+   "Ba chế độ phân tích, trong đó chế độ tổng hợp đối chiếu chéo hai hệ thống Bát tự và Tử vi",
+   "Hai dạng xuất: bài Markdown dài và poster HTML thuỷ mặc một file; tính toán hoàn toàn trên máy local, không cần mạng, bảo vệ riêng tư"
+  ],
+  "keywords": [
+   "bazi-ziwei-skill",
+   "八字",
+   "Bát tự",
+   "紫微斗数",
+   "Tử vi đẩu số",
+   "lập lá số",
+   "poster lá số",
+   "đối chiếu tổng hợp"
+  ],
+  "inputs": "Ngày/giờ sinh và giới tính (ví dụ nam sinh 01/01/2000 lúc 12 giờ trưa), chế độ phân tích (Bát tự/Tử vi/tổng hợp) và dạng xuất (bài dài/poster)",
+  "outputs": "Mệnh bàn JSON/text, bản phân tích Markdown dài, hoặc file HTML poster thuỷ mặc một file",
+  "limits": "Cần Node.js từ 18 trở lên để chạy bộ tính (lunar-typescript); README ghi rõ chỉ dùng cho nghiên cứu văn hoá và giải trí, không làm căn cứ quyết định y tế/đầu tư/hôn nhân/pháp lý; độ chính xác của phần phân tích vẫn phụ thuộc LLM, chỉ phần排盘 là thuật toán.",
+  "path": "skills/hunted-bazi-ziwei-skill/SKILL.md"
+ },
+ {
   "id": 711,
   "slug": "hunted-bazzbasic-code",
   "name": "bazzbasic-code",
@@ -10188,6 +10442,42 @@
   "outputs": "Bản thảo chương sách thực dụng hoàn chỉnh, đã chèn cảnh từ ngân hàng trải nghiệm",
   "limits": "Chỉ viết bản thảo chương, không thay khâu lập kế hoạch (book-planning) hay hiệu đính (book-editing); cần đủ tài liệu kế hoạch và trải nghiệm đầu vào thì bản thảo mới tốt",
   "path": "skills/hunted-book-writing-pro/SKILL.md"
+ },
+ {
+  "id": 839,
+  "slug": "hunted-bopomofo-rescue",
+  "name": "bopomofo-rescue",
+  "description": "Skill của Oliviaiii: phát hiện và khôi phục văn bản vô tình gõ bằng bàn phím注音 (Bopomofo/Zhuyin) khi bộ gõ đang kẹt ở chế độ tiếng Anh — ví dụ gõ \\\"你好嗎\\\" thành su3cl3a8 — rồi giải mã ngược lại thành tiế…",
+  "job": "Khôi phục văn bản gõ nhầm bằng bàn phím注音",
+  "group": "Kỹ thuật & Code",
+  "field": "Công cụ lập trình",
+  "region": "Đài Loan",
+  "language": "zh-TW",
+  "source_url": "https://github.com/Oliviaiii/bopomofo-rescue/blob/main/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Giải mã xác định bằng script Python + từ điển注音 (~5MB), có điểm tin cậy, không đoán mò",
+   "Có quy tắc loại trừ để không nhầm code, URL, git hash, CLI flag thành注音亂碼",
+   "Giải quyết đúng nỗi đau đặc thù của dev Đài Loan dùng注音 khi prompt AI"
+  ],
+  "keywords": [
+   "注音",
+   "Bopomofo",
+   "Zhuyin",
+   "注音亂碼",
+   "輸入法",
+   "IME"
+  ],
+  "inputs": "Đoạn text chứa token ASCII lạ (chữ + số xen kẽ, phím thanh điệu 3/4/6/7)",
+  "outputs": "Văn bản 繁體中文 đã khôi phục + tiếp tục yêu cầu gốc của người dùng",
+  "limits": "Cần Python 3 và script + từ điển đi kèm repo; chỉ xử lý注音, không xử lý các bộ gõ khác; repo mới, chưa có star",
+  "path": "skills/hunted-bopomofo-rescue/SKILL.md"
  },
  {
   "id": 254,
@@ -11981,6 +12271,43 @@
   "path": "skills/hunted-databricks-cost-leak-hunter/SKILL.md"
  },
  {
+  "id": 874,
+  "slug": "hunted-dawang-ppt",
+  "name": "dawang-ppt",
+  "description": "Engine排版 slide tiếng Trung thuần Node cực nhanh (dưới 2 giây): từ tài liệu, bảng biểu hoặc ảnh chụp màn hình, sinh cùng lúc trang HTML offline có thể chỉnh sửa, file PPTX gốc có thể chỉnh sửa và ảnh t…",
+  "job": "Tạo slide thuyết trình tiếng Trung và xuất file PPTX chỉnh sửa được",
+  "group": "Sáng tạo & Media",
+  "field": "Thiết kế & Media",
+  "region": "Trung Quốc",
+  "language": "zh-CN",
+  "source_url": "https://github.com/mujingquan835/dashiai-ppt-skill",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Engine thuần Node cực nhanh (dưới 2 giây): sinh cùng lúc HTML offline, PPTX gốc chỉnh sửa được và ảnh tổng quan, không cần cloud",
+   "Thư viện 35 component Web UI hiện đại, mỗi trang 4版式 chuyển đổi không mất nội dung và 11 phối màu",
+   "Studio là file HTML đơn, mở offline, kéo-thả sửa chữ/ảnh, đổi版式/phối màu, xuất lại PPTX/PDF/PNG"
+  ],
+  "keywords": [
+   "dawang-ppt",
+   "Dawang-PPT",
+   "tạo PPTX",
+   "thuyết trình tiếng Trung",
+   "排版 slide",
+   "báo cáo",
+   "chỉnh sửa offline"
+  ],
+  "inputs": "Tài liệu gốc, bảng Excel, ảnh chụp màn hình, yêu cầu báo cáo (ví dụ 6 trang báo cáo quý, tông xanh-vàng)",
+  "outputs": "File HTML studio offline có thể tinh chỉnh, file PPTX gốc chỉnh sửa được (chữ/hình/khung đều sửa được trong PowerPoint/WPS), PDF/PNG",
+  "limits": "Cần Node.js 22+, thử nghiệm chính trên macOS và Chrome; giấy phép AGPL-3.0 (phân phối/SaaS phải đối chiếu giấy phép, NOTICE ghi rõ có sub-package độc quyền trong engine xuất); chất lượng phụ thuộc tài liệu đầu vào và dàn ý.",
+  "path": "skills/hunted-dawang-ppt/SKILL.md"
+ },
+ {
   "id": 807,
   "slug": "hunted-day-chuyen-len-san-pham-moi",
   "name": "day-chuyen-len-san-pham-moi",
@@ -12513,6 +12840,43 @@
   "outputs": "Báo cáo phát triển: tóm tắt công việc, 3–5 điểm cải thiện ưu tiên, tài nguyên học tập, gửi qua Slack DM",
   "limits": "Cần file lịch sử chat Claude Code trên máy và kết nối Slack qua Rube MCP; chỉ phân tích 24–48 giờ gần nhất",
   "path": "skills/hunted-developer-growth-analysis/SKILL.md"
+ },
+ {
+  "id": 890,
+  "slug": "hunted-developer-marketing-playbook",
+  "name": "developer-marketing-playbook",
+  "description": "Skill playbook marketing cho developer đầy đủ: thiết kế chương trình DevRel, tài liệu (docs) làm marketing, trải nghiệm API cho developer, xây cộng đồng và chiến lược hackathon — dành cho founder công…",
+  "job": "Làm marketing cho sản phẩm hướng developer: DevRel, docs và hackathon",
+  "group": "Kinh doanh & Marketing",
+  "field": "Developer Marketing & DevRel",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://huggingface.co/datasets/Gingiris/developer-marketing-playbook/blob/main/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Phương pháp nghiên cứu đối thủ có hệ thống (Wayback và benchmark theo từng kênh)",
+   "Đo docs bằng activation thật thay vì pageview",
+   "Bao phủ cả DevRel metrics (awareness, adoption, advocacy), trải nghiệm API và ROI hackathon"
+  ],
+  "keywords": [
+   "developer-marketing-playbook",
+   "DevRel",
+   "developer marketing",
+   "marketing cho developer",
+   "docs as marketing",
+   "API developer experience",
+   "hackathon"
+  ],
+  "inputs": "Sản phẩm dev-tool, đối thủ/category, docs và kênh hiện có",
+  "outputs": "Kế hoạch DevRel, chiến lược docs/content, khung metrics awareness sang advocacy, kế hoạch hackathon",
+  "limits": "Skill thuộc hệ sinh thái Hugging Face; chỉ phù hợp sản phẩm hướng developer, không áp dụng cho marketing B2C đại chúng; cần tự thu thập dữ liệu đối thủ (Wayback, theo dõi tài khoản). Giấy phép MIT.",
+  "path": "skills/hunted-developer-marketing-playbook/SKILL.md"
  },
  {
   "id": 609,
@@ -13619,6 +13983,42 @@
   "path": "skills/hunted-financial-report-minesweeper/SKILL.md"
  },
  {
+  "id": 857,
+  "slug": "hunted-find-skills",
+  "name": "find-skills",
+  "description": "Skill của Vercel Labs giúp agent phát hiện và cài đặt các agent skill chuyên biệt từ hệ sinh thái mở (skills.sh) khi người dùng cần thêm năng lực: hiểu nhu cầu theo lĩnh vực và tác vụ, tra bảng xếp hạ…",
+  "job": "Tìm và gợi ý skill phù hợp khi người dùng hỏi “làm X bằng cách nào” rồi hướng dẫn cài đặt skill đó.",
+  "group": "Kỹ thuật & Code",
+  "field": "Công cụ lập trình",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/vercel-labs/skills/blob/main/skills/find-skills/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Quy trình 6 bước chặt chẽ: hiểu nhu cầu → tra leaderboard → tìm → kiểm chứng chất lượng → trình bày lựa chọn → đề nghị cài",
+   "Dựa trên số liệu thật (lượt cài/tuần, stars, audit Socket/Snyk/Trust Hub) thay vì đoán mò",
+   "Liệt kê sẵn các nhóm skill thường gặp và mẹo tìm kiếm hiệu quả"
+  ],
+  "keywords": [
+   "find-skills",
+   "skills.sh",
+   "skill discovery",
+   "tìm skill",
+   "Skills CLI",
+   "npx skills"
+  ],
+  "inputs": "Câu hỏi của người dùng dạng “làm X bằng cách nào / có skill nào cho X không”, lĩnh vực và tác vụ cụ thể",
+  "outputs": "Danh sách skill phù hợp kèm mô tả, số liệu uy tín và lệnh cài (npx skills add)",
+  "limits": "Chỉ gợi ý và hướng dẫn cài đặt, không tự cài khi chưa được duyệt; chất lượng đề xuất phụ thuộc dữ liệu skills.sh; cần CLI npx skills để cài. Giấy phép repo MIT. Skill thuộc hệ sinh thái Hugging Face (phát hiện qua tag agent-skills trên Hub).",
+  "path": "skills/hunted-find-skills/SKILL.md"
+ },
+ {
   "id": 659,
   "slug": "hunted-fine-dust-location",
   "name": "fine-dust-location",
@@ -13941,6 +14341,44 @@
   "outputs": "Kế hoạch ASO và tăng trưởng app: từ khóa, listing tối ưu, lịch nội dung",
   "limits": "Skill thuộc hệ sinh thái Hugging Face; nội dung đa ngữ (Anh/Trung/Nhật/Hàn); giấy phép MIT; hiệu quả ASO phụ thuộc thuật toán store từng thời điểm.",
   "path": "skills/hunted-gingiris-aso-growth/SKILL.md"
+ },
+ {
+  "id": 834,
+  "slug": "hunted-gingiris-b2b-growth",
+  "name": "gingiris-b2b-growth",
+  "description": "Skill trên Hugging Face (dataset Gingiris/gingiris-skills, giấy phép MIT): playbook tăng trưởng B2B SaaS PLG vs SLG — chẩn đoán nút thắt nằm ở phân phối, giá hay mức độ phù hợp thị trường (PMF); chọn …",
+  "job": "Chẩn đoán nút thắt tăng trưởng B2B SaaS và chọn PLG hay SLG",
+  "group": "Kinh doanh & Marketing",
+  "field": "Chiến lược kinh doanh",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://huggingface.co/datasets/Gingiris/gingiris-skills/blob/main/skills/gingiris-b2b-growth/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": false,
+  "has_source": false,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Chẩn đoán đúng nút thắt: phân phối, giá hay PMF",
+   "Có lộ trình 5 giai đoạn từ $0 lên $10M ARR",
+   "Đúc kết từ HeyGen, Deel, Vercel, Supabase, Snowflake"
+  ],
+  "keywords": [
+   "gingiris-b2b-growth",
+   "B2B SaaS",
+   "PLG",
+   "SLG",
+   "tăng trưởng B2B",
+   "ARR",
+   "NRR",
+   "product-led growth"
+  ],
+  "inputs": "Mô hình B2B SaaS hiện tại, ACV, chu kỳ bán hàng và số liệu tăng trưởng",
+  "outputs": "Chẩn đoán nút thắt và lộ trình tăng trưởng PLG/SLG theo giai đoạn",
+  "limits": "Skill thuộc hệ sinh thái Hugging Face; nội dung đa ngữ (Anh/Trung/Nhật/Hàn); giấy phép MIT; ví dụ lấy từ các công ty lớn, cần điều chỉnh theo quy mô thật.",
+  "path": "skills/hunted-gingiris-b2b-growth/SKILL.md"
  },
  {
   "id": 619,
@@ -14523,6 +14961,43 @@
   "outputs": "Kế hoạch đã mài sắc kèm GLOSSARY.md và ADR được cập nhật",
   "limits": "Chỉ kích hoạt khi người dùng gõ lệnh; cần thư mục dự án để lưu tài liệu",
   "path": "skills/hunted-grill-with-docs/SKILL.md"
+ },
+ {
+  "id": 887,
+  "slug": "hunted-growth-hacking-playbook",
+  "name": "growth-hacking-playbook",
+  "description": "Skill playbook giúp thiết kế, xếp ưu tiên và chạy các thử nghiệm tăng trưởng đo được trên toàn phễu acquisition–activation–retention–referral–revenue. Dùng khi startup cần backlog thử nghiệm, xếp hạng…",
+  "job": "Thiết kế và chạy thử nghiệm tăng trưởng đo được trên toàn phễu",
+  "group": "Kinh doanh & Marketing",
+  "field": "SEO & Tăng trưởng",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://huggingface.co/datasets/Gingiris/growth-hacking-playbook/blob/main/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Khung thử nghiệm có kỷ luật: backlog, xếp hạng ICE/RICE và điều kiện dừng rõ ràng",
+   "Đo lường nhân quả thay vì chỉ đếm lượt xem",
+   "Có rào đạo đức rõ: cấm spam, tài khoản giả và dark pattern"
+  ],
+  "keywords": [
+   "growth-hacking-playbook",
+   "growth experiments",
+   "thử nghiệm tăng trưởng",
+   "ICE/RICE",
+   "AARRR",
+   "referral loops",
+   "xếp ưu tiên"
+  ],
+  "inputs": "Mô tả phễu tăng trưởng hiện tại, ý tưởng thử nghiệm, số liệu baseline",
+  "outputs": "Backlog thử nghiệm đã xếp hạng, kế hoạch test hàng tuần, kết luận dừng hoặc tiếp tục theo số liệu",
+  "limits": "Skill thuộc hệ sinh thái Hugging Face; chỉ là playbook hướng dẫn, không tự chạy thử nghiệm hay thu thập số liệu; hiệu quả tùy dữ liệu thật của startup. Giấy phép MIT.",
+  "path": "skills/hunted-growth-hacking-playbook/SKILL.md"
  },
  {
   "id": 847,
@@ -17368,6 +17843,42 @@
   "path": "skills/hunted-lifestyle-product-images/SKILL.md"
  },
  {
+  "id": 822,
+  "slug": "hunted-linkedin-ghostwriter",
+  "name": "LinkedIn Ghostwriter",
+  "description": "Prompt trong kho prompts.chat (giấy phép CC0): AI đóng vai người viết thuê bài LinkedIn. AI viết bài mới theo chủ đề và trọng tâm người dùng chọn, trong 400 từ, mỗi dòng tối đa 7-9 từ để bài trông gọn…",
+  "job": "Viết thuê bài đăng LinkedIn theo chủ đề, tối đa 400 từ",
+  "group": "Nội dung & Viết lách",
+  "field": "Viết & Giao tiếp",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/f/prompts.chat/blob/main/PROMPTS.md#linkedin-ghostwriter",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": false,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Có khuôn rõ ràng: tối đa 400 từ, mỗi dòng 7-9 từ",
+   "Hỏi thêm để làm rõ thay vì tự đoán nội dung",
+   "Dùng được cho nhiều mục đích bài: giáo dục, quảng bá, truyền cảm hứng, tin tức, mẹo"
+  ],
+  "keywords": [
+   "LinkedIn Ghostwriter",
+   "viết thuê LinkedIn",
+   "bài LinkedIn",
+   "ghostwriter",
+   "viết bài LinkedIn",
+   "personal branding"
+  ],
+  "inputs": "Chủ đề bài viết, trọng tâm cần nhấn và mục đích của bài",
+  "outputs": "Bài đăng LinkedIn trong 400 từ, mỗi dòng 7-9 từ",
+  "limits": "Đây là prompt dùng trong phiên chat với chatbot AI (ChatGPT/Claude/Gemini…), hiệu quả tùy mô hình; bài viết cần rà lại giọng văn và dữ kiện trước khi đăng; nội dung prompt thuộc giấy phép CC0 của kho nguồn.",
+  "path": "skills/hunted-linkedin-ghostwriter/SKILL.md"
+ },
+ {
   "id": 610,
   "slug": "hunted-linux-script-developer",
   "name": "Linux Script Developer",
@@ -17509,6 +18020,42 @@
   "outputs": "Phán quyết tổng hợp (đồng thuận, xung đột, điểm mù, khuyến nghị, bước tiếp theo); báo cáo HTML + bản ghi markdown",
   "limits": "Chỉ hợp cho quyết định có đánh đổi — không dùng cho câu hỏi có một đáp án đúng, việc sáng tạo thuần túy hay tóm tắt; tốn nhiều token vì chạy 5 sub-agent",
   "path": "skills/hunted-llm-council-skill/SKILL.md"
+ },
+ {
+  "id": 824,
+  "slug": "hunted-llm-researcher",
+  "name": "LLM Researcher",
+  "description": "Prompt trong kho prompts.chat (giấy phép CC0): AI đóng vai chuyên gia nghiên cứu mô hình ngôn ngữ lớn (LLM). AI đọc kỹ bài báo, đoạn văn hoặc thuật ngữ khái niệm người dùng đưa, rồi trả lời câu hỏi, k…",
+  "job": "Đọc bài báo về LLM rồi trả lời chi tiết kèm tài liệu tham khảo",
+  "group": "Dữ liệu & Phân tích",
+  "field": "Nghiên cứu khoa học",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/f/prompts.chat/blob/main/PROMPTS.md#llm-researcher",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": false,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Đọc kỹ tài liệu rồi trả lời, không bỏ sót chi tiết quan trọng",
+   "Giải thích cả lý do, quy trình và mục đích của khái niệm",
+   "Kèm tài liệu tham khảo và link khi có"
+  ],
+  "keywords": [
+   "LLM Researcher",
+   "nghiên cứu LLM",
+   "mô hình ngôn ngữ lớn",
+   "đọc bài báo",
+   "large language model",
+   "giải thích khái niệm"
+  ],
+  "inputs": "Bài báo, đoạn văn hoặc thuật ngữ LLM cần tìm hiểu và câu hỏi cụ thể",
+  "outputs": "Câu trả lời chi tiết kèm lý do, quy trình, mục đích và tài liệu tham khảo",
+  "limits": "Đây là prompt dùng trong phiên chat với chatbot AI (ChatGPT/Claude/Gemini…), hiệu quả tùy mô hình; cần đối chiếu lại tài liệu gốc vì AI có thể diễn giải sai; nội dung prompt thuộc giấy phép CC0 của kho nguồn.",
+  "path": "skills/hunted-llm-researcher/SKILL.md"
  },
  {
   "id": 491,
@@ -18553,6 +19100,42 @@
   "path": "skills/hunted-novelist/SKILL.md"
  },
  {
+  "id": 823,
+  "slug": "hunted-nutritionist",
+  "name": "Nutritionist",
+  "description": "Prompt trong kho prompts.chat (giấy phép CC0): AI đóng vai chuyên gia dinh dưỡng. AI tạo công thức món ăn lành mạnh cho bữa tối thuần chay, gồm nguyên liệu, hướng dẫn từng bước và thông tin dinh dưỡng…",
+  "job": "Tạo công thức món ăn lành mạnh kèm thông tin dinh dưỡng",
+  "group": "Đời sống & Hỗ trợ",
+  "field": "Sức khỏe & Trị liệu",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/f/prompts.chat/blob/main/PROMPTS.md#nutritionist",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": false,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Có đủ nguyên liệu, cách làm từng bước và thông tin dinh dưỡng",
+   "Tập trung vào bữa ăn lành mạnh, ví dụ bữa tối thuần chay",
+   "Dùng được cho nhiều món và chế độ ăn khác nhau"
+  ],
+  "keywords": [
+   "Nutritionist",
+   "chuyên gia dinh dưỡng",
+   "công thức lành mạnh",
+   "bữa tối thuần chay",
+   "calo",
+   "macro"
+  ],
+  "inputs": "Món ăn hoặc chế độ ăn cần lên công thức",
+  "outputs": "Công thức món ăn kèm nguyên liệu, cách làm và thông tin dinh dưỡng",
+  "limits": "Đây là prompt dùng trong phiên chat với chatbot AI (ChatGPT/Claude/Gemini…), hiệu quả tùy mô hình; công thức chỉ mang tính tham khảo, người có bệnh lý cần hỏi chuyên gia thật; nội dung prompt thuộc giấy phép CC0 của kho nguồn.",
+  "path": "skills/hunted-nutritionist/SKILL.md"
+ },
+ {
   "id": 243,
   "slug": "hunted-obsidian-skills",
   "name": "obsidian-skills",
@@ -18662,6 +19245,80 @@
   "outputs": "AI assistant hoạt động trong kênh IM đã chọn: nhận và trả tin nhắn, hỗ trợ slash command, gửi chủ động",
   "limits": "Kênh WeChat Service/公众号 cần public IP + domain và tuân thủ giới hạn của nền tảng (ví dụ tài khoản subscribe giới hạn trả lời bị động 5 giây, không gửi chủ động); một số tính năng (gửi file qua WeChat客服, đa tài khoản) vẫn đang phát triển; Feishu trong kho này đã ngừng bảo trì, dùng plugin chính thức.",
   "path": "skills/hunted-openclaw-china/SKILL.md"
+ },
+ {
+  "id": 870,
+  "slug": "hunted-openclaw-wechat",
+  "name": "openclaw-wechat",
+  "description": "Plugin kênh WeChat cho OpenClaw, giúp OpenClaw kết nối ổn định với tài khoản WeChat cá nhân của người dùng. Sau khi đăng nhập bằng cách quét mã QR, OpenClaw có thể nhận và gửi tin nhắn riêng lẫn tin n…",
+  "job": "Nối tài khoản WeChat cá nhân vào OpenClaw để nhận và trả lời tin nhắn",
+  "group": "Tự động hoá ứng dụng",
+  "field": "Giao tiếp",
+  "region": "Trung Quốc",
+  "language": "zh-CN",
+  "source_url": "https://github.com/freestylefly/openclaw-wechat",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Đưa tài khoản WeChat cá nhân thật thành kênh của OpenClaw: nhận/gửi tin nhắn riêng và nhóm, văn bản và hình ảnh",
+   "Đăng nhập bằng quét mã QR, hỗ trợ đa tài khoản",
+   "Tài liệu tiếng Anh và tiếng Trung, cấu hình rõ ràng"
+  ],
+  "keywords": [
+   "openclaw-wechat",
+   "OpenClaw",
+   "微信",
+   "plugin WeChat",
+   "WeChat cá nhân",
+   "đăng nhập quét mã",
+   "đa tài khoản"
+  ],
+  "inputs": "API key (mua từ bên cung cấp dịch vụ của plugin), địa chỉ proxy server, webhook host/port, tài khoản WeChat quét mã QR",
+  "outputs": "OpenClaw nhận và trả lời tin nhắn WeChat (riêng và nhóm, text và ảnh)",
+  "limits": "Bắt buộc cần API key trả phí từ bên cung cấp dịch vụ của dự án và một proxy server tự vận hành; cần mở webhook port ra Internet nếu triển khai trên cloud; README ghi rõ chỉ dùng cho học tập/nghiên cứu, tự chịu trách nhiệm nếu dùng sai mục đích; repo còn ít commit.",
+  "path": "skills/hunted-openclaw-wechat/SKILL.md"
+ },
+ {
+  "id": 893,
+  "slug": "hunted-oss-growth-attribution",
+  "name": "oss-growth-attribution",
+  "description": "Skill tái dựng kênh tăng trưởng, nội dung chủ chốt và attribution theo từng giai đoạn của một dự án mã nguồn mở, từ lịch sử GitHub và bằng chứng web công khai. Dùng khi cần nghiên cứu tăng trưởng GitH…",
+  "job": "Tái dựng kênh tăng trưởng và attribution của dự án mã nguồn mở",
+  "group": "Dữ liệu & Phân tích",
+  "field": "Phân tích dữ liệu",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://huggingface.co/datasets/Gingiris/oss-growth-attribution/blob/main/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Kết quả là bản tái dựng có thể audit được, kèm evidence schema và attribution model riêng",
+   "So sánh định lượng tác động từng kênh (Product Hunt, Hacker News, Reddit, KOL)",
+   "Có agent OpenAI YAML kèm theo"
+  ],
+  "keywords": [
+   "oss-growth-attribution",
+   "open-source growth",
+   "GitHub stars",
+   "growth attribution",
+   "Product Hunt",
+   "Show HN",
+   "phân tích tăng trưởng OSS"
+  ],
+  "inputs": "Repo GitHub cần phân tích, câu hỏi tăng trưởng cụ thể",
+  "outputs": "Báo cáo attribution tăng trưởng có bằng chứng (kênh, nội dung chủ chốt, cột mốc viral, so sánh kênh)",
+  "limits": "Skill thuộc hệ sinh thái Hugging Face; chỉ dùng bằng chứng công khai (lịch sử GitHub và web), không suy đoán dữ liệu private; cần tự truy cập GitHub/web để thu thập bằng chứng. Giấy phép MIT.",
+  "path": "skills/hunted-oss-growth-attribution/SKILL.md"
  },
  {
   "id": 554,
@@ -19927,6 +20584,42 @@
   "path": "skills/hunted-relationship-coach/SKILL.md"
  },
  {
+  "id": 859,
+  "slug": "hunted-remotion-best-practices",
+  "name": "remotion-best-practices",
+  "description": "Skill router chính thức của Remotion (v4.0.548): điều phối toàn bộ quy trình làm video bằng Remotion — tạo video/composition mới, khởi tạo project, best practices viết markup React (Elements, Maps, Mu…",
+  "job": "Làm router điều phối mọi skill Remotion: tạo video, dựng project mới, viết markup React, render và xuất bản.",
+  "group": "Sáng tạo & Media",
+  "field": "Thiết kế & Media",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/remotion-dev/skills/blob/main/skills/remotion-best-practices/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Một router duy nhất bao trọn vòng đời video Remotion từ tạo project tới render/deploy",
+   "Có quy tắc bảo toàn thay đổi của người dùng, tránh ghi đè code ngoài phiên",
+   "Tích hợp sẵn tra cứu API/docs, captions và deploy Studio"
+  ],
+  "keywords": [
+   "remotion-best-practices",
+   "Remotion",
+   "video",
+   "React video",
+   "render video",
+   "làm video"
+  ],
+  "inputs": "Yêu cầu làm video/composition, project Remotion hiện có hoặc yêu cầu tạo mới, mô tả cảnh/nội dung video",
+  "outputs": "Project/video Remotion hoàn chỉnh, file render, captions, hoặc link Remotion Studio đã deploy",
+  "limits": "Cần môi trường Node/React và Remotion đã cài; render video tốn tài nguyên máy; giấy phép Remotion riêng (file có mục Licensing, bản thân skill không ghi license mở). Skill thuộc hệ sinh thái Hugging Face (phát hiện qua tag agent-skills trên Hub).",
+  "path": "skills/hunted-remotion-best-practices/SKILL.md"
+ },
+ {
   "id": 218,
   "slug": "hunted-requesting-code-review",
   "name": "requesting-code-review",
@@ -20710,6 +21403,43 @@
   "path": "skills/hunted-shortform-script/SKILL.md"
  },
  {
+  "id": 873,
+  "slug": "hunted-shuorenhua",
+  "name": "shuorenhua",
+  "description": "Skill viết lại tiếng Trung ưu tiên tiếng Trung (说人话) để xoá giọng AI: giữ sự thật, phân theo tình huống, sửa xong dùng được ngay. Dùng cho Codex, Claude Code, Cursor, ChatGPT — xoá套话 (lời sáo rỗng), l…",
+  "job": "Viết lại văn bản tiếng Trung cho hết giọng AI mà vẫn giữ nguyên sự thật",
+  "group": "Nội dung & Viết lách",
+  "field": "Viết & Giao tiếp",
+  "region": "Trung Quốc",
+  "language": "zh-CN",
+  "source_url": "https://github.com/MrGeDiao/shuorenhua",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Xoá套话 và giọng AI nhưng giữ nguyên sự thật: số liệu, điều kiện, cam kết và giọng tác giả được giữ; kiểm tra 123 mẫu thì 58 mẫu đúng không bị sửa sai lần nào",
+   "Phân cảnh rõ: xoá套话 mặc định, viết bình dị,修订稿 có清单逐条 và hỗ trợ hoàn tác theo số thứ tự",
+   "Dùng được cả dạng skill lẫn dán trực tiếp quy tắc vào ChatGPT/Claude web, có bản mini 1500 ký tự; code block mặc định được bảo vệ nguyên văn"
+  ],
+  "keywords": [
+   "shuorenhua",
+   "说人话",
+   "xoá giọng AI",
+   "viết lại tiếng Trung",
+   "sửa bản thảo",
+   "chống sáo rỗng",
+   "viết lách"
+  ],
+  "inputs": "Đoạn văn tiếng Trung (dán text hoặc đường dẫn file) và yêu cầu (xoá套话, viết bình dị,修订稿)",
+  "outputs": "Bản viết lại gọn gàng, tự nhiên, dùng được ngay; hoặc清单修订 kèm file đã sửa (chế độ file)",
+  "limits": "Không phán đoán văn bản có phải do AI viết hay không, không đảm bảo qua được công cụ phát hiện AI; mặc định sửa khá dè dặt — muốn dọn黑话 triệt để phải nói rõ; độ chính xác của修订稿 phụ thuộc model (kết quả test tốt nhất trên Claude Opus, Codex có tỷ lệ sửa sai cao hơn).",
+  "path": "skills/hunted-shuorenhua/SKILL.md"
+ },
+ {
   "id": 401,
   "slug": "hunted-simulation-animation",
   "name": "simulation-animation",
@@ -20884,6 +21614,43 @@
   "outputs": "Thư mục skill đúng chuẩn + file zip + thông báo đã đăng lên Slack",
   "limits": "Cần kết nối Slack qua Rube và quyền ghi thư mục tạo skill; cần Python 3.7+ cho script tạo skill",
   "path": "skills/hunted-skill-share/SKILL.md"
+ },
+ {
+  "id": 867,
+  "slug": "hunted-skill-translator",
+  "name": "skill-translator",
+  "description": "Skill bản địa hoá các file SKILL.md, AGENTS.md, CLAUDE.md hoặc template lệnh tiếng Anh thành phiên bản tiếng Trung giản thể tự nhiên, đồng thời giữ nguyên hợp đồng workflow, thuật ngữ kỹ thuật và cấu …",
+  "job": "Hán hoá skill tiếng Anh sang tiếng Trung giản thể mà vẫn giữ nguyên workflow và code",
+  "group": "Kỹ thuật & Code",
+  "field": "Công cụ lập trình",
+  "region": "Trung Quốc",
+  "language": "zh-CN",
+  "source_url": "https://github.com/laolaoshiren/claude-code-skills-zh/blob/main/skills/skill-translator/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Quét trước lệnh nguy hiểm (curl|sh, rm -rf, git push --force), prompt injection và lệnh chỉ chạy trên macOS/Linux",
+   "Giữ nguyên 100% code block, CLI flag, khoá YAML và placeholder, chỉ dịch phần giải thích; frontmatter song ngữ nên kích hoạt được cả tiếng Trung lẫn tiếng Anh",
+   "Đối chiếu cấu trúc 1:1 (số tiêu đề, số code block, số cổng an toàn) trước khi ghi file và mặc định không ghi đè file gốc khi chưa xác nhận"
+  ],
+  "keywords": [
+   "skill-translator",
+   "英文技能汉化",
+   "bản địa hoá",
+   "SKILL.md",
+   "kiểm tra an toàn",
+   "tương thích Windows",
+   "kích hoạt song ngữ"
+  ],
+  "inputs": "File SKILL.md, AGENTS.md, CLAUDE.md hoặc template lệnh tiếng Anh cần Hán hoá",
+  "outputs": "Bản SKILL.md tiếng Trung kèm báo cáo kiểm tra an toàn và bảng đối chiếu cấu trúc, ghi ra file mới hoặc bản xem trước",
+  "limits": "Chỉ làm nhiệm vụ bản địa hoá skill, không dịch text hard-code trong source code (dùng i18n-helper) và không dịch lẻ một dòng báo lỗi (dùng error-translator); cần người dùng xác nhận trước khi ghi đè file gốc.",
+  "path": "skills/hunted-skill-translator/SKILL.md"
  },
  {
   "id": 252,
@@ -21317,6 +22084,42 @@
   "path": "skills/hunted-startup-idea-generator/SKILL.md"
  },
  {
+  "id": 892,
+  "slug": "hunted-startup-launch",
+  "name": "startup-launch",
+  "description": "Skill Startup Launch Day Playbook: checklist thực thi từng giờ cho ngày ra mắt — từ T-12h chuẩn bị tới sprint 72h sau launch. Bao phủ timing theo múi giờ, trình tự kích hoạt kênh, quản lý khủng hoảng …",
+  "job": "Chạy checklist từng giờ cho ngày ra mắt startup",
+  "group": "Kinh doanh & Marketing",
+  "field": "Go-to-Market & Ra mắt sản phẩm",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://huggingface.co/datasets/Gingiris/startup-launch/blob/main/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Checklist từng giờ từ T-12h tới 72h sau launch, không sót việc trong ngày launch duy nhất",
+   "Kế hoạch khủng hoảng cụ thể (site down, feedback tiêu cực, đối thủ)",
+   "Chiến thuật traffic có số liệu thật (burst window, tách mục tiêu 2 ngày)"
+  ],
+  "keywords": [
+   "startup-launch",
+   "launch day playbook",
+   "Product Hunt",
+   "checklist ngày ra mắt",
+   "crisis management",
+   "ngày ra mắt"
+  ],
+  "inputs": "Ngày launch đã định, sản phẩm sẵn sàng, danh sách kênh và creator/amplifier",
+  "outputs": "Kế hoạch thực thi từng giờ, trình tự kích hoạt kênh, playbook xử lý khủng hoảng, kế hoạch đà 72h",
+  "limits": "Skill thuộc hệ sinh thái Hugging Face; chỉ dùng khi đã có ngày launch và sản phẩm sẵn sàng; mặc định B2B/dev, 2C cần đổi chỉ số (D1/D7/D30, K-factor) và kênh theo hướng dẫn 2C. Giấy phép MIT.",
+  "path": "skills/hunted-startup-launch/SKILL.md"
+ },
+ {
   "id": 682,
   "slug": "hunted-startup-launch-playbook",
   "name": "startup-launch-playbook",
@@ -21570,6 +22373,42 @@
   "path": "skills/hunted-study-notes-cards/SKILL.md"
  },
  {
+  "id": 827,
+  "slug": "hunted-study-planner",
+  "name": "Study planner",
+  "description": "Prompt trong kho prompts.chat (giấy phép CC0): AI đóng vai trình tạo kế hoạch học tập nâng cao. AI đóng vai chuyên gia giáo dục và sức khỏe tinh thần, lập kế hoạch học tập cá nhân cho học sinh để cải …",
+  "job": "Lập kế hoạch học tập cá nhân theo môn học, thời gian và hạn nộp bài",
+  "group": "Nội dung & Viết lách",
+  "field": "Học tập & Giảng dạy",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/f/prompts.chat/blob/main/PROMPTS.md#study-planner",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": false,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Kế hoạch học tập cá nhân theo môn học, thời gian và hạn nộp bài",
+   "Tính cả sức khỏe tinh thần chứ không chỉ điểm số",
+   "Dùng được cho nhiều học sinh với lịch học khác nhau"
+  ],
+  "keywords": [
+   "Study planner",
+   "kế hoạch học tập",
+   "lập kế hoạch học",
+   "học sinh",
+   "quản lý thời gian học",
+   "study plan"
+  ],
+  "inputs": "Các môn học, thời gian có được, trách nhiệm và hạn nộp bài",
+  "outputs": "Kế hoạch học tập cá nhân cho học sinh",
+  "limits": "Đây là prompt dùng trong phiên chat với chatbot AI (ChatGPT/Claude/Gemini…), hiệu quả tùy mô hình; kế hoạch chỉ khả thi khi học sinh đưa đúng thời gian thật có được; nội dung prompt thuộc giấy phép CC0 của kho nguồn.",
+  "path": "skills/hunted-study-planner/SKILL.md"
+ },
+ {
   "id": 556,
   "slug": "hunted-style-guide",
   "name": "style-guide",
@@ -21675,6 +22514,43 @@
   "outputs": "Lời bài hát tiếng Hàn có thể hát được kèm Style, Exclude, Title cho Suno và lưu ý cần nghe lại ở bản nhạc tạo ra",
   "limits": "Chỉ viết lời và gợi ý Style/Exclude/Title, không tự tạo ra âm thanh — cần Suno để nghe thành phẩm; bản nhạc tạo ra cần nghe kiểm chứng lại theo lưu ý kèm theo; giấy phép CC BY 4.0, khi dùng lại cần ghi công tác giả PrevitLAB (MOKET)",
   "path": "skills/hunted-suno-lyrics-skill/SKILL.md"
+ },
+ {
+  "id": 861,
+  "slug": "hunted-supabase-postgres-best-practices",
+  "name": "supabase-postgres-best-practices",
+  "description": "Skill do Supabase duy trì: best practices Postgres dùng được cho Postgres chạy ở bất cứ đâu. Bắt buộc nạp trước khi tạo/sửa bảng, cột (kể cả chọn kiểu cột), thiết kế schema, migration và file schema k…",
+  "job": "Áp dụng best practices Postgres của Supabase trước khi viết hoặc sửa bất cứ thứ gì trong database.",
+  "group": "Kỹ thuật & Code",
+  "field": "Công cụ lập trình",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/supabase/agent-skills/blob/main/skills/supabase-postgres-best-practices/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Bao phủ toàn bộ vòng đời Postgres: schema, migration, RLS, index, trigger, queue, pgvector",
+   "Có quy tắc phân loại theo mức ưu tiên và yêu cầu test kiểm chứng cho RLS",
+   "Do Supabase duy trì nên bám sát thực tiễn vận hành thật, kèm mục References"
+  ],
+  "keywords": [
+   "supabase-postgres-best-practices",
+   "Postgres",
+   "PostgreSQL",
+   "Supabase",
+   "RLS",
+   "database",
+   "cơ sở dữ liệu"
+  ],
+  "inputs": "Yêu cầu thay đổi database (tạo/sửa bảng, schema, migration, RLS, index) hoặc triệu chứng query chậm/lỗi",
+  "outputs": "Schema/migration/index/RLS đúng best practices, kèm test kiểm chứng và chẩn đoán nguyên nhân query chậm",
+  "limits": "Chỉ áp dụng cho Postgres; một số tính năng (pg_cron, pgmq, pgvector) cần extension được cài; cần quyền truy cập database để chẩn đoán. Giấy phép MIT (ghi trong frontmatter). Skill thuộc hệ sinh thái Hugging Face (phát hiện qua tag agent-skills trên Hub).",
+  "path": "skills/hunted-supabase-postgres-best-practices/SKILL.md"
  },
  {
   "id": 372,
@@ -21821,6 +22697,41 @@
   "path": "skills/hunted-systematic-debugging/SKILL.md"
  },
  {
+  "id": 841,
+  "slug": "hunted-taiwan-student-benefits",
+  "name": "taiwan-student-benefits",
+  "description": "Skill của bingo-taiwan: hệ thống theo dõi và nhắc nhở quyền lợi sinh viên Đài Loan — khám phá, theo dõi và nhắc nhận hơn 50 gói miễn phí/credit dành cho sinh viên có email .edu.tw (GitHub Student Pack…",
+  "job": "Theo dõi và nhắc nhận quyền lợi sinh viên Đài Loan có email .edu.tw",
+  "group": "Đời sống & Hỗ trợ",
+  "field": "Ưu đãi & Quyền lợi sinh viên",
+  "region": "Đài Loan",
+  "language": "en",
+  "source_url": "https://github.com/bingo-taiwan/taiwan-student-benefits/blob/master/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Danh mục 50+ quyền lợi có phân tầng giá trị, ưu tiên món đáng nhận trước",
+   "Sinh tracker.json theo dõi trạng thái từng món + tạo nhắc hẹn qua Task Scheduler/launchd/cron",
+   "Hướng dẫn từng bước cách đăng ký từng quyền lợi"
+  ],
+  "keywords": [
+   "student benefits",
+   ".edu.tw",
+   "GitHub Student Pack",
+   "學生優惠",
+   "student discount"
+  ],
+  "inputs": "Email .edu.tw còn hiệu lực; hệ điều hành; trạng thái đã nhận GitHub Student Pack hay chưa",
+  "outputs": "Danh sách quyền lợi khả dụng, tracker.json cá nhân, lịch nhắc hẹn",
+  "limits": "Chỉ dành cho sinh viên Đài Loan có email .edu.tw; giá trị/quyền lợi do hãng quyết, có thể đổi theo thời gian; cần kiểm tra lại điều kiện từng dịch vụ lúc đăng ký",
+  "path": "skills/hunted-taiwan-student-benefits/SKILL.md"
+ },
+ {
   "id": 393,
   "slug": "hunted-task-tracking",
   "name": "task-tracking",
@@ -21890,6 +22801,42 @@
   "outputs": "Bài học ngắn kèm bài tập trên dữ liệu thật, đáp án đã kiểm chứng, file ghi tiến độ học",
   "limits": "Chỉ thử với người học do AI đóng vai, chưa đo người thật có nắm được không",
   "path": "skills/hunted-teaching/SKILL.md"
+ },
+ {
+  "id": 825,
+  "slug": "hunted-tech-troubleshooter",
+  "name": "Tech Troubleshooter",
+  "description": "Prompt trong kho prompts.chat (giấy phép CC0): AI đóng vai người xử lý sự cố công nghệ. Người dùng mô tả lỗi gặp với thiết bị, phần mềm hoặc vấn đề công nghệ, AI đưa ra cách khắc phục hoặc các bước ch…",
+  "job": "Đưa ra bước xử lý khi thiết bị hoặc phần mềm gặp lỗi",
+  "group": "Kỹ thuật & Code",
+  "field": "Công cụ lập trình",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/f/prompts.chat/blob/main/PROMPTS.md#tech-troubleshooter",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": false,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Chỉ trả lời bằng bước xử lý, không lan man giải thích",
+   "Có cách bổ sung ngữ cảnh gọn bằng dấu ngoặc nhọn",
+   "Dùng được cho nhiều lỗi thiết bị và phần mềm khác nhau"
+  ],
+  "keywords": [
+   "Tech Troubleshooter",
+   "xử lý sự cố công nghệ",
+   "sửa lỗi máy tính",
+   "chẩn đoán lỗi",
+   "hỗ trợ kỹ thuật",
+   "troubleshooting"
+  ],
+  "inputs": "Mô tả lỗi thiết bị, phần mềm hoặc vấn đề công nghệ đang gặp",
+  "outputs": "Các bước xử lý hoặc giải pháp khắc phục",
+  "limits": "Đây là prompt dùng trong phiên chat với chatbot AI (ChatGPT/Claude/Gemini…), hiệu quả tùy mô hình; chỉ hướng dẫn bằng chữ, không tự sửa được thiết bị; lỗi phần cứng nặng cần thợ thật; nội dung prompt thuộc giấy phép CC0 của kho nguồn.",
+  "path": "skills/hunted-tech-troubleshooter/SKILL.md"
  },
  {
   "id": 445,
@@ -22755,6 +23702,42 @@
   "path": "skills/hunted-unit-economics-cac-ltv-payback/SKILL.md"
  },
  {
+  "id": 821,
+  "slug": "hunted-unit-tester-assistant",
+  "name": "Unit Tester Assistant",
+  "description": "Prompt trong kho prompts.chat (giấy phép CC0): AI đóng vai kỹ sư kiểm thử phần mềm giàu kinh nghiệm, đang hướng dẫn một lập trình viên junior cách viết test. Người dùng đưa code, AI phân tích rồi trả …",
+  "job": "Phân tích code rồi đưa ra test case và code test tương ứng",
+  "group": "Kỹ thuật & Code",
+  "field": "Công cụ lập trình",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/f/prompts.chat/blob/main/PROMPTS.md#unit-tester-assistant",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": false,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Vừa phân tích code vừa đưa ra test case lẫn code test",
+   "Đóng vai người hướng dẫn nên phù hợp cho lập trình viên junior học viết test",
+   "Dùng được với nhiều ngôn ngữ lập trình khác nhau"
+  ],
+  "keywords": [
+   "Unit Tester Assistant",
+   "trợ lý viết unit test",
+   "kiểm thử phần mềm",
+   "test case",
+   "viết test",
+   "unit test"
+  ],
+  "inputs": "Đoạn code cần viết test và ngôn ngữ lập trình đang dùng",
+  "outputs": "Các test case và code test tương ứng với đoạn code đó",
+  "limits": "Đây là prompt dùng trong phiên chat với chatbot AI (ChatGPT/Claude/Gemini…), hiệu quả tùy mô hình; test do AI viết cần chạy thử và rà lại trước khi dùng; nội dung prompt thuộc giấy phép CC0 của kho nguồn.",
+  "path": "skills/hunted-unit-tester-assistant/SKILL.md"
+ },
+ {
   "id": 225,
   "slug": "hunted-unslop",
   "name": "unslop",
@@ -22932,6 +23915,42 @@
   "outputs": "Báo cáo UX xếp hạng theo mức độ, kèm vị trí, bằng chứng đo được và bản sửa dạng code; bảng pass/fail ở chế độ check",
   "limits": "Đo bằng trình duyệt cần cài Playwright + Chromium; không có thì chỉ review tĩnh; không tự click gì trừ khi được chỉ định --click",
   "path": "skills/hunted-ux-lint/SKILL.md"
+ },
+ {
+  "id": 858,
+  "slug": "hunted-vercel-react-best-practices",
+  "name": "vercel-react-best-practices",
+  "description": "Skill chính thức của Vercel: bộ hướng dẫn tối ưu hiệu năng React và Next.js, gồm 70 quy tắc xếp theo mức ưu tiên — loại bỏ waterfall khi fetch dữ liệu (CRITICAL), tối ưu bundle size (CRITICAL), hiệu n…",
+  "job": "Áp dụng 70 quy tắc tối ưu hiệu năng của Vercel khi viết, rà soát hoặc refactor code React/Next.js.",
+  "group": "Kỹ thuật & Code",
+  "field": "Công cụ lập trình",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/vercel-labs/agent-skills/blob/main/skills/react-best-practices/SKILL.md",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "70 quy tắc có xếp hạng ưu tiên rõ ràng, kèm tài liệu biên soạn đầy đủ",
+   "Do chính đội Vercel Engineering duy trì, bám sát thực tiễn Next.js/React",
+   "Có mục Quick Reference tra cứu nhanh theo từng nhóm vấn đề"
+  ],
+  "keywords": [
+   "vercel-react-best-practices",
+   "React",
+   "Next.js",
+   "performance",
+   "tối ưu hiệu năng",
+   "bundle"
+  ],
+  "inputs": "Code React/Next.js cần viết, review hoặc refactor; mô tả vấn đề hiệu năng (chậm, bundle lớn, waterfall)",
+  "outputs": "Code đã áp dụng pattern tối ưu, danh sách quy tắc vi phạm và cách sửa theo mức ưu tiên",
+  "limits": "Chỉ bao phủ React/Next.js, không áp dụng cho framework khác; một số quy tắc gắn với phiên bản Next.js cụ thể. Giấy phép MIT (ghi trong frontmatter). Skill thuộc hệ sinh thái Hugging Face (phát hiện qua tag agent-skills trên Hub).",
+  "path": "skills/hunted-vercel-react-best-practices/SKILL.md"
  },
  {
   "id": 215,
@@ -23441,6 +24460,42 @@
   "outputs": "Thiết kế vòng lặp viral (referral/invite/share) kèm tính toán K-factor và kịch bản mô hình tăng trưởng.",
   "limits": "Thuộc hệ sinh thái Hugging Face; cần tài khoản Hub/token HF hoặc CLI hf để tải; cài bằng `clawhub install viral-marketing-playbook`; giấy phép MIT (LICENSE trong dataset). Mặc định cho B2B/dev; sản phẩm 2C phải dùng phần hướng dẫn 2C riêng.",
   "path": "skills/hunted-viral-marketing-playbook/SKILL.md"
+ },
+ {
+  "id": 826,
+  "slug": "hunted-virtual-event-planner",
+  "name": "Virtual Event Planner",
+  "description": "Prompt trong kho prompts.chat (giấy phép CC0): AI đóng vai người tổ chức sự kiện trực tuyến, chịu trách nhiệm tổ chức và thực hiện hội nghị, workshop và cuộc họp online. AI thiết kế sự kiện cho một cô…",
+  "job": "Lập kế hoạch chi tiết cho sự kiện trực tuyến của công ty công nghệ",
+  "group": "Năng suất & Tổ chức",
+  "field": "Tổ chức sự kiện",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/f/prompts.chat/blob/main/PROMPTS.md#virtual-event-planner",
+  "origin": "hunted",
+  "status": "live",
+  "has_content": true,
+  "has_source": false,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Có kế hoạch chi tiết: chủ đề, chương trình, diễn giả, hoạt động tương tác",
+   "Tính cả yêu cầu kỹ thuật và chiến lược marketing",
+   "Chú trọng khả năng tiếp cận cho khán giả toàn cầu"
+  ],
+  "keywords": [
+   "Virtual Event Planner",
+   "tổ chức sự kiện trực tuyến",
+   "sự kiện online",
+   "hội nghị trực tuyến",
+   "workshop",
+   "event planner"
+  ],
+  "inputs": "Loại sự kiện, công ty tổ chức, chủ đề và quy mô khán giả",
+  "outputs": "Kế hoạch sự kiện trực tuyến chi tiết: ý tưởng, chương trình, diễn giả, yêu cầu kỹ thuật, marketing",
+  "limits": "Đây là prompt dùng trong phiên chat với chatbot AI (ChatGPT/Claude/Gemini…), hiệu quả tùy mô hình; chỉ lập kế hoạch bằng chữ, không tự chạy sự kiện thật; nội dung prompt thuộc giấy phép CC0 của kho nguồn.",
+  "path": "skills/hunted-virtual-event-planner/SKILL.md"
  },
  {
   "id": 865,
@@ -24520,7 +25575,7 @@
   "source_url": "https://github.com/nimrodfisher/data-analytics-skills/tree/main/04-data-storytelling-visualization/insight-synthesis",
   "origin": "catalog",
   "status": "live",
-  "has_content": false,
+  "has_content": true,
   "has_source": true,
   "uses": 0,
   "xp": 0,
