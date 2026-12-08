@@ -11,7 +11,7 @@ origin: "catalog"
 market_id: 105
 vault_id: 10
 status: live
-has_content: false
+has_content: true
 ---
 
 # Insight Synthesis
@@ -51,5 +51,5 @@ https://github.com/nimrodfisher/data-analytics-skills/tree/main/04-data-storytel
 
 ## Ghi chú
 
-- Tình trạng link: Kiểm tra 07/12/2026: link nguồn mở được.
-- Kho Lưu Trữ chưa có nội dung gốc đầy đủ cho skill này (chỉ có metadata).
+- Tình trạng link: Kiểm tra 08/12/2026: link nguồn mở được.
+- Nội dung gốc đầy đủ đã lưu trong Kho Lưu Trữ (2870 ký tự, kéo ngày 2026-12-08) — xem file source.md cùng thư mục.

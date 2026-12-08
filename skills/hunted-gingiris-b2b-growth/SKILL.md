@@ -52,5 +52,5 @@ https://huggingface.co/datasets/Gingiris/gingiris-skills/blob/main/skills/gingir
 
 ## Ghi chú
 
-- Tình trạng link: Kiểm tra 07/12/2026: link nguồn mở được.
+- Tình trạng link: Kiểm tra 08/12/2026: link nguồn mở được.
 - Kho Lưu Trữ chưa có nội dung gốc đầy đủ cho skill này (chỉ có metadata).
