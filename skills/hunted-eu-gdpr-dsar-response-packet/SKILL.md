@@ -52,5 +52,5 @@ https://huggingface.co/datasets/dislove/calegal/resolve/main/plugins/eu-privacy/
 
 ## Ghi chú
 
-- Tình trạng link: Kiểm tra 08/12/2026: link nguồn mở được.
+- Tình trạng link: Kiểm tra 09/12/2026: link nguồn mở được.
 - Nội dung gốc đầy đủ đã lưu trong Kho Lưu Trữ (15836 ký tự, kéo ngày 2026-12-02) — xem file source.md cùng thư mục.

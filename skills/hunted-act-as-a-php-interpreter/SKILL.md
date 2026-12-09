@@ -52,5 +52,5 @@ https://github.com/f/prompts.chat/blob/main/PROMPTS.md#php-interpreter
 
 ## Ghi chú
 
-- Tình trạng link: Kiểm tra 08/12/2026: link nguồn mở được.
+- Tình trạng link: Kiểm tra 09/12/2026: link nguồn mở được.
 - Nội dung gốc đầy đủ đã lưu trong Kho Lưu Trữ (584 ký tự, kéo ngày 2026-12-04) — xem file source.md cùng thư mục.
