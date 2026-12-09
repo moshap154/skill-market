@@ -1,31 +1,15 @@
 {
- "generated_at": "2026-12-08 10:32:16 +07",
- "exported_at": "2026-12-08 10:32:16 +07",
- "live": 807,
- "archived": 88,
+ "generated_at": "2026-12-09 10:34:11 +07",
+ "exported_at": "2026-12-09 10:34:11 +07",
+ "live": 806,
+ "archived": 89,
  "total": 895,
  "groups": 13,
- "skills_in_json": 876,
- "held_for_content": 19,
+ "skills_in_json": 892,
+ "held_for_content": 3,
  "held_slugs": [
-  "hunted-act-as-a-business-coach",
-  "hunted-act-as-a-first-time-manager-one-on-one-coach",
-  "hunted-act-as-a-health-recovery-and-weight-loss-specialist",
   "hunted-act-as-a-job-application-reviewer",
-  "hunted-act-as-a-patient-non-technical-android-studio-guide",
-  "hunted-act-as-a-performance-marketer",
   "hunted-act-as-a-product-manager",
-  "hunted-act-as-a-senior-codebase-auditor-tech-debt-refactorer",
-  "hunted-act-as-a-senior-research-paper-evaluator",
-  "hunted-act-as-a-take-home-coding-assignment-reviewer",
-  "hunted-act-as-an-electron-frontend-developer",
-  "hunted-act-as-an-etsy-niche-product-researcher",
-  "hunted-act-as-an-ftth-telecommunications-expert",
-  "hunted-douyin-upload-mcp-skill",
-  "hunted-gr-backlinks",
-  "hunted-luopan",
-  "hunted-niubiskill",
-  "hunted-relic-soul-chip",
-  "hunted-tw-price-compare"
+  "hunted-act-as-a-take-home-coding-assignment-reviewer"
  ]
 }
