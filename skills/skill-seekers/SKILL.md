@@ -51,5 +51,5 @@ https://github.com/yusufkaraaslan/Skill_Seekers
 
 ## Ghi chú
 
-- Tình trạng link: Kiểm tra 09/12/2026: link nguồn mở được.
+- Tình trạng link: Kiểm tra 10/12/2026: link nguồn mở được.
 - Nội dung gốc đầy đủ đã lưu trong Kho Lưu Trữ (20721 ký tự, kéo ngày 2026-11-19) — xem file source.md cùng thư mục.
