@@ -1,15 +1,11 @@
 {
- "generated_at": "2026-12-09 10:34:11 +07",
- "exported_at": "2026-12-09 10:34:11 +07",
+ "generated_at": "2026-12-10 10:33:14 +07",
+ "exported_at": "2026-12-10 10:33:14 +07",
  "live": 806,
  "archived": 89,
  "total": 895,
  "groups": 13,
- "skills_in_json": 892,
- "held_for_content": 3,
- "held_slugs": [
-  "hunted-act-as-a-job-application-reviewer",
-  "hunted-act-as-a-product-manager",
-  "hunted-act-as-a-take-home-coding-assignment-reviewer"
- ]
+ "skills_in_json": 895,
+ "held_for_content": 0,
+ "held_slugs": []
 }
