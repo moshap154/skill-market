@@ -51,5 +51,5 @@ https://github.com/sanjay3290/ai-skills/tree/main/skills
 
 ## Ghi chú
 
-- Tình trạng link: Kiểm tra 09/12/2026: link nguồn mở được.
+- Tình trạng link: Kiểm tra 10/12/2026: link nguồn mở được.
 - Kho Lưu Trữ chưa có nội dung gốc đầy đủ cho skill này (chỉ có metadata).
