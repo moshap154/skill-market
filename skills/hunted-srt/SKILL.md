@@ -52,5 +52,5 @@ https://github.com/fredchu/srt-skill/blob/main/SKILL.md
 
 ## Ghi chú
 
-- Tình trạng link: Kiểm tra 10/12/2026: link nguồn mở được.
+- Tình trạng link: Kiểm tra 11/12/2026: link nguồn mở được.
 - Nội dung gốc đầy đủ đã lưu trong Kho Lưu Trữ (45251 ký tự, kéo ngày 2026-12-07) — xem file source.md cùng thư mục.
