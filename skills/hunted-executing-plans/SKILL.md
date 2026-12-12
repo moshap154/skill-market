@@ -52,5 +52,5 @@ https://github.com/obra/superpowers/blob/main/skills/executing-plans/SKILL.md
 
 ## Ghi chú
 
-- Tình trạng link: Kiểm tra 11/12/2026: link nguồn mở được.
+- Tình trạng link: Kiểm tra 12/12/2026: link nguồn mở được.
 - Nội dung gốc đầy đủ đã lưu trong Kho Lưu Trữ (18257 ký tự, kéo ngày 2026-11-19) — xem file source.md cùng thư mục.
