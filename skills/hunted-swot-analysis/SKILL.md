@@ -52,5 +52,5 @@ https://huggingface.co/datasets/deciqAI/knowledge-skills/resolve/main/swot-analy
 
 ## Ghi chú
 
-- Tình trạng link: Kiểm tra 11/12/2026: link nguồn mở được.
+- Tình trạng link: Kiểm tra 12/12/2026: link nguồn mở được.
 - Nội dung gốc đầy đủ đã lưu trong Kho Lưu Trữ (9728 ký tự, kéo ngày 2026-11-29) — xem file source.md cùng thư mục.
