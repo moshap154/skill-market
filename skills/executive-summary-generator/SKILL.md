@@ -51,5 +51,5 @@ https://github.com/nimrodfisher/data-analytics-skills/tree/main/04-data-storytel
 
 ## Ghi chú
 
-- Tình trạng link: Kiểm tra 13/12/2026: link nguồn mở được.
+- Tình trạng link: Kiểm tra 14/12/2026: Link nguồn trả mã 404. Lỗi liên tiếp 1 lần — cần kiểm tra lại.
 - Nội dung gốc đầy đủ đã lưu trong Kho Lưu Trữ (2793 ký tự, kéo ngày 2026-11-19) — xem file source.md cùng thư mục.
