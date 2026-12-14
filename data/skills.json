@@ -1423,6 +1423,44 @@
   "path": "skills/custom-event-planning/SKILL.md"
  },
  {
+  "id": 896,
+  "slug": "custom-fframes-dung-video-bang-code-rust-svg",
+  "name": "fframes — dựng video bằng code Rust/SVG",
+  "description": "Framework dựng video bằng code của dmtrKovalenko (MIT): mỗi khung hình là cây SVG do hàm Rust trả về qua macro svgr!, timeline khai báo trong code, preview thời gian thực, có sẵn skill cho agent. Đã c…",
+  "job": "Render video/motion graphics chương trình hoá bằng Rust + SVG, thay Remotion, hợp AI agent viết cảnh",
+  "group": "Sáng tạo & Media",
+  "field": "Video & Hoạt hình",
+  "region": "Toàn cầu",
+  "language": "vi",
+  "source_url": "https://github.com/dmtrKovalenko/fframes",
+  "origin": "custom",
+  "status": "live",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Timeline khai báo trong code, AI agent sửa cảnh dễ, vòng lặp trích khung PNG kiểm tra nhanh",
+   "Render thật trên VM không GPU (Vulkan phần mềm lavapipe): 900 khung 1080x1920 trong 100,7 giây",
+   "Chữ tiếng Việt có dấu hiển thị đúng khi nhúng Noto Sans vào media/"
+  ],
+  "keywords": [
+   "fframes",
+   "video",
+   "motion graphics",
+   "rust",
+   "svg",
+   "remotion",
+   "render",
+   "promo"
+  ],
+  "inputs": "Kịch bản cảnh, chữ/màu thương hiệu, font có dấu, nhạc nền tuỳ chọn",
+  "outputs": "File MP4 H.264 (dọc 1080x1920, ngang 1920x1080, vuông, UHD)",
+  "limits": "Build lần đầu trên VM mất 48 phút (biên dịch FFmpeg từ mã nguồn); VM không GPU phải cài mesa-vulkan-drivers cho lavapipe; Windows hỗ trợ yếu hơn Linux; tuyên bố nhanh hơn Remotion 30 lần là của tác giả, chưa kiểm chứng độc lập.",
+  "path": "skills/custom-fframes-dung-video-bang-code-rust-svg/SKILL.md"
+ },
+ {
   "id": 319,
   "slug": "custom-file-expenses",
   "name": "file-expenses",

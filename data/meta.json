@@ -1,13 +1,11 @@
 {
- "generated_at": "2026-12-14 10:29:48 +07",
- "exported_at": "2026-12-14 10:29:48 +07",
+ "generated_at": "2026-12-14 13:36:46 +07",
+ "exported_at": "2026-12-14 13:36:46 +07",
  "live": 807,
  "archived": 89,
  "total": 896,
  "groups": 13,
- "skills_in_json": 895,
- "held_for_content": 1,
- "held_slugs": [
-  "custom-fframes-dung-video-bang-code-rust-svg"
- ]
+ "skills_in_json": 896,
+ "held_for_content": 0,
+ "held_slugs": []
 }
