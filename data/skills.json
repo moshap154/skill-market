@@ -99,39 +99,6 @@
   "path": "skills/analysis-planning/SKILL.md"
  },
  {
-  "id": 98,
-  "slug": "analysis-qa-checklist",
-  "name": "Analysis QA Checklist",
-  "description": "Chạy một vòng kiểm tra tự động và thủ công lên bản phân tích trước khi bàn giao, để số sai bị bắt trước khi đến tay người xem.",
-  "job": "Kiểm tra chất lượng bản phân tích",
-  "group": "Dữ liệu & Phân tích",
-  "field": "Phân tích dữ liệu",
-  "region": "Toàn cầu",
-  "language": "en",
-  "source_url": "https://github.com/nimrodfisher/data-analytics-skills/tree/main/05-stakeholder-communication/analysis-qa-checklist",
-  "origin": "catalog",
-  "status": "live",
-  "has_content": true,
-  "has_source": true,
-  "uses": 0,
-  "xp": 0,
-  "rating": null,
-  "strengths": [
-   "Bắt số sai trước khi lãnh đạo thấy",
-   "Có checklist rà soát rõ ràng"
-  ],
-  "keywords": [
-   "qa",
-   "kiểm tra",
-   "phân tích",
-   "chất lượng"
-  ],
-  "inputs": "Bản phân tích sắp bàn giao",
-  "outputs": "Danh sách lỗi cần sửa",
-  "limits": "Không thay được dữ liệu gốc sai",
-  "path": "skills/analysis-qa-checklist/SKILL.md"
- },
- {
   "id": 56,
   "slug": "anydesign",
   "name": "anydesign",
@@ -824,39 +791,6 @@
   "outputs": "Bài viết hoàn chỉnh có trích dẫn",
   "limits": "Bài dài cần làm theo từng phần",
   "path": "skills/content-research-writer/SKILL.md"
- },
- {
-  "id": 95,
-  "slug": "context-packager",
-  "name": "Context Packager",
-  "description": "Gói tài liệu schema, phát hiện trước đó và các ràng buộc agent thật sự cần vào một gói ngữ cảnh vừa ngân sách token.",
-  "job": "Đóng gói ngữ cảnh cho agent",
-  "group": "Dữ liệu & Phân tích",
-  "field": "Phân tích dữ liệu",
-  "region": "Toàn cầu",
-  "language": "en",
-  "source_url": "https://github.com/nimrodfisher/data-analytics-skills/tree/main/06-workflow-optimization/context-packager",
-  "origin": "catalog",
-  "status": "live",
-  "has_content": true,
-  "has_source": true,
-  "uses": 0,
-  "xp": 0,
-  "rating": null,
-  "strengths": [
-   "Agent nắm đúng ngữ cảnh, ít hỏi lại",
-   "Kiểm soát được lượng token nạp vào"
-  ],
-  "keywords": [
-   "ngữ cảnh",
-   "context",
-   "token",
-   "agent"
-  ],
-  "inputs": "Tài liệu + ràng buộc của việc",
-  "outputs": "Gói ngữ cảnh gọn, đủ ý",
-  "limits": "Cần bạn xác định tài liệu nào là quan trọng",
-  "path": "skills/context-packager/SKILL.md"
  },
  {
   "id": 38,
@@ -3212,39 +3146,6 @@
   "outputs": "Danh sách lỗi + bản sửa",
   "limits": "Tập trung vào UI web",
   "path": "skills/emil-kowalski-skills/SKILL.md"
- },
- {
-  "id": 103,
-  "slug": "executive-summary-generator",
-  "name": "Executive Summary Generator",
-  "description": "Nén một bản phân tích đầy đủ thành bản brief một–hai trang, mở đầu bằng quyết định mà lãnh đạo thật sự cần đưa ra.",
-  "job": "Viết tóm tắt cho lãnh đạo",
-  "group": "Dữ liệu & Phân tích",
-  "field": "Phân tích dữ liệu",
-  "region": "Toàn cầu",
-  "language": "en",
-  "source_url": "https://github.com/nimrodfisher/data-analytics-skills/tree/main/04-data-storytelling-visualization/executive-summary-generator",
-  "origin": "catalog",
-  "status": "live",
-  "has_content": true,
-  "has_source": true,
-  "uses": 0,
-  "xp": 0,
-  "rating": null,
-  "strengths": [
-   "Lãnh đạo đọc 2 trang là nắm quyết định",
-   "Dẫn đầu bằng quyết định, không dẫn bằng số liệu"
-  ],
-  "keywords": [
-   "tóm tắt",
-   "lãnh đạo",
-   "brief",
-   "báo cáo"
-  ],
-  "inputs": "Bản phân tích đầy đủ",
-  "outputs": "Bản tóm tắt 1–2 trang",
-  "limits": "Chi tiết sâu vẫn phải xem bản gốc",
-  "path": "skills/executive-summary-generator/SKILL.md"
  },
  {
   "id": 52,
@@ -26248,39 +26149,6 @@
   "path": "skills/imported-video-shotcraft/SKILL.md"
  },
  {
-  "id": 105,
-  "slug": "insight-synthesis",
-  "name": "Insight Synthesis",
-  "description": "Biến một đống số liệu thống kê thành 3–5 insight đáng hành động, mỗi insight được chấm theo tác động, độ tin cậy và mức khả thi.",
-  "job": "Tổng hợp insight từ số liệu",
-  "group": "Dữ liệu & Phân tích",
-  "field": "Phân tích dữ liệu",
-  "region": "Toàn cầu",
-  "language": "en",
-  "source_url": "https://github.com/nimrodfisher/data-analytics-skills/tree/main/04-data-storytelling-visualization/insight-synthesis",
-  "origin": "catalog",
-  "status": "live",
-  "has_content": true,
-  "has_source": true,
-  "uses": 0,
-  "xp": 0,
-  "rating": null,
-  "strengths": [
-   "Từ đống số ra đúng vài việc đáng làm",
-   "Có chấm điểm ưu tiên từng insight"
-  ],
-  "keywords": [
-   "insight",
-   "tổng hợp",
-   "phân tích",
-   "ưu tiên"
-  ],
-  "inputs": "Kết quả thống kê/phân tích",
-  "outputs": "3–5 insight đã chấm điểm",
-  "limits": "Chất lượng theo dữ liệu đầu vào",
-  "path": "skills/insight-synthesis/SKILL.md"
- },
- {
   "id": 47,
   "slug": "internal-comms",
   "name": "Internal Comms",
@@ -27442,39 +27310,6 @@
   "path": "skills/review-implementing/SKILL.md"
  },
  {
-  "id": 109,
-  "slug": "root-cause-investigation",
-  "name": "Root Cause Investigation",
-  "description": "Đào sâu vào một cú biến động chỉ số bất thường theo từng chiều dữ liệu cho tới khi gọi được tên yếu tố thật sự gây ra, thay vì chỉ tương quan.",
-  "job": "Điều tra nguyên nhân chỉ số biến động",
-  "group": "Dữ liệu & Phân tích",
-  "field": "Phân tích dữ liệu",
-  "region": "Toàn cầu",
-  "language": "en",
-  "source_url": "https://github.com/nimrodfisher/data-analytics-skills/tree/main/03-data-analysis-investigation/root-cause-investigation",
-  "origin": "catalog",
-  "status": "live",
-  "has_content": true,
-  "has_source": true,
-  "uses": 0,
-  "xp": 0,
-  "rating": null,
-  "strengths": [
-   "Tìm đúng yếu tố gây biến động doanh thu/lượt xem",
-   "Đi theo chiều dữ liệu, không đoán"
-  ],
-  "keywords": [
-   "nguyên nhân",
-   "chỉ số",
-   "biến động",
-   "điều tra"
-  ],
-  "inputs": "Chỉ số biến động + dữ liệu theo chiều",
-  "outputs": "Yếu tố gây biến động",
-  "limits": "Cần dữ liệu đủ chi tiết theo chiều",
-  "path": "skills/root-cause-investigation/SKILL.md"
- },
- {
   "id": 110,
   "slug": "segmentation-analysis",
   "name": "Segmentation Analysis",
@@ -27802,72 +27637,6 @@
   "path": "skills/solo-skills/SKILL.md"
  },
  {
-  "id": 108,
-  "slug": "sql-query-validation",
-  "name": "SQL Query Validation",
-  "description": "Rà một truy vấn SQL về tính đúng, các mẫu xấu (anti-pattern) và kế hoạch chạy chậm trước khi nó lên dashboard production.",
-  "job": "Rà soát truy vấn SQL",
-  "group": "Dữ liệu & Phân tích",
-  "field": "Phân tích dữ liệu",
-  "region": "Toàn cầu",
-  "language": "en",
-  "source_url": "https://github.com/nimrodfisher/data-analytics-skills/tree/main/01-data-quality-validation/query-validation",
-  "origin": "catalog",
-  "status": "live",
-  "has_content": true,
-  "has_source": true,
-  "uses": 0,
-  "xp": 0,
-  "rating": null,
-  "strengths": [
-   "Bắt truy vấn sai/chậm trước khi gây hậu quả",
-   "Hợp rà code SQL của người khác"
-  ],
-  "keywords": [
-   "sql",
-   "truy vấn",
-   "rà soát",
-   "hiệu năng"
-  ],
-  "inputs": "Câu truy vấn SQL",
-  "outputs": "Danh sách vấn đề + bản sửa",
-  "limits": "Cần biết cấu trúc bảng liên quan",
-  "path": "skills/sql-query-validation/SKILL.md"
- },
- {
-  "id": 111,
-  "slug": "sql-to-business-logic",
-  "name": "SQL to Business Logic Translator",
-  "description": "Dịch các phép nối, lọc và tổng hợp trong một truy vấn SQL thành ngôn ngữ kinh doanh dễ hiểu, và gắn cờ các giả định đáng kiểm tra lại.",
-  "job": "Dịch SQL sang ngôn ngữ kinh doanh",
-  "group": "Dữ liệu & Phân tích",
-  "field": "Phân tích dữ liệu",
-  "region": "Toàn cầu",
-  "language": "en",
-  "source_url": "https://github.com/nimrodfisher/data-analytics-skills/tree/main/02-documentation-knowledge/sql-to-business-logic",
-  "origin": "catalog",
-  "status": "live",
-  "has_content": true,
-  "has_source": true,
-  "uses": 0,
-  "xp": 0,
-  "rating": null,
-  "strengths": [
-   "Người không biết SQL cũng hiểu số từ đâu ra",
-   "Lộ rõ giả định ẩn trong truy vấn"
-  ],
-  "keywords": [
-   "sql",
-   "dịch",
-   "kinh doanh",
-   "giải thích"
-  ],
-  "inputs": "Câu truy vấn SQL",
-  "outputs": "Bản giải thích ngôn ngữ thường",
-  "limits": "Truy vấn quá phức tạp cần chia nhỏ",
-  "path": "skills/sql-to-business-logic/SKILL.md"
- },
- {
   "id": 34,
   "slug": "subagent-driven-development",
   "name": "subagent-driven-development",
@@ -27997,39 +27766,6 @@
   "outputs": "Giao diện đã chỉnh theo thang gu",
   "limits": "Skill mặc định vẫn ghi là thử nghiệm (experimental)",
   "path": "skills/taste-skill/SKILL.md"
- },
- {
-  "id": 112,
-  "slug": "technical-to-business-translator",
-  "name": "Technical to Business Translator",
-  "description": "Viết lại một phát hiện kỹ thuật bằng ngôn ngữ kinh doanh dễ hiểu và chấm điểm dễ đọc của kết quả trước khi bạn gửi đi.",
-  "job": "Dịch kỹ thuật sang ngôn ngữ kinh doanh",
-  "group": "Dữ liệu & Phân tích",
-  "field": "Phân tích dữ liệu",
-  "region": "Toàn cầu",
-  "language": "en",
-  "source_url": "https://github.com/nimrodfisher/data-analytics-skills/tree/main/05-stakeholder-communication/technical-to-business-translator",
-  "origin": "catalog",
-  "status": "live",
-  "has_content": true,
-  "has_source": true,
-  "uses": 0,
-  "xp": 0,
-  "rating": null,
-  "strengths": [
-   "Sếp/khách đọc một lần là hiểu",
-   "Có chấm điểm dễ đọc trước khi gửi"
-  ],
-  "keywords": [
-   "dịch",
-   "kinh doanh",
-   "trình bày",
-   "giao tiếp"
-  ],
-  "inputs": "Phát hiện kỹ thuật",
-  "outputs": "Bản trình bày ngôn ngữ kinh doanh",
-  "limits": "Không thay được nội dung chuyên môn sai",
-  "path": "skills/technical-to-business-translator/SKILL.md"
  },
  {
   "id": 35,
@@ -28593,6 +28329,39 @@
   "path": "archived/amplitude-automation/SKILL.md"
  },
  {
+  "id": 98,
+  "slug": "analysis-qa-checklist",
+  "name": "Analysis QA Checklist",
+  "description": "Chạy một vòng kiểm tra tự động và thủ công lên bản phân tích trước khi bàn giao, để số sai bị bắt trước khi đến tay người xem.",
+  "job": "Kiểm tra chất lượng bản phân tích",
+  "group": "Dữ liệu & Phân tích",
+  "field": "Phân tích dữ liệu",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/nimrodfisher/data-analytics-skills/tree/main/05-stakeholder-communication/analysis-qa-checklist",
+  "origin": "archived",
+  "status": "archived",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Bắt số sai trước khi lãnh đạo thấy",
+   "Có checklist rà soát rõ ràng"
+  ],
+  "keywords": [
+   "qa",
+   "kiểm tra",
+   "phân tích",
+   "chất lượng"
+  ],
+  "inputs": "Bản phân tích sắp bàn giao",
+  "outputs": "Danh sách lỗi cần sửa",
+  "limits": "Không thay được dữ liệu gốc sai",
+  "path": "archived/analysis-qa-checklist/SKILL.md"
+ },
+ {
   "id": 133,
   "slug": "asana-automation",
   "name": "Asana Automation",
@@ -29101,6 +28870,39 @@
   "path": "archived/confluence-automation/SKILL.md"
  },
  {
+  "id": 95,
+  "slug": "context-packager",
+  "name": "Context Packager",
+  "description": "Gói tài liệu schema, phát hiện trước đó và các ràng buộc agent thật sự cần vào một gói ngữ cảnh vừa ngân sách token.",
+  "job": "Đóng gói ngữ cảnh cho agent",
+  "group": "Dữ liệu & Phân tích",
+  "field": "Phân tích dữ liệu",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/nimrodfisher/data-analytics-skills/tree/main/06-workflow-optimization/context-packager",
+  "origin": "archived",
+  "status": "archived",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Agent nắm đúng ngữ cảnh, ít hỏi lại",
+   "Kiểm soát được lượng token nạp vào"
+  ],
+  "keywords": [
+   "ngữ cảnh",
+   "context",
+   "token",
+   "agent"
+  ],
+  "inputs": "Tài liệu + ràng buộc của việc",
+  "outputs": "Gói ngữ cảnh gọn, đủ ý",
+  "limits": "Cần bạn xác định tài liệu nào là quan trọng",
+  "path": "archived/context-packager/SKILL.md"
+ },
+ {
   "id": 182,
   "slug": "convertkit-automation",
   "name": "ConvertKit (Kit) Automation",
@@ -29311,6 +29113,39 @@
   "outputs": "Thao tác hoàn tất ngay trên Dropbox: tệp, thư mục, tìm kiếm, chia sẻ và thao tác hàng loạt",
   "limits": "Cần kết nối Dropbox qua Composio (Rube MCP); quyền thao tác theo tài khoản Dropbox của bạn",
   "path": "archived/dropbox-automation/SKILL.md"
+ },
+ {
+  "id": 103,
+  "slug": "executive-summary-generator",
+  "name": "Executive Summary Generator",
+  "description": "Nén một bản phân tích đầy đủ thành bản brief một–hai trang, mở đầu bằng quyết định mà lãnh đạo thật sự cần đưa ra.",
+  "job": "Viết tóm tắt cho lãnh đạo",
+  "group": "Dữ liệu & Phân tích",
+  "field": "Phân tích dữ liệu",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/nimrodfisher/data-analytics-skills/tree/main/04-data-storytelling-visualization/executive-summary-generator",
+  "origin": "archived",
+  "status": "archived",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Lãnh đạo đọc 2 trang là nắm quyết định",
+   "Dẫn đầu bằng quyết định, không dẫn bằng số liệu"
+  ],
+  "keywords": [
+   "tóm tắt",
+   "lãnh đạo",
+   "brief",
+   "báo cáo"
+  ],
+  "inputs": "Bản phân tích đầy đủ",
+  "outputs": "Bản tóm tắt 1–2 trang",
+  "limits": "Chi tiết sâu vẫn phải xem bản gốc",
+  "path": "archived/executive-summary-generator/SKILL.md"
  },
  {
   "id": 195,
@@ -29857,6 +29692,39 @@
   "outputs": "Space Gradio đã phát hành trên Hugging Face Spaces, chạy suy luận với LoRA đó",
   "limits": "Thuộc hệ sinh thái Hugging Face; cần tài khoản Hub và token HF; Space mặc định riêng tư trên ZeroGPU, tài khoản miễn phí giới hạn số Space ZeroGPU. Giấy phép Apache-2.0.",
   "path": "archived/hunted-huggingface-lora-space-builder/SKILL.md"
+ },
+ {
+  "id": 105,
+  "slug": "insight-synthesis",
+  "name": "Insight Synthesis",
+  "description": "Biến một đống số liệu thống kê thành 3–5 insight đáng hành động, mỗi insight được chấm theo tác động, độ tin cậy và mức khả thi.",
+  "job": "Tổng hợp insight từ số liệu",
+  "group": "Dữ liệu & Phân tích",
+  "field": "Phân tích dữ liệu",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/nimrodfisher/data-analytics-skills/tree/main/04-data-storytelling-visualization/insight-synthesis",
+  "origin": "archived",
+  "status": "archived",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Từ đống số ra đúng vài việc đáng làm",
+   "Có chấm điểm ưu tiên từng insight"
+  ],
+  "keywords": [
+   "insight",
+   "tổng hợp",
+   "phân tích",
+   "ưu tiên"
+  ],
+  "inputs": "Kết quả thống kê/phân tích",
+  "outputs": "3–5 insight đã chấm điểm",
+  "limits": "Chất lượng theo dữ liệu đầu vào",
+  "path": "archived/insight-synthesis/SKILL.md"
  },
  {
   "id": 174,
@@ -30639,6 +30507,39 @@
   "path": "archived/render-automation/SKILL.md"
  },
  {
+  "id": 109,
+  "slug": "root-cause-investigation",
+  "name": "Root Cause Investigation",
+  "description": "Đào sâu vào một cú biến động chỉ số bất thường theo từng chiều dữ liệu cho tới khi gọi được tên yếu tố thật sự gây ra, thay vì chỉ tương quan.",
+  "job": "Điều tra nguyên nhân chỉ số biến động",
+  "group": "Dữ liệu & Phân tích",
+  "field": "Phân tích dữ liệu",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/nimrodfisher/data-analytics-skills/tree/main/03-data-analysis-investigation/root-cause-investigation",
+  "origin": "archived",
+  "status": "archived",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Tìm đúng yếu tố gây biến động doanh thu/lượt xem",
+   "Đi theo chiều dữ liệu, không đoán"
+  ],
+  "keywords": [
+   "nguyên nhân",
+   "chỉ số",
+   "biến động",
+   "điều tra"
+  ],
+  "inputs": "Chỉ số biến động + dữ liệu theo chiều",
+  "outputs": "Yếu tố gây biến động",
+  "limits": "Cần dữ liệu đủ chi tiết theo chiều",
+  "path": "archived/root-cause-investigation/SKILL.md"
+ },
+ {
   "id": 42,
   "slug": "root-cause-tracing",
   "name": "root-cause-tracing",
@@ -30909,6 +30810,72 @@
   "path": "archived/software-architecture/SKILL.md"
  },
  {
+  "id": 108,
+  "slug": "sql-query-validation",
+  "name": "SQL Query Validation",
+  "description": "Rà một truy vấn SQL về tính đúng, các mẫu xấu (anti-pattern) và kế hoạch chạy chậm trước khi nó lên dashboard production.",
+  "job": "Rà soát truy vấn SQL",
+  "group": "Dữ liệu & Phân tích",
+  "field": "Phân tích dữ liệu",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/nimrodfisher/data-analytics-skills/tree/main/01-data-quality-validation/query-validation",
+  "origin": "archived",
+  "status": "archived",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Bắt truy vấn sai/chậm trước khi gây hậu quả",
+   "Hợp rà code SQL của người khác"
+  ],
+  "keywords": [
+   "sql",
+   "truy vấn",
+   "rà soát",
+   "hiệu năng"
+  ],
+  "inputs": "Câu truy vấn SQL",
+  "outputs": "Danh sách vấn đề + bản sửa",
+  "limits": "Cần biết cấu trúc bảng liên quan",
+  "path": "archived/sql-query-validation/SKILL.md"
+ },
+ {
+  "id": 111,
+  "slug": "sql-to-business-logic",
+  "name": "SQL to Business Logic Translator",
+  "description": "Dịch các phép nối, lọc và tổng hợp trong một truy vấn SQL thành ngôn ngữ kinh doanh dễ hiểu, và gắn cờ các giả định đáng kiểm tra lại.",
+  "job": "Dịch SQL sang ngôn ngữ kinh doanh",
+  "group": "Dữ liệu & Phân tích",
+  "field": "Phân tích dữ liệu",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/nimrodfisher/data-analytics-skills/tree/main/02-documentation-knowledge/sql-to-business-logic",
+  "origin": "archived",
+  "status": "archived",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Người không biết SQL cũng hiểu số từ đâu ra",
+   "Lộ rõ giả định ẩn trong truy vấn"
+  ],
+  "keywords": [
+   "sql",
+   "dịch",
+   "kinh doanh",
+   "giải thích"
+  ],
+  "inputs": "Câu truy vấn SQL",
+  "outputs": "Bản giải thích ngôn ngữ thường",
+  "limits": "Truy vấn quá phức tạp cần chia nhỏ",
+  "path": "archived/sql-to-business-logic/SKILL.md"
+ },
+ {
   "id": 190,
   "slug": "square-automation",
   "name": "Square Automation",
@@ -31042,6 +31009,39 @@
   "outputs": "Mạng tri thức + tóm tắt",
   "limits": "Hiệu quả nhất với bộ tài liệu cùng chủ đề",
   "path": "archived/tapestry/SKILL.md"
+ },
+ {
+  "id": 112,
+  "slug": "technical-to-business-translator",
+  "name": "Technical to Business Translator",
+  "description": "Viết lại một phát hiện kỹ thuật bằng ngôn ngữ kinh doanh dễ hiểu và chấm điểm dễ đọc của kết quả trước khi bạn gửi đi.",
+  "job": "Dịch kỹ thuật sang ngôn ngữ kinh doanh",
+  "group": "Dữ liệu & Phân tích",
+  "field": "Phân tích dữ liệu",
+  "region": "Toàn cầu",
+  "language": "en",
+  "source_url": "https://github.com/nimrodfisher/data-analytics-skills/tree/main/05-stakeholder-communication/technical-to-business-translator",
+  "origin": "archived",
+  "status": "archived",
+  "has_content": true,
+  "has_source": true,
+  "uses": 0,
+  "xp": 0,
+  "rating": null,
+  "strengths": [
+   "Sếp/khách đọc một lần là hiểu",
+   "Có chấm điểm dễ đọc trước khi gửi"
+  ],
+  "keywords": [
+   "dịch",
+   "kinh doanh",
+   "trình bày",
+   "giao tiếp"
+  ],
+  "inputs": "Phát hiện kỹ thuật",
+  "outputs": "Bản trình bày ngôn ngữ kinh doanh",
+  "limits": "Không thay được nội dung chuyên môn sai",
+  "path": "archived/technical-to-business-translator/SKILL.md"
  },
  {
   "id": 147,
