@@ -53,5 +53,5 @@ https://github.com/dmtrKovalenko/fframes
 
 ## Ghi chú
 
-- Tình trạng link: Kiểm tra 15/12/2026: link nguồn mở được.
+- Tình trạng link: Kiểm tra 16/12/2026: link nguồn mở được.
 - Nội dung gốc đầy đủ đã lưu trong Kho Lưu Trữ (17693 ký tự, kéo ngày 2026-12-14) — xem file source.md cùng thư mục.

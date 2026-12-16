@@ -52,5 +52,5 @@ https://github.com/huggingface/skills/blob/main/skills/huggingface-lora-space-bu
 
 ## Ghi chú
 
-- Tình trạng link: Kiểm tra 15/12/2026: link nguồn vẫn lỗi (Link nguồn trả mã 404.) Lỗi liên tiếp 15 lần — giữ trong lưu trữ.
+- Tình trạng link: Kiểm tra 16/12/2026: link nguồn vẫn lỗi (Link nguồn trả mã 404.) Lỗi liên tiếp 17 lần — giữ trong lưu trữ.
 - Nội dung gốc đầy đủ đã lưu trong Kho Lưu Trữ (33590 ký tự, kéo ngày 2026-11-28) — xem file source.md cùng thư mục.
