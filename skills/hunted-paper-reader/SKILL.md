@@ -52,5 +52,5 @@ https://beautifulsoup.dev/skills/paper-reader
 
 ## Ghi chú
 
-- Tình trạng link: Kiểm tra 16/12/2026: Không mở được link nguồn (mạng lỗi hoặc quá giờ). Lỗi liên tiếp 1 lần — cần kiểm tra lại.
+- Tình trạng link: Kiểm tra 18/12/2026: link nguồn mở được.
 - Nội dung gốc đầy đủ đã lưu trong Kho Lưu Trữ (1375 ký tự, kéo ngày 2026-11-27) — xem file source.md cùng thư mục.
