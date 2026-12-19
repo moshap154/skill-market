@@ -52,5 +52,5 @@ https://github.com/mochistudio-vn/kitviet/tree/main/ban-hang-online/claude-code/
 
 ## Ghi chú
 
-- Tình trạng link: Kiểm tra 18/12/2026: link nguồn mở được.
+- Tình trạng link: Kiểm tra 19/12/2026: Không mở được link nguồn (mạng lỗi hoặc quá giờ). Lỗi liên tiếp 1 lần — cần kiểm tra lại.
 - Nội dung gốc đầy đủ đã lưu trong Kho Lưu Trữ (4175 ký tự, kéo ngày 2026-12-05) — xem file source.md cùng thư mục.
