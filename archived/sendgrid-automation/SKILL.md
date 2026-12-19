@@ -52,5 +52,5 @@ https://github.com/AI-Agent-Hub-X/ComposioHQ.awesome-claude-skills/blob/master/s
 
 ## Ghi chú
 
-- Tình trạng link: Kiểm tra 18/12/2026: link nguồn vẫn lỗi (Link nguồn trả mã 404.) Lỗi liên tiếp 29 lần — giữ trong lưu trữ.
+- Tình trạng link: Kiểm tra 19/12/2026: link nguồn vẫn lỗi (Không mở được link nguồn (mạng lỗi hoặc quá giờ).) Lỗi liên tiếp 30 lần — giữ trong lưu trữ.
 - Kho Lưu Trữ chưa có nội dung gốc đầy đủ cho skill này (chỉ có metadata).
